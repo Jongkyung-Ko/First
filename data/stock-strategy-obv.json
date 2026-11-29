@@ -2,10 +2,10 @@
   "version": 1,
   "strategyId": "obv-divergence",
   "source": "live",
-  "savedAt": "2026-11-29T07:18:02.003566+00:00",
-  "updatedAt": "2026-11-29T07:18:02.003566+00:00",
-  "updatedAtKst": "2026-11-29T16:18:02.003566+09:00",
-  "updatedAtNy": "2026-11-29T02:18:02.003566-05:00",
+  "savedAt": "2026-11-29T19:14:16.961896+00:00",
+  "updatedAt": "2026-11-29T19:14:16.961896+00:00",
+  "updatedAtKst": "2026-11-30T04:14:16.961896+09:00",
+  "updatedAtNy": "2026-11-29T14:14:16.961896-05:00",
   "displayTimezone": "America/New_York",
   "updateSchedule": "바닥매집 18:00 · 전략 18:45~21:00(45분 간격) · 차트 21:30 (KST / 뉴욕 ET 각 현지 시각 · 갱신 표시는 뉴욕 기준)",
   "universe": "KOSPI·KOSDAQ·NASDAQ·NYSE 각 TOP 100",
@@ -2479,30 +2479,6 @@
           "currency": "KRW",
           "pattern": "obv_div",
           "patternLabel": "OBV 다이버전스",
-          "ticker": "402340.KS",
-          "name": "SK스퀘어",
-          "signalDate": "2026-11-17",
-          "close": 679000.0,
-          "closePct": -1.3081,
-          "up": false,
-          "obv": -311768.0,
-          "entryDate": "2026-11-17",
-          "entryClose": 679000.0,
-          "nextDate": "2026-11-18",
-          "nextClose": 709000.0,
-          "dayReturnPct": 4.4183,
-          "directionMatch": "일치",
-          "holdDay1ReturnPct": 4.4183,
-          "holdDay2ReturnPct": 8.8365,
-          "holdDay3ReturnPct": -0.2946,
-          "holdDay4ReturnPct": 0.1473,
-          "holdDay5ReturnPct": 5.3019
-        },
-        {
-          "market": "kospi",
-          "currency": "KRW",
-          "pattern": "obv_div",
-          "patternLabel": "OBV 다이버전스",
           "ticker": "373220.KS",
           "name": "LG에너지솔루션",
           "signalDate": "2026-11-17",
@@ -2833,30 +2809,6 @@
           "holdDay3ReturnPct": -6.383,
           "holdDay4ReturnPct": -9.9291,
           "holdDay5ReturnPct": -3.1206
-        },
-        {
-          "market": "kospi",
-          "currency": "KRW",
-          "pattern": "obv_div",
-          "patternLabel": "OBV 다이버전스",
-          "ticker": "402340.KS",
-          "name": "SK스퀘어",
-          "signalDate": "2026-11-16",
-          "close": 688000.0,
-          "closePct": -9.7113,
-          "up": false,
-          "obv": 247040.0,
-          "entryDate": "2026-11-16",
-          "entryClose": 688000.0,
-          "nextDate": "2026-11-17",
-          "nextClose": 679000.0,
-          "dayReturnPct": -1.3081,
-          "directionMatch": "불일치",
-          "holdDay1ReturnPct": -1.3081,
-          "holdDay2ReturnPct": 3.0523,
-          "holdDay3ReturnPct": 7.4128,
-          "holdDay4ReturnPct": -1.5988,
-          "holdDay5ReturnPct": -1.1628
         },
         {
           "market": "kospi",
@@ -3196,16 +3148,18 @@
         }
       ],
       "matchStats": {
-        "match": 51,
-        "mismatch": 67,
-        "judged": 118,
+        "match": 50,
+        "mismatch": 66,
+        "judged": 116,
         "matchRatePct": 43,
         "pending": 15
       },
       "activeCount": 15,
-      "recentCount": 133,
+      "recentCount": 131,
       "recentDays": 14,
-      "scanErrors": [],
+      "scanErrors": [
+        "402340.KS: database is locked"
+      ],
       "universeSize": 100,
       "currency": "KRW"
     },
@@ -11835,30 +11789,6 @@
       "currency": "KRW",
       "pattern": "obv_div",
       "patternLabel": "OBV 다이버전스",
-      "ticker": "402340.KS",
-      "name": "SK스퀘어",
-      "signalDate": "2026-11-17",
-      "close": 679000.0,
-      "closePct": -1.3081,
-      "up": false,
-      "obv": -311768.0,
-      "entryDate": "2026-11-17",
-      "entryClose": 679000.0,
-      "nextDate": "2026-11-18",
-      "nextClose": 709000.0,
-      "dayReturnPct": 4.4183,
-      "directionMatch": "일치",
-      "holdDay1ReturnPct": 4.4183,
-      "holdDay2ReturnPct": 8.8365,
-      "holdDay3ReturnPct": -0.2946,
-      "holdDay4ReturnPct": 0.1473,
-      "holdDay5ReturnPct": 5.3019
-    },
-    {
-      "market": "kospi",
-      "currency": "KRW",
-      "pattern": "obv_div",
-      "patternLabel": "OBV 다이버전스",
       "ticker": "373220.KS",
       "name": "LG에너지솔루션",
       "signalDate": "2026-11-17",
@@ -12189,30 +12119,6 @@
       "holdDay3ReturnPct": -6.383,
       "holdDay4ReturnPct": -9.9291,
       "holdDay5ReturnPct": -3.1206
-    },
-    {
-      "market": "kospi",
-      "currency": "KRW",
-      "pattern": "obv_div",
-      "patternLabel": "OBV 다이버전스",
-      "ticker": "402340.KS",
-      "name": "SK스퀘어",
-      "signalDate": "2026-11-16",
-      "close": 688000.0,
-      "closePct": -9.7113,
-      "up": false,
-      "obv": 247040.0,
-      "entryDate": "2026-11-16",
-      "entryClose": 688000.0,
-      "nextDate": "2026-11-17",
-      "nextClose": 679000.0,
-      "dayReturnPct": -1.3081,
-      "directionMatch": "불일치",
-      "holdDay1ReturnPct": -1.3081,
-      "holdDay2ReturnPct": 3.0523,
-      "holdDay3ReturnPct": 7.4128,
-      "holdDay4ReturnPct": -1.5988,
-      "holdDay5ReturnPct": -1.1628
     },
     {
       "market": "kospi",
@@ -12551,17 +12457,19 @@
       "holdDay5ReturnPct": -9.0526
     }
   ],
-  "recentCount": 133,
-  "scanErrors": [],
+  "recentCount": 131,
+  "scanErrors": [
+    "402340.KS: database is locked"
+  ],
   "universeSize": 100,
   "regions": {
     "kospi": {
-      "updatedAt": "2026-11-28T18:57:28.744232+00:00",
-      "updatedAtNy": "2026-11-28T13:57:28.744232-05:00"
+      "updatedAt": "2026-11-29T19:14:16.961896+00:00",
+      "updatedAtNy": "2026-11-29T14:14:16.961896-05:00"
     },
     "kosdaq": {
-      "updatedAt": "2026-11-28T18:57:28.744232+00:00",
-      "updatedAtNy": "2026-11-28T13:57:28.744232-05:00"
+      "updatedAt": "2026-11-29T19:14:16.961896+00:00",
+      "updatedAtNy": "2026-11-29T14:14:16.961896-05:00"
     },
     "nasdaq": {
       "updatedAt": "2026-11-29T07:18:02.003566+00:00",
