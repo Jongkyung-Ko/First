@@ -1,9 +1,9 @@
 {
   "version": 6,
   "source": "snapshot",
-  "savedAt": "2026-12-01T10:15:50.995923+00:00",
-  "updatedAt": "2026-12-01T10:16:32.823136+00:00",
-  "updatedAtKst": "2026-12-01T19:16:32.823136+09:00",
+  "savedAt": "2026-12-02T06:16:39.433880+00:00",
+  "updatedAt": "2026-12-02T06:16:59.883935+00:00",
+  "updatedAtKst": "2026-12-02T15:16:59.883935+09:00",
   "updateSchedule": "KOSPI·KOSDAQ 매일 18:00 (KST) · NASDAQ·NYSE 매일 18:00 (ET) · 장중·종가 T-2·T-1",
   "timezone": "Asia/Seoul",
   "strategy": {
@@ -83,7 +83,13 @@
           "closePct": -1.7406,
           "up": false,
           "entryDate": "2026-11-30",
-          "entryClose": 112900.0
+          "entryClose": 112900.0,
+          "nextDate": "2026-12-01",
+          "nextClose": 112300.0,
+          "dayReturnPct": -0.5314,
+          "directionMatch": "불일치",
+          "holdDay1ReturnPct": -0.5314,
+          "holdDay2ReturnPct": 0.0
         },
         {
           "market": "kospi",
@@ -108,7 +114,9 @@
           "nextClose": 48000.0,
           "dayReturnPct": 0.5236,
           "directionMatch": "일치",
-          "holdDay1ReturnPct": 0.5236
+          "holdDay1ReturnPct": 0.5236,
+          "holdDay2ReturnPct": 1.1518,
+          "holdDay3ReturnPct": 3.3508
         },
         {
           "market": "kospi",
@@ -133,7 +141,9 @@
           "nextClose": 555000.0,
           "dayReturnPct": 5.916,
           "directionMatch": "일치",
-          "holdDay1ReturnPct": 5.916
+          "holdDay1ReturnPct": 5.916,
+          "holdDay2ReturnPct": 8.0153,
+          "holdDay3ReturnPct": 8.7786
         },
         {
           "market": "kospi",
@@ -160,7 +170,9 @@
           "directionMatch": "일치",
           "holdDay1ReturnPct": 1.1173,
           "holdDay2ReturnPct": 8.9385,
-          "holdDay3ReturnPct": 7.933
+          "holdDay3ReturnPct": 7.933,
+          "holdDay4ReturnPct": 3.352,
+          "holdDay5ReturnPct": 3.7989
         },
         {
           "market": "kospi",
@@ -188,7 +200,8 @@
           "holdDay1ReturnPct": -1.0543,
           "holdDay2ReturnPct": -1.845,
           "holdDay3ReturnPct": -1.8977,
-          "holdDay4ReturnPct": 1.1597
+          "holdDay4ReturnPct": 1.1597,
+          "holdDay5ReturnPct": -0.1054
         },
         {
           "market": "kospi",
@@ -216,7 +229,8 @@
           "holdDay1ReturnPct": -6.3115,
           "holdDay2ReturnPct": -7.0492,
           "holdDay3ReturnPct": -0.2459,
-          "holdDay4ReturnPct": 7.8689
+          "holdDay4ReturnPct": 7.8689,
+          "holdDay5ReturnPct": 15.8197
         },
         {
           "market": "kospi",
@@ -244,7 +258,8 @@
           "holdDay1ReturnPct": -3.9319,
           "holdDay2ReturnPct": -4.2254,
           "holdDay3ReturnPct": 2.8169,
-          "holdDay4ReturnPct": 7.277
+          "holdDay4ReturnPct": 7.277,
+          "holdDay5ReturnPct": 8.9789
         },
         {
           "market": "kospi",
@@ -272,7 +287,8 @@
           "holdDay1ReturnPct": 8.0207,
           "holdDay2ReturnPct": 6.2096,
           "holdDay3ReturnPct": 7.6326,
-          "holdDay4ReturnPct": 6.0802
+          "holdDay4ReturnPct": 6.0802,
+          "holdDay5ReturnPct": 4.6572
         },
         {
           "market": "kospi",
@@ -592,68 +608,10 @@
           "holdDay3ReturnPct": -1.5414,
           "holdDay4ReturnPct": -3.0829,
           "holdDay5ReturnPct": -4.2389
-        },
-        {
-          "market": "kospi",
-          "currency": "KRW",
-          "pattern": "A",
-          "patternLabel": "패턴 A",
-          "ticker": "259960.KS",
-          "name": "크래프톤",
-          "signalDate": "2026-11-17",
-          "day2": "2026-11-16",
-          "day1": "2026-11-17",
-          "vol2": 13.4835,
-          "vol1": 11.779,
-          "sma5_2": -1.7883,
-          "sma5_1": -2.5037,
-          "close": 191200.0,
-          "closePct": -3.9679,
-          "up": false,
-          "entryDate": "2026-11-17",
-          "entryClose": 191200.0,
-          "nextDate": "2026-11-18",
-          "nextClose": 196700.0,
-          "dayReturnPct": 2.8766,
-          "directionMatch": "일치",
-          "holdDay1ReturnPct": 2.8766,
-          "holdDay2ReturnPct": 3.0858,
-          "holdDay3ReturnPct": 5.91,
-          "holdDay4ReturnPct": -0.1569,
-          "holdDay5ReturnPct": 2.9812
-        },
-        {
-          "market": "kospi",
-          "currency": "KRW",
-          "pattern": "B",
-          "patternLabel": "패턴 B",
-          "ticker": "023530.KS",
-          "name": "롯데쇼핑",
-          "signalDate": "2026-11-17",
-          "day2": "2026-11-16",
-          "day1": "2026-11-17",
-          "vol2": 21.4002,
-          "vol1": 22.6369,
-          "sma5_2": -0.3003,
-          "sma5_1": 0.4518,
-          "close": 83800.0,
-          "closePct": 4.0994,
-          "up": true,
-          "entryDate": "2026-11-17",
-          "entryClose": 83800.0,
-          "nextDate": "2026-11-18",
-          "nextClose": 83100.0,
-          "dayReturnPct": -0.8353,
-          "directionMatch": "불일치",
-          "holdDay1ReturnPct": -0.8353,
-          "holdDay2ReturnPct": 1.1933,
-          "holdDay3ReturnPct": -4.0573,
-          "holdDay4ReturnPct": -8.9499,
-          "holdDay5ReturnPct": -7.0406
         }
       ],
       "activeCount": 0,
-      "recentCount": 21,
+      "recentCount": 19,
       "recentDays": 14,
       "scanErrors": [],
       "universeSize": 100,
@@ -693,7 +651,9 @@
           "nextClose": 15130.0,
           "dayReturnPct": 6.1754,
           "directionMatch": "일치",
-          "holdDay1ReturnPct": 6.1754
+          "holdDay1ReturnPct": 6.1754,
+          "holdDay2ReturnPct": 3.0175,
+          "holdDay3ReturnPct": 2.0351
         },
         {
           "market": "kosdaq",
@@ -720,7 +680,9 @@
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -0.7335,
           "holdDay2ReturnPct": 8.0685,
-          "holdDay3ReturnPct": 7.335
+          "holdDay3ReturnPct": 7.335,
+          "holdDay4ReturnPct": 5.6235,
+          "holdDay5ReturnPct": 0.489
         },
         {
           "market": "kosdaq",
@@ -747,7 +709,9 @@
           "directionMatch": "일치",
           "holdDay1ReturnPct": 9.6179,
           "holdDay2ReturnPct": 25.0988,
-          "holdDay3ReturnPct": 26.8116
+          "holdDay3ReturnPct": 26.8116,
+          "holdDay4ReturnPct": 24.2424,
+          "holdDay5ReturnPct": 27.4704
         },
         {
           "market": "kosdaq",
@@ -775,7 +739,8 @@
           "holdDay1ReturnPct": -1.9272,
           "holdDay2ReturnPct": -3.6403,
           "holdDay3ReturnPct": 8.7794,
-          "holdDay4ReturnPct": 13.9186
+          "holdDay4ReturnPct": 13.9186,
+          "holdDay5ReturnPct": 11.5632
         },
         {
           "market": "kosdaq",
@@ -803,7 +768,8 @@
           "holdDay1ReturnPct": -8.2353,
           "holdDay2ReturnPct": -8.4314,
           "holdDay3ReturnPct": 0.3922,
-          "holdDay4ReturnPct": 5.4902
+          "holdDay4ReturnPct": 5.4902,
+          "holdDay5ReturnPct": 6.6667
         },
         {
           "market": "kosdaq",
@@ -831,7 +797,8 @@
           "holdDay1ReturnPct": -6.1538,
           "holdDay2ReturnPct": 4.7146,
           "holdDay3ReturnPct": 28.7841,
-          "holdDay4ReturnPct": 31.2655
+          "holdDay4ReturnPct": 31.2655,
+          "holdDay5ReturnPct": 21.5881
         },
         {
           "market": "kosdaq",
@@ -859,7 +826,8 @@
           "holdDay1ReturnPct": -0.3183,
           "holdDay2ReturnPct": -0.8912,
           "holdDay3ReturnPct": 8.8479,
-          "holdDay4ReturnPct": 12.5398
+          "holdDay4ReturnPct": 12.5398,
+          "holdDay5ReturnPct": 10.5665
         },
         {
           "market": "kosdaq",
@@ -1034,39 +1002,10 @@
           "holdDay3ReturnPct": -7.8049,
           "holdDay4ReturnPct": -17.0732,
           "holdDay5ReturnPct": -17.9268
-        },
-        {
-          "market": "kosdaq",
-          "currency": "KRW",
-          "pattern": "A",
-          "patternLabel": "패턴 A",
-          "ticker": "024850.KQ",
-          "name": "피에스케이",
-          "signalDate": "2026-11-17",
-          "day2": "2026-11-16",
-          "day1": "2026-11-17",
-          "vol2": 20.1234,
-          "vol1": 10.5382,
-          "sma5_2": -1.2828,
-          "sma5_1": -0.6268,
-          "close": 13370.0,
-          "closePct": 8.2591,
-          "up": true,
-          "entryDate": "2026-11-17",
-          "entryClose": 13370.0,
-          "nextDate": "2026-11-18",
-          "nextClose": 14820.0,
-          "dayReturnPct": 10.8452,
-          "directionMatch": "일치",
-          "holdDay1ReturnPct": 10.8452,
-          "holdDay2ReturnPct": 5.9088,
-          "holdDay3ReturnPct": 0.6731,
-          "holdDay4ReturnPct": 5.086,
-          "holdDay5ReturnPct": 10.0972
         }
       ],
       "activeCount": 0,
-      "recentCount": 14,
+      "recentCount": 13,
       "recentDays": 14,
       "scanErrors": [],
       "universeSize": 100,
@@ -1077,10 +1016,10 @@
       "title": "NASDAQ TOP 100",
       "timezone": "America/New_York",
       "updateSchedule": "매일 18:00 (ET) · 장 마감(16:00) 후 T-2·T-1 분석",
-      "analysisDate": "2026-11-30",
-      "latestSignalDate": "2026-11-30",
+      "analysisDate": "2026-12-01",
+      "latestSignalDate": "2026-12-01",
       "activeSignals": [],
-      "activeDisplayDate": "2026-11-30",
+      "activeDisplayDate": "2026-12-01",
       "activeIsFallback": false,
       "recentSignals": [
         {
@@ -1327,10 +1266,10 @@
       "title": "NYSE TOP 100",
       "timezone": "America/New_York",
       "updateSchedule": "매일 18:00 (ET) · 장 마감(16:00) 후 T-2·T-1 분석",
-      "analysisDate": "2026-11-30",
-      "latestSignalDate": "2026-11-30",
+      "analysisDate": "2026-12-01",
+      "latestSignalDate": "2026-12-01",
       "activeSignals": [],
-      "activeDisplayDate": "2026-11-30",
+      "activeDisplayDate": "2026-12-01",
       "activeIsFallback": false,
       "recentSignals": [
         {
@@ -2120,11 +2059,11 @@
   },
   "activeByRegion": {
     "kr": {
-      "marketOpen": false,
+      "marketOpen": true,
       "sessionLabel": "09:00–15:30 KST",
       "timezone": "Asia/Seoul",
-      "phase": "장 마감",
-      "phaseHint": "종가 기준 T-1=2026-12-01",
+      "phase": "장중",
+      "phaseHint": "당일 봉 기준 · 매집 관찰 구간",
       "analysisDate": "2026-12-01",
       "displayDate": "2026-12-01",
       "isFallback": false,
@@ -2136,9 +2075,9 @@
       "sessionLabel": "09:30–16:00 ET",
       "timezone": "America/New_York",
       "phase": "장 마감",
-      "phaseHint": "종가 기준 T-1=2026-11-30",
-      "analysisDate": "2026-11-30",
-      "displayDate": "2026-11-30",
+      "phaseHint": "종가 기준 T-1=2026-12-01",
+      "analysisDate": "2026-12-01",
+      "displayDate": "2026-12-01",
       "isFallback": false,
       "signals": [],
       "count": 0
@@ -2171,7 +2110,13 @@
       "closePct": -1.7406,
       "up": false,
       "entryDate": "2026-11-30",
-      "entryClose": 112900.0
+      "entryClose": 112900.0,
+      "nextDate": "2026-12-01",
+      "nextClose": 112300.0,
+      "dayReturnPct": -0.5314,
+      "directionMatch": "불일치",
+      "holdDay1ReturnPct": -0.5314,
+      "holdDay2ReturnPct": 0.0
     },
     {
       "market": "kospi",
@@ -2196,7 +2141,9 @@
       "nextClose": 48000.0,
       "dayReturnPct": 0.5236,
       "directionMatch": "일치",
-      "holdDay1ReturnPct": 0.5236
+      "holdDay1ReturnPct": 0.5236,
+      "holdDay2ReturnPct": 1.1518,
+      "holdDay3ReturnPct": 3.3508
     },
     {
       "market": "kospi",
@@ -2221,7 +2168,9 @@
       "nextClose": 555000.0,
       "dayReturnPct": 5.916,
       "directionMatch": "일치",
-      "holdDay1ReturnPct": 5.916
+      "holdDay1ReturnPct": 5.916,
+      "holdDay2ReturnPct": 8.0153,
+      "holdDay3ReturnPct": 8.7786
     },
     {
       "market": "kospi",
@@ -2248,7 +2197,9 @@
       "directionMatch": "일치",
       "holdDay1ReturnPct": 1.1173,
       "holdDay2ReturnPct": 8.9385,
-      "holdDay3ReturnPct": 7.933
+      "holdDay3ReturnPct": 7.933,
+      "holdDay4ReturnPct": 3.352,
+      "holdDay5ReturnPct": 3.7989
     },
     {
       "market": "kospi",
@@ -2276,7 +2227,8 @@
       "holdDay1ReturnPct": -1.0543,
       "holdDay2ReturnPct": -1.845,
       "holdDay3ReturnPct": -1.8977,
-      "holdDay4ReturnPct": 1.1597
+      "holdDay4ReturnPct": 1.1597,
+      "holdDay5ReturnPct": -0.1054
     },
     {
       "market": "kospi",
@@ -2304,7 +2256,8 @@
       "holdDay1ReturnPct": -6.3115,
       "holdDay2ReturnPct": -7.0492,
       "holdDay3ReturnPct": -0.2459,
-      "holdDay4ReturnPct": 7.8689
+      "holdDay4ReturnPct": 7.8689,
+      "holdDay5ReturnPct": 15.8197
     },
     {
       "market": "kospi",
@@ -2332,7 +2285,8 @@
       "holdDay1ReturnPct": -3.9319,
       "holdDay2ReturnPct": -4.2254,
       "holdDay3ReturnPct": 2.8169,
-      "holdDay4ReturnPct": 7.277
+      "holdDay4ReturnPct": 7.277,
+      "holdDay5ReturnPct": 8.9789
     },
     {
       "market": "kospi",
@@ -2360,7 +2314,8 @@
       "holdDay1ReturnPct": 8.0207,
       "holdDay2ReturnPct": 6.2096,
       "holdDay3ReturnPct": 7.6326,
-      "holdDay4ReturnPct": 6.0802
+      "holdDay4ReturnPct": 6.0802,
+      "holdDay5ReturnPct": 4.6572
     },
     {
       "market": "kospi",
@@ -2680,72 +2635,14 @@
       "holdDay3ReturnPct": -1.5414,
       "holdDay4ReturnPct": -3.0829,
       "holdDay5ReturnPct": -4.2389
-    },
-    {
-      "market": "kospi",
-      "currency": "KRW",
-      "pattern": "A",
-      "patternLabel": "패턴 A",
-      "ticker": "259960.KS",
-      "name": "크래프톤",
-      "signalDate": "2026-11-17",
-      "day2": "2026-11-16",
-      "day1": "2026-11-17",
-      "vol2": 13.4835,
-      "vol1": 11.779,
-      "sma5_2": -1.7883,
-      "sma5_1": -2.5037,
-      "close": 191200.0,
-      "closePct": -3.9679,
-      "up": false,
-      "entryDate": "2026-11-17",
-      "entryClose": 191200.0,
-      "nextDate": "2026-11-18",
-      "nextClose": 196700.0,
-      "dayReturnPct": 2.8766,
-      "directionMatch": "일치",
-      "holdDay1ReturnPct": 2.8766,
-      "holdDay2ReturnPct": 3.0858,
-      "holdDay3ReturnPct": 5.91,
-      "holdDay4ReturnPct": -0.1569,
-      "holdDay5ReturnPct": 2.9812
-    },
-    {
-      "market": "kospi",
-      "currency": "KRW",
-      "pattern": "B",
-      "patternLabel": "패턴 B",
-      "ticker": "023530.KS",
-      "name": "롯데쇼핑",
-      "signalDate": "2026-11-17",
-      "day2": "2026-11-16",
-      "day1": "2026-11-17",
-      "vol2": 21.4002,
-      "vol1": 22.6369,
-      "sma5_2": -0.3003,
-      "sma5_1": 0.4518,
-      "close": 83800.0,
-      "closePct": 4.0994,
-      "up": true,
-      "entryDate": "2026-11-17",
-      "entryClose": 83800.0,
-      "nextDate": "2026-11-18",
-      "nextClose": 83100.0,
-      "dayReturnPct": -0.8353,
-      "directionMatch": "불일치",
-      "holdDay1ReturnPct": -0.8353,
-      "holdDay2ReturnPct": 1.1933,
-      "holdDay3ReturnPct": -4.0573,
-      "holdDay4ReturnPct": -8.9499,
-      "holdDay5ReturnPct": -7.0406
     }
   ],
-  "recentCount": 21,
+  "recentCount": 19,
   "scanErrors": [],
   "universeSize": 100,
   "regions": {
     "kr": {
-      "updatedAt": "2026-11-30T21:46:11.419958+00:00",
+      "updatedAt": "2026-12-02T06:16:39.433880+00:00",
       "marketKeys": [
         "kospi",
         "kosdaq"
