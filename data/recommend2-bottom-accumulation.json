@@ -1,9 +1,9 @@
 {
   "version": 6,
   "source": "snapshot",
-  "savedAt": "2026-12-04T17:31:45.094809+00:00",
-  "updatedAt": "2026-12-04T17:32:15.488833+00:00",
-  "updatedAtKst": "2026-12-05T02:32:15.488833+09:00",
+  "savedAt": "2026-12-05T03:11:13.884017+00:00",
+  "updatedAt": "2026-12-05T03:11:39.449863+00:00",
+  "updatedAtKst": "2026-12-05T12:11:39.449863+09:00",
   "updateSchedule": "KOSPI·KOSDAQ 매일 18:00 (KST) · NASDAQ·NYSE 매일 18:00 (ET) · 장중·종가 T-2·T-1",
   "timezone": "Asia/Seoul",
   "strategy": {
@@ -808,31 +808,10 @@
       "title": "NASDAQ TOP 100",
       "timezone": "America/New_York",
       "updateSchedule": "매일 18:00 (ET) · 장 마감(16:00) 후 T-2·T-1 분석",
-      "analysisDate": "2026-12-03",
-      "latestSignalDate": "2026-12-03",
-      "activeSignals": [
-        {
-          "market": "nasdaq",
-          "currency": "USD",
-          "pattern": "A",
-          "patternLabel": "패턴 A",
-          "ticker": "CTAS",
-          "name": "Cintas",
-          "signalDate": "2026-12-03",
-          "day2": "2026-12-02",
-          "day1": "2026-12-03",
-          "vol2": 24.8664,
-          "vol1": 23.2736,
-          "sma5_2": -0.1864,
-          "sma5_1": -0.8196,
-          "close": 218.38999938964844,
-          "closePct": -2.3519,
-          "up": false,
-          "entryDate": "2026-12-03",
-          "entryClose": 218.38999938964844
-        }
-      ],
-      "activeDisplayDate": "2026-12-03",
+      "analysisDate": "2026-12-04",
+      "latestSignalDate": "2026-12-04",
+      "activeSignals": [],
+      "activeDisplayDate": "2026-12-04",
       "activeIsFallback": false,
       "recentSignals": [
         {
@@ -853,7 +832,12 @@
           "closePct": -2.3519,
           "up": false,
           "entryDate": "2026-12-03",
-          "entryClose": 218.38999938964844
+          "entryClose": 218.38999938964844,
+          "nextDate": "2026-12-04",
+          "nextClose": 222.3800048828125,
+          "dayReturnPct": 1.827,
+          "directionMatch": "일치",
+          "holdDay1ReturnPct": 1.827
         },
         {
           "market": "nasdaq",
@@ -943,7 +927,7 @@
           "holdDay5ReturnPct": 4.4579
         }
       ],
-      "activeCount": 1,
+      "activeCount": 0,
       "recentCount": 4,
       "recentDays": 14,
       "scanErrors": [],
@@ -955,10 +939,10 @@
       "title": "NYSE TOP 100",
       "timezone": "America/New_York",
       "updateSchedule": "매일 18:00 (ET) · 장 마감(16:00) 후 T-2·T-1 분석",
-      "analysisDate": "2026-12-03",
-      "latestSignalDate": "2026-12-03",
+      "analysisDate": "2026-12-04",
+      "latestSignalDate": "2026-12-04",
       "activeSignals": [],
-      "activeDisplayDate": "2026-12-03",
+      "activeDisplayDate": "2026-12-04",
       "activeIsFallback": false,
       "recentSignals": [
         {
@@ -1274,91 +1258,22 @@
       "count": 0
     },
     "us": {
-      "marketOpen": true,
+      "marketOpen": false,
       "sessionLabel": "09:30–16:00 ET",
       "timezone": "America/New_York",
-      "phase": "장중",
-      "phaseHint": "당일 봉 기준 · 매집 관찰 구간",
-      "analysisDate": "2026-12-03",
-      "displayDate": "2026-12-03",
+      "phase": "장 마감",
+      "phaseHint": "종가 기준 T-1=2026-12-04",
+      "analysisDate": "2026-12-04",
+      "displayDate": "2026-12-04",
       "isFallback": false,
-      "signals": [
-        {
-          "market": "nasdaq",
-          "currency": "USD",
-          "pattern": "A",
-          "patternLabel": "패턴 A",
-          "ticker": "CTAS",
-          "name": "Cintas",
-          "signalDate": "2026-12-03",
-          "day2": "2026-12-02",
-          "day1": "2026-12-03",
-          "vol2": 24.8664,
-          "vol1": 23.2736,
-          "sma5_2": -0.1864,
-          "sma5_1": -0.8196,
-          "close": 218.38999938964844,
-          "closePct": -2.3519,
-          "up": false,
-          "entryDate": "2026-12-03",
-          "entryClose": 218.38999938964844,
-          "exchange": "NASDAQ",
-          "segment": "nasdaq"
-        }
-      ],
-      "count": 1
+      "signals": [],
+      "count": 0
     },
-    "combined": [
-      {
-        "market": "nasdaq",
-        "currency": "USD",
-        "pattern": "A",
-        "patternLabel": "패턴 A",
-        "ticker": "CTAS",
-        "name": "Cintas",
-        "signalDate": "2026-12-03",
-        "day2": "2026-12-02",
-        "day1": "2026-12-03",
-        "vol2": 24.8664,
-        "vol1": 23.2736,
-        "sma5_2": -0.1864,
-        "sma5_1": -0.8196,
-        "close": 218.38999938964844,
-        "closePct": -2.3519,
-        "up": false,
-        "entryDate": "2026-12-03",
-        "entryClose": 218.38999938964844,
-        "exchange": "NASDAQ",
-        "segment": "nasdaq"
-      }
-    ],
-    "count": 1
+    "combined": [],
+    "count": 0
   },
-  "activeSignals": [
-    {
-      "market": "nasdaq",
-      "currency": "USD",
-      "pattern": "A",
-      "patternLabel": "패턴 A",
-      "ticker": "CTAS",
-      "name": "Cintas",
-      "signalDate": "2026-12-03",
-      "day2": "2026-12-02",
-      "day1": "2026-12-03",
-      "vol2": 24.8664,
-      "vol1": 23.2736,
-      "sma5_2": -0.1864,
-      "sma5_1": -0.8196,
-      "close": 218.38999938964844,
-      "closePct": -2.3519,
-      "up": false,
-      "entryDate": "2026-12-03",
-      "entryClose": 218.38999938964844,
-      "exchange": "NASDAQ",
-      "segment": "nasdaq"
-    }
-  ],
-  "activeCount": 1,
+  "activeSignals": [],
+  "activeCount": 0,
   "analysisDate": "2026-12-04",
   "latestSignalDate": "2026-12-04",
   "activeDisplayDate": "2026-12-04",
@@ -1770,7 +1685,7 @@
       ]
     },
     "us": {
-      "updatedAt": "2026-12-04T10:51:05.854196+00:00",
+      "updatedAt": "2026-12-05T03:11:13.884017+00:00",
       "marketKeys": [
         "nasdaq",
         "nyse"
