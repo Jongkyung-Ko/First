@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T03:37:33.337046+00:00",
+  "updatedAt": "2026-12-06T14:00:18.016447+00:00",
   "updateSchedule": "KST 08:00, 14:00 · US Eastern 08:00, 14:00 (GitHub Actions)",
   "trigger": "schedule",
   "markets": {
@@ -16,16 +16,16 @@
           "name": "삼성전자",
           "market": "kr",
           "segment": "kospi",
-          "score": 9,
+          "score": 5,
           "recommended": true,
           "recommendLabel": "추천",
           "stance": "recommend",
           "stanceLabel": "추천",
-          "reason": "적극 관심 — 최근 7일 호재 뉴스 5건 · 최근 1일 하락 -6.07%",
+          "reason": "관심 — 최근 7일 호재 뉴스 4건 · 최근 7일 악재 뉴스 1건 · 최근 1일 하락 -6.07%",
           "price": 188800.0,
           "changePct": -6.07,
-          "bullishNews": 5,
-          "bearishNews": 0,
+          "bullishNews": 4,
+          "bearishNews": 1,
           "bullishArticles": [
             {
               "title": "Is Samsung Electronics (KOSE:A005930) Weighing A $15 Billion AI Infrastructure Deal?",
@@ -62,20 +62,22 @@
               "sentiment": "bullish",
               "sentimentLabel": "호재",
               "imageUrl": "https://media.zenfs.com/en/Barrons.com/62ba1063ac7f8c5bcfa73feba9499cce.jpg_up.jpg"
-            },
-            {
-              "title": "Modexus shares surge on rumored $15b takeover by Samsung",
-              "summaryShort": "Investing.com -- Shares of Modexus Solutions surged more than 62% in after-hours trading Friday after Bloomberg reported that Samsung Elect…",
-              "publishedAt": 1796421118,
-              "link": "https://finance.yahoo.com/markets/stocks/articles/modexus-shares-surge-rumored-15b-215158770.html",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재"
             }
           ],
-          "bearishArticles": [],
+          "bearishArticles": [
+            {
+              "title": "Prediction: This Is What Will Happen to Micron's Stock Price in 2027",
+              "summaryShort": "With memory prices potentially set to crack in 2028, Micron stock has the potential to get cut in half next year.",
+              "publishedAt": 1796547902,
+              "link": "https://www.fool.com/investing/2026/12/06/prediction-this-is-what-will-happen-to-microns-stock-price-in-2027/",
+              "sentiment": "bearish",
+              "sentimentLabel": "악재",
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/9af9e362c38413682b0dd2b99214ca32.png"
+            }
+          ],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1796421118,
-          "newsAnalyzedTo": 1796493064,
+          "newsAnalyzedFrom": 1796424060,
+          "newsAnalyzedTo": 1796547902,
           "imageUrl": "https://images.financialmodelingprep.com/symbol/005930.KS.png",
           "logoUrl": "https://images.financialmodelingprep.com/symbol/005930.KS.png"
         },
@@ -85,16 +87,16 @@
           "name": "SK하이닉스",
           "market": "kr",
           "segment": "kospi",
-          "score": -1,
+          "score": -3,
           "recommended": false,
-          "recommendLabel": "관망",
-          "stance": "watch",
-          "stanceLabel": "관망",
-          "reason": "관망 — 최근 7일 호재 뉴스 2건 · 최근 7일 악재 뉴스 2건 · 최근 1일 하락 -6.28%",
+          "recommendLabel": "주의",
+          "stance": "caution",
+          "stanceLabel": "주의",
+          "reason": "관망 — 최근 7일 호재 뉴스 2건 · 최근 7일 악재 뉴스 3건 · 최근 1일 하락 -6.28%",
           "price": 1253000.0,
           "changePct": -6.28,
           "bullishNews": 2,
-          "bearishNews": 2,
+          "bearishNews": 3,
           "bullishArticles": [
             {
               "title": "5 Best All-Time Low Stocks to Buy for 2027",
@@ -117,6 +119,15 @@
           ],
           "bearishArticles": [
             {
+              "title": "Prediction: This Is What Will Happen to Micron's Stock Price in 2027",
+              "summaryShort": "With memory prices potentially set to crack in 2028, Micron stock has the potential to get cut in half next year.",
+              "publishedAt": 1796547902,
+              "link": "https://www.fool.com/investing/2026/12/06/prediction-this-is-what-will-happen-to-microns-stock-price-in-2027/",
+              "sentiment": "bearish",
+              "sentimentLabel": "악재",
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/9af9e362c38413682b0dd2b99214ca32.png"
+            },
+            {
               "title": "SK Hynix drops plans for $45 billion chip factory in New York",
               "summaryShort": "NEW YORK/SEOUL, Dec 4 (Reuters) - South Korean chipmaker SK Hynix's US subsidiary dropped plans to build a memory chip factory complex in u…",
               "publishedAt": 1796426310,
@@ -136,8 +147,8 @@
             }
           ],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1796411206,
-          "newsAnalyzedTo": 1796518768,
+          "newsAnalyzedFrom": 1796413604,
+          "newsAnalyzedTo": 1796562325,
           "imageUrl": "https://images.financialmodelingprep.com/symbol/000660.KS.png",
           "logoUrl": "https://images.financialmodelingprep.com/symbol/000660.KS.png"
         },
@@ -679,17 +690,44 @@
           "name": "Apple",
           "market": "us",
           "segment": "us",
-          "score": 3,
-          "recommended": false,
-          "recommendLabel": "관망",
-          "stance": "watch",
-          "stanceLabel": "관망",
-          "reason": "관망 — 최근 7일 호재 뉴스 4건 · 최근 7일 악재 뉴스 2건 · 최근 1일 하락 -0.28%",
+          "score": 5,
+          "recommended": true,
+          "recommendLabel": "추천",
+          "stance": "recommend",
+          "stanceLabel": "추천",
+          "reason": "관심 — 최근 7일 호재 뉴스 5건 · 최근 7일 악재 뉴스 2건 · 최근 1일 하락 -0.28%",
           "price": 345.87,
           "changePct": -0.28,
-          "bullishNews": 4,
+          "bullishNews": 5,
           "bearishNews": 2,
           "bullishArticles": [
+            {
+              "title": "Apple’s First Folding iPhone Is an “Insane, Imperfect Device,” Says NYT’s Kevin Roose. That’s Upside for Apple’s 4% Growth Forecast",
+              "summaryShort": "Key TakeawaysApple’s first folding iPhone, the iPhone Duo, is winning reviewers over, and Kevin Roose calls it an “insane, imperfect device…",
+              "publishedAt": 1796563227,
+              "link": "https://www.tikr.com/blog/apples-first-folding-iphone-is-an-insane-imperfect-device-says-nyts-kevin-roose-thats-upside-for-apples-4-growth-forecast?ref=yahoofinance&tlnk=yf-261206-6vqxgjc9",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/6470800a409a562b83ab0e76515a5ef6"
+            },
+            {
+              "title": "Dan Ives Calls Nvidia Scrutiny A ‘Dark Day’ For Jensen Huang, Sees Leadership Changes Ahead — Tech Bull Says This Stock Is His ‘Single Best Buy’",
+              "summaryShort": "During an interview with Bloomberg, Ives said he believes Apple could be positioned for a major consumer AI opportunity.",
+              "publishedAt": 1796563192,
+              "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-nvidia-scrutiny-dark-day-jensen-huang-aapl-stock-single-best-buy/cN5fO7BR9td",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/stocktwits_383/0894fa9b1aa067c4e0f5f4aa72863ef8_up.jpg"
+            },
+            {
+              "title": "Dan Ives Calls Apple “the Single Best Buy Here.” Here’s What It Has to Deliver",
+              "summaryShort": "Key TakeawaysDan Ives of Yorkville Ives called Apple “the single best buy here” and said it could be a $450 to $500 stock. Apple reaches AI…",
+              "publishedAt": 1796538462,
+              "link": "https://www.tikr.com/blog/dan-ives-calls-apple-the-single-best-buy-here-heres-what-it-has-to-deliver?ref=yahoofinance&tlnk=yf-261206-cff38p89",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/96072efe6b0eb50ec995f6ce54c3578e"
+            },
             {
               "title": "Jim Cramer Says Put Half Your Savings in Index Funds as a Hedge Against Your Own Mistakes",
               "summaryShort": "Jim Cramer built his name on stock picking, yet he admits you probably won't get rich from the market's most popular fund. So why does he s…",
@@ -707,24 +745,6 @@
               "sentiment": "bullish",
               "sentimentLabel": "호재",
               "imageUrl": "https://media.zenfs.com/en/24_7_wall_st__718/01b1d16d6c1fe5de354d2f5d4f6f9840"
-            },
-            {
-              "title": "What Apple Shareholders Got Right",
-              "summaryShort": "If you had chosen Apple on the first trading day of 2026 instead of sitting on the sidelines, the decision now looks worth re-examining. Fo…",
-              "publishedAt": 1796501391,
-              "link": "https://finance.yahoo.com/markets/stocks/articles/apple-shareholders-got-200951763.html",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/simply_wall_st__316/e310d00bc0394cb83a4f9bd140ba5422.jpg"
-            },
-            {
-              "title": "Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don’t Fully Justify the Rally.",
-              "summaryShort": "PANW jumped 14% on Dec. 3 as cybersecurity stocks rallied on encryption fears and a U.S. government push to overhaul standards amid AI thre…",
-              "publishedAt": 1796490002,
-              "link": "https://www.barchart.com/story/news/9157017/palo-alto-jumped-14-as-cybersecurity-stocks-rallied-fundamentals-dont-fully-justify-the-rally",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/barchart_com_477/b755108c26b96e02f25cd85e604fb509.jpg"
             }
           ],
           "bearishArticles": [
@@ -748,8 +768,8 @@
             }
           ],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1796475423,
-          "newsAnalyzedTo": 1796527622,
+          "newsAnalyzedFrom": 1796513584,
+          "newsAnalyzedTo": 1796563227,
           "imageUrl": "https://images.financialmodelingprep.com/symbol/AAPL.png",
           "logoUrl": "https://images.financialmodelingprep.com/symbol/AAPL.png"
         },
@@ -759,16 +779,16 @@
           "name": "Microsoft",
           "market": "us",
           "segment": "us",
-          "score": -5,
+          "score": -1,
           "recommended": false,
-          "recommendLabel": "주의",
-          "stance": "caution",
-          "stanceLabel": "주의",
-          "reason": "관망 — 최근 7일 호재 뉴스 2건 · 최근 7일 악재 뉴스 4건 · 최근 1일 하락 -3.66%",
+          "recommendLabel": "관망",
+          "stance": "watch",
+          "stanceLabel": "관망",
+          "reason": "관망 — 최근 7일 호재 뉴스 2건 · 최근 7일 악재 뉴스 2건 · 최근 1일 하락 -3.66%",
           "price": 450.0,
           "changePct": -3.66,
           "bullishNews": 2,
-          "bearishNews": 4,
+          "bearishNews": 2,
           "bullishArticles": [
             {
               "title": "Prediction: The AI Trade Will Do This by the End of 2027",
@@ -807,29 +827,11 @@
               "sentiment": "bearish",
               "sentimentLabel": "악재",
               "imageUrl": "https://media.zenfs.com/en/thestreet_881/e5d21e0b2e5e30517044505ce5f784a3.jpg"
-            },
-            {
-              "title": "Oracle, Broadcom and Microsoft Fell After OpenAI’s Reported Revenue Miss. How Safe Are Their Dividends?",
-              "summaryShort": "Key TakeawaysOracle, Broadcom and Microsoft fell 9%, 8% and 4% on Dec. 4 after the Wall Street Journal reported that OpenAI’s revenue fell…",
-              "publishedAt": 1796499326,
-              "link": "https://www.tikr.com/blog/oracle-broadcom-and-microsoft-fell-after-openais-reported-revenue-miss-how-safe-are-their-dividends?ref=yahoofinancedividend&tlnk=yf-261205-f422m346",
-              "sentiment": "bearish",
-              "sentimentLabel": "악재",
-              "imageUrl": "https://media.zenfs.com/en/tikr_258/d4f45859f36c9c43bb77510fc4a95cff"
-            },
-            {
-              "title": "Microsoft Stock Just Had Its Worst Week Since March 2020",
-              "summaryShort": "Wall Street still sees huge room to run, yet the market just dumped Microsoft in a way it hasn't since the COVID crash. Between an OpenAI s…",
-              "publishedAt": 1796490216,
-              "link": "https://247wallst.com/investing/2026/12/05/microsoft-stock-just-had-its-worst-week-since-march-2020/",
-              "sentiment": "bearish",
-              "sentimentLabel": "악재",
-              "imageUrl": "https://media.zenfs.com/en/24_7_wall_st__718/d3c820f7919efb5a27a54b4f24db3030.jpg"
             }
           ],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1796490216,
-          "newsAnalyzedTo": 1796527622,
+          "newsAnalyzedFrom": 1796501987,
+          "newsAnalyzedTo": 1796547290,
           "imageUrl": "https://images.financialmodelingprep.com/symbol/MSFT.png",
           "logoUrl": "https://images.financialmodelingprep.com/symbol/MSFT.png"
         },
@@ -839,68 +841,58 @@
           "name": "NVIDIA",
           "market": "us",
           "segment": "us",
-          "score": 1,
-          "recommended": false,
-          "recommendLabel": "관망",
-          "stance": "watch",
-          "stanceLabel": "관망",
-          "reason": "관망 — 최근 7일 호재 뉴스 3건 · 최근 7일 악재 뉴스 2건 · 최근 1일 하락 -7.81%",
+          "score": 7,
+          "recommended": true,
+          "recommendLabel": "추천",
+          "stance": "recommend",
+          "stanceLabel": "추천",
+          "reason": "관심 — 최근 7일 호재 뉴스 4건 · 최근 1일 하락 -7.81%",
           "price": 138.81,
           "changePct": -7.81,
-          "bullishNews": 3,
-          "bearishNews": 2,
+          "bullishNews": 4,
+          "bearishNews": 0,
           "bullishArticles": [
             {
-              "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-              "summaryShort": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
-              "publishedAt": 1796526890,
-              "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo",
+              "title": "Dan Ives Calls Nvidia Scrutiny A ‘Dark Day’ For Jensen Huang, Sees Leadership Changes Ahead — Tech Bull Says This Stock Is His ‘Single Best Buy’",
+              "summaryShort": "During an interview with Bloomberg, Ives said he believes Apple could be positioned for a major consumer AI opportunity.",
+              "publishedAt": 1796563192,
+              "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-nvidia-scrutiny-dark-day-jensen-huang-aapl-stock-single-best-buy/cN5fO7BR9td",
               "sentiment": "bullish",
               "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/ibd.com/5337bcdd0fdaacd8ecab5ebc130a43bb.jpg_up.jpg"
+              "imageUrl": "https://media.zenfs.com/en/stocktwits_383/0894fa9b1aa067c4e0f5f4aa72863ef8_up.jpg"
             },
             {
-              "title": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy?",
-              "summaryShort": "Bitcoin has fallen by more than 40% since early September, while this AI-focused cryptocurrency has soared nearly 30%. But there's more to…",
-              "publishedAt": 1796525942,
-              "link": "https://www.fool.com/investing/2026/12/05/this-ai-crypto-beat-bitcoin-over-the-past-90-days-but-does-that-make-it-a-buy/",
+              "title": "Walmart's E-Commerce Is Growing Faster Than Amazon's. Is It the Better Buy for the Holiday Season?",
+              "summaryShort": "Both companies are poised for growth.",
+              "publishedAt": 1796562602,
+              "link": "https://www.fool.com/investing/2026/12/06/walmart-s-e-commerce-is-growing-faster-than-amazon-s-is-it-the-better-buy-for-the-holiday-season/",
               "sentiment": "bullish",
               "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/f12c396d945cc26a4117a43058751905.jpg"
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/091e41990675a967955f25762f9714a2.jpg"
             },
             {
-              "title": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40%",
-              "summaryShort": "Traders see the biggest risk to Huang's job in early 2027, when a new Democratic Congress takes over.",
-              "publishedAt": 1796473665,
-              "link": "https://finance.yahoo.com/markets/article/nvidia-stock-erases-most-of-jensen-huang-return-gains-as-polymarket-exit-odds-hit-40-122745137.html",
+              "title": "Follow the Smart Money: Billionaire Investor George Soros Was Recently Buying These 4 AI Stocks",
+              "summaryShort": "Soros was buying shares of Intel, TSMC, Alphabet, and Meta Platforms in Q3.",
+              "publishedAt": 1796560802,
+              "link": "https://www.fool.com/investing/2026/12/06/follow-the-smart-money-billionaire-investor-george-soros-was-recently-buying-these-4-ai-stocks/",
               "sentiment": "bullish",
               "sentimentLabel": "호재",
-              "imageUrl": "https://d29szjachogqwa.cloudfront.net/images/2026-12/16fddeae-2908-4b83-a5d3-0b4c1e051e1d"
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/ba338c461377d35394890d0b9249a5fc.jpg"
+            },
+            {
+              "title": "Should You Buy Anthropic Stock Before 2027? Here's What I'm Doing.",
+              "summaryShort": "Anthropic needs to prove it can deliver on what it says before I invest.",
+              "publishedAt": 1796560502,
+              "link": "https://www.fool.com/investing/2026/12/06/should-you-buy-anthropic-stock-before-2027-here-s-what-i-m-doing/",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/0a3b3dbc8eb5cd8ee50bad293597f5af.jpg"
             }
           ],
-          "bearishArticles": [
-            {
-              "title": "I Wouldn't Sell Vanguard's Tech ETF Now. Here's What Would Change My Mind.",
-              "summaryShort": "The first warning sign wouldn't show in the fund's price.",
-              "publishedAt": 1796527622,
-              "link": "https://www.fool.com/investing/2026/12/05/i-wouldn-t-sell-vanguard-s-tech-etf-now-here-s-what-would-change-my-mind/",
-              "sentiment": "bearish",
-              "sentimentLabel": "악재",
-              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/72694aed7646dd74833d1a56d48c8f20.png"
-            },
-            {
-              "title": "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
-              "summaryShort": "House lawmakers say the Nvidia CEO showed \"willful blindness\" to his role in national security.",
-              "publishedAt": 1796430368,
-              "link": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html",
-              "sentiment": "bearish",
-              "sentimentLabel": "악재",
-              "imageUrl": "https://d29szjachogqwa.cloudfront.net/images/2026-12/9a822a01-bb5a-431a-b46f-17abd4432b39"
-            }
-          ],
+          "bearishArticles": [],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1796430368,
-          "newsAnalyzedTo": 1796527622,
+          "newsAnalyzedFrom": 1796555280,
+          "newsAnalyzedTo": 1796564932,
           "imageUrl": "https://images.financialmodelingprep.com/symbol/NVDA.png",
           "logoUrl": "https://images.financialmodelingprep.com/symbol/NVDA.png"
         },
@@ -910,17 +902,35 @@
           "name": "Alphabet",
           "market": "us",
           "segment": "us",
-          "score": -1,
+          "score": 1,
           "recommended": false,
           "recommendLabel": "관망",
           "stance": "watch",
           "stanceLabel": "관망",
-          "reason": "관망 — 최근 7일 호재 뉴스 2건 · 최근 7일 악재 뉴스 2건 · 최근 1일 하락 -2.17%",
+          "reason": "관망 — 최근 7일 호재 뉴스 3건 · 최근 7일 악재 뉴스 2건 · 최근 1일 하락 -2.17%",
           "price": 285.39,
           "changePct": -2.17,
-          "bullishNews": 2,
+          "bullishNews": 3,
           "bearishNews": 2,
           "bullishArticles": [
+            {
+              "title": "Follow the Smart Money: Billionaire Investor George Soros Was Recently Buying These 4 AI Stocks",
+              "summaryShort": "Soros was buying shares of Intel, TSMC, Alphabet, and Meta Platforms in Q3.",
+              "publishedAt": 1796560802,
+              "link": "https://www.fool.com/investing/2026/12/06/follow-the-smart-money-billionaire-investor-george-soros-was-recently-buying-these-4-ai-stocks/",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/ba338c461377d35394890d0b9249a5fc.jpg"
+            },
+            {
+              "title": "Anthropic vs. Alphabet: Which Is the Better AI Stock to Own for the Next 5 Years?",
+              "summaryShort": "Anthropic is growing faster than almost any company in history. Alphabet has benefited from that growth as a stakeholder. Now these top AI…",
+              "publishedAt": 1796554322,
+              "link": "https://www.fool.com/investing/2026/12/06/anthropic-vs-alphabet-which-is-the-better-ai-stock-to-own-for-the-next-5-years/",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/a1704ea1ae83eb238a6dccfec6d564d5.jpg"
+            },
             {
               "title": "Prediction: The AI Trade Will Do This by the End of 2027",
               "summaryShort": "The artificial intelligence industry will still exist and may even be more profitable than it is now. Investors’ standards, however, are ap…",
@@ -929,15 +939,6 @@
               "sentiment": "bullish",
               "sentimentLabel": "호재",
               "imageUrl": "https://media.zenfs.com/en/motleyfool.com/1f2440d4164bc8e2d8d36b5cc26dc33e.jpg"
-            },
-            {
-              "title": "Jim Cramer: $4,000 in FANG Grew to $82,655 vs. $19,400 in the S&P 500",
-              "summaryShort": "Jim Cramer coined FANG in 2013 and told viewers to buy all four stocks immediately. Today's prices tell a more complicated story, and a rou…",
-              "publishedAt": 1796508441,
-              "link": "https://247wallst.com/investing/2026/12/05/jim-cramer-4000-in-fang-grew-to-82655-vs-19400-in-the-sp-500/",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/24_7_wall_st__718/2c38ba9cf95e8a29d4ce8025b517bc6b.jpg"
             }
           ],
           "bearishArticles": [
@@ -960,8 +961,8 @@
             }
           ],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1796486462,
-          "newsAnalyzedTo": 1796522580,
+          "newsAnalyzedFrom": 1796512824,
+          "newsAnalyzedTo": 1796560802,
           "imageUrl": "https://images.financialmodelingprep.com/symbol/GOOGL.png",
           "logoUrl": "https://images.financialmodelingprep.com/symbol/GOOGL.png"
         },
@@ -976,12 +977,21 @@
           "recommendLabel": "관망",
           "stance": "watch",
           "stanceLabel": "관망",
-          "reason": "관망 — 최근 7일 호재 뉴스 4건 · 최근 7일 악재 뉴스 3건 · 최근 1일 하락 -1.65%",
+          "reason": "관망 — 최근 7일 호재 뉴스 3건 · 최근 7일 악재 뉴스 2건 · 최근 1일 하락 -1.65%",
           "price": 254.52,
           "changePct": -1.65,
-          "bullishNews": 4,
-          "bearishNews": 3,
+          "bullishNews": 3,
+          "bearishNews": 2,
           "bullishArticles": [
+            {
+              "title": "Walmart's E-Commerce Is Growing Faster Than Amazon's. Is It the Better Buy for the Holiday Season?",
+              "summaryShort": "Both companies are poised for growth.",
+              "publishedAt": 1796562602,
+              "link": "https://www.fool.com/investing/2026/12/06/walmart-s-e-commerce-is-growing-faster-than-amazon-s-is-it-the-better-buy-for-the-holiday-season/",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/091e41990675a967955f25762f9714a2.jpg"
+            },
             {
               "title": "Celsius vs. On: Which Stock Is a Better Buy for 2027?",
               "summaryShort": "Celsius's Pepsi distribution ties and On's premium footwear traction set up a tougher call than the valuation gap suggests.",
@@ -999,24 +1009,6 @@
               "sentiment": "bullish",
               "sentimentLabel": "호재",
               "imageUrl": "https://media.zenfs.com/en/24_7_wall_st__718/2c38ba9cf95e8a29d4ce8025b517bc6b.jpg"
-            },
-            {
-              "title": "Amazon makes returns harder for customers",
-              "summaryShort": "Best Buy, Home Depot, and Macy’s have all cracked down, too.",
-              "publishedAt": 1796490180,
-              "link": "https://www.thestreet.com/retail/amazon-makes-returns-harder-for-customers",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/thestreet_881/63ac7abec2969833c3313a334a829077.jpg"
-            },
-            {
-              "title": "Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don’t Fully Justify the Rally.",
-              "summaryShort": "PANW jumped 14% on Dec. 3 as cybersecurity stocks rallied on encryption fears and a U.S. government push to overhaul standards amid AI thre…",
-              "publishedAt": 1796490002,
-              "link": "https://www.barchart.com/story/news/9157017/palo-alto-jumped-14-as-cybersecurity-stocks-rallied-fundamentals-dont-fully-justify-the-rally",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/barchart_com_477/b755108c26b96e02f25cd85e604fb509.jpg"
             }
           ],
           "bearishArticles": [
@@ -1036,21 +1028,12 @@
               "link": "https://www.tikr.com/blog/walmart-is-up-12-in-2026-and-reshaping-india-ahead-of-phonepes-15-billion-ipo?ref=yahoofinance&tlnk=yf-261205-q8wvjpvp",
               "sentiment": "bearish",
               "sentimentLabel": "악재",
-              "imageUrl": "https://media.zenfs.com/en/tikr_258/4e9389e10636a5922034af0e5379609a"
-            },
-            {
-              "title": "Bitcoin Plunges to Nearly Three-Year Low as AI and Quantum Warnings Spark Encryption Fears",
-              "summaryShort": "On Saturday, Bitcoin fell some 17% from a day earlier to $42,300, around the lowest point since January 2024, according to CoinDesk data.",
-              "publishedAt": 1796488140,
-              "link": "https://www.barrons.com/articles/bitcoin-price-ai-quantum-3c945808?siteid=yhoof2&yptr=yahoo",
-              "sentiment": "bearish",
-              "sentimentLabel": "악재",
-              "imageUrl": "https://media.zenfs.com/en/Barrons.com/a1242792f4c1430b3f6f041d6d2a00aa.jpg_up.jpg"
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/5e4ee470dd3970a4ea6ed62d5fcfbefe"
             }
           ],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1796483666,
-          "newsAnalyzedTo": 1796524620,
+          "newsAnalyzedFrom": 1796491226,
+          "newsAnalyzedTo": 1796562602,
           "imageUrl": "https://images.financialmodelingprep.com/symbol/AMZN.png",
           "logoUrl": "https://images.financialmodelingprep.com/symbol/AMZN.png"
         },
@@ -1060,17 +1043,44 @@
           "name": "Meta",
           "market": "us",
           "segment": "us",
-          "score": 7,
+          "score": 11,
           "recommended": true,
           "recommendLabel": "추천",
           "stance": "recommend",
           "stanceLabel": "추천",
-          "reason": "관심 — 최근 7일 호재 뉴스 5건 · 최근 7일 악재 뉴스 1건 · 최근 1일 하락 -0.29%",
+          "reason": "적극 관심 — 최근 7일 호재 뉴스 6건 · 최근 1일 하락 -0.29%",
           "price": 625.7,
           "changePct": -0.29,
-          "bullishNews": 5,
-          "bearishNews": 1,
+          "bullishNews": 6,
+          "bearishNews": 0,
           "bullishArticles": [
+            {
+              "title": "Follow the Smart Money: Billionaire Investor George Soros Was Recently Buying These 4 AI Stocks",
+              "summaryShort": "Soros was buying shares of Intel, TSMC, Alphabet, and Meta Platforms in Q3.",
+              "publishedAt": 1796560802,
+              "link": "https://www.fool.com/investing/2026/12/06/follow-the-smart-money-billionaire-investor-george-soros-was-recently-buying-these-4-ai-stocks/",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/ba338c461377d35394890d0b9249a5fc.jpg"
+            },
+            {
+              "title": "Anthropic Is Now Worth More Than Meta Platforms. Here's the Better Buy for 2027.",
+              "summaryShort": "One company's AI spending ties directly to sales, while the other's payoff is harder to pin down.",
+              "publishedAt": 1796557802,
+              "link": "https://www.fool.com/investing/2026/12/06/anthropic-is-now-worth-more-than-meta-platforms-here-s-the-better-buy-for-2027/",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/4aef36508b4351f4c06c933489c0a364.jpg"
+            },
+            {
+              "title": "Dan Ives Calls Apple “the Single Best Buy Here.” Here’s What It Has to Deliver",
+              "summaryShort": "Key TakeawaysDan Ives of Yorkville Ives called Apple “the single best buy here” and said it could be a $450 to $500 stock. Apple reaches AI…",
+              "publishedAt": 1796538462,
+              "link": "https://www.tikr.com/blog/dan-ives-calls-apple-the-single-best-buy-here-heres-what-it-has-to-deliver?ref=yahoofinance&tlnk=yf-261206-cff38p89",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/96072efe6b0eb50ec995f6ce54c3578e"
+            },
             {
               "title": "Jim Cramer: $4,000 in FANG Grew to $82,655 vs. $19,400 in the S&P 500",
               "summaryShort": "Jim Cramer coined FANG in 2013 and told viewers to buy all four stocks immediately. Today's prices tell a more complicated story, and a rou…",
@@ -1088,49 +1098,12 @@
               "sentiment": "bullish",
               "sentimentLabel": "호재",
               "imageUrl": "https://media.zenfs.com/en/motleyfool.com/839b894d6933e4fcfa3221d8b9fc868b.jpg"
-            },
-            {
-              "title": "Top 3 Founder Led Stocks To Watch In December 2026",
-              "summaryShort": "AI is already reshaping hiring, pay and entire career paths, and the companies shaping that future are often still led by their original fo…",
-              "publishedAt": 1796483450,
-              "link": "https://finance.yahoo.com/markets/stocks/articles/top-3-founder-led-stocks-151050808.html",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/simply_wall_st__316/f6102488e05d2f00cb73d481509579ff.jpg"
-            },
-            {
-              "title": "Why the ultrawealthy borrow money they don’t need: inside ‘buy, borrow, die,’ the tax strategy that outlasted California’s billionaire tax fight",
-              "summaryShort": "From Paris Hilton's mortgage to Larry Ellison's stock-backed loans, the ultrarich borrow to keep their money invested.",
-              "publishedAt": 1796470680,
-              "link": "https://finance.yahoo.com/economy/policy/articles/why-ultrawealthy-borrow-money-don-113800944.html",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/fortune_175/e3be493012fd75bb72b045133fe43e78.jpg"
-            },
-            {
-              "title": "If You Can Only Buy 1 “Magnificent Seven” Stock Before 2027, Make It This 1",
-              "summaryShort": "This stock is the best bargain of all.",
-              "publishedAt": 1796462102,
-              "link": "https://www.fool.com/investing/2026/12/05/if-you-can-only-buy-1-magnificent-seven-stock-before-2027-make-it-this-1/",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/29372c482a9fa0af6d0709ae79ba4929.jpg"
             }
           ],
-          "bearishArticles": [
-            {
-              "title": "CoreWeave borrows like a blue chip as its bonds trade like junk",
-              "summaryShort": "Lenders rushed into CoreWeave’s newest deal and still cut its price. The reason has less to do with CoreWeave than with one of its customer…",
-              "publishedAt": 1796438220,
-              "link": "https://www.thestreet.com/investing/coreweave-borrows-like-blue-chip-bonds-trade-like-junk",
-              "sentiment": "bearish",
-              "sentimentLabel": "악재",
-              "imageUrl": "https://media.zenfs.com/en/thestreet_881/d4af5c64f7241d01849b8e4514c7eda8.jpg"
-            }
-          ],
+          "bearishArticles": [],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1796429529,
-          "newsAnalyzedTo": 1796512620,
+          "newsAnalyzedFrom": 1796472900,
+          "newsAnalyzedTo": 1796560802,
           "imageUrl": "https://images.financialmodelingprep.com/symbol/META.png",
           "logoUrl": "https://images.financialmodelingprep.com/symbol/META.png"
         },
@@ -1140,40 +1113,68 @@
           "name": "Tesla",
           "market": "us",
           "segment": "us",
-          "score": 3,
-          "recommended": false,
-          "recommendLabel": "관망",
-          "stance": "watch",
-          "stanceLabel": "관망",
-          "reason": "관망 — 최근 7일 호재 뉴스 2건 · 최근 1일 하락 -3.32%",
+          "score": 5,
+          "recommended": true,
+          "recommendLabel": "추천",
+          "stance": "recommend",
+          "stanceLabel": "추천",
+          "reason": "관심 — 최근 7일 호재 뉴스 4건 · 최근 7일 악재 뉴스 1건 · 최근 1일 하락 -3.32%",
           "price": 410.65,
           "changePct": -3.32,
-          "bullishNews": 2,
-          "bearishNews": 0,
+          "bullishNews": 4,
+          "bearishNews": 1,
           "bullishArticles": [
             {
-              "title": "Tesla And 2 Other Insider Owned Growth Stocks To Watch",
-              "summaryShort": "The Federal Reserve has flagged another likely rate hike in December, which keeps money expensive and unforgiving for weak balance sheets.…",
-              "publishedAt": 1796519315,
-              "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-2-other-insider-owned-010835758.html",
+              "title": "Tesla (TSLA) Sets New FSD And Optimus Timelines As Cybercab Plan Takes Shape",
+              "summaryShort": "Tesla (NasdaqGS:TSLA) CEO Elon Musk outlined new goals for Full Self-Driving \"Superintelligence\", Cybercab and Optimus at the latest shareh…",
+              "publishedAt": 1796555349,
+              "link": "https://finance.yahoo.com/technology/ai/articles/tesla-tsla-sets-fsd-optimus-110909967.html",
               "sentiment": "bullish",
               "sentimentLabel": "호재",
               "imageUrl": "https://media.zenfs.com/en/simply_wall_st__316/f1bd86af8d23c0cf0576ac0995e70122.jpg"
             },
             {
-              "title": "Tesla's European Comeback Is in Full Swing, but There's a Catch",
-              "summaryShort": "After hitting a speed bump in Europe, Tesla is finding its sales-growth footing again. Here's one thing to watch.",
-              "publishedAt": 1796515502,
-              "link": "https://www.fool.com/investing/2026/12/05/tesla-s-european-comeback-is-in-full-swing-but-there-s-a-catch/",
+              "title": "SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do?",
+              "summaryShort": "A historic tie-up could be on the way, but leaning into FOMO might not work in investors' favor.",
+              "publishedAt": 1796549702,
+              "link": "https://www.fool.com/investing/2026/12/06/spacex-and-tesla-are-closing-in-on-a-merger-should-you-buy-spacex-stock-before-they-do/",
               "sentiment": "bullish",
               "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/2052fc0835d6e6b9ad377d0b9d4db945.png"
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/02e66705d2bef3a0d1b996057f016828.png"
+            },
+            {
+              "title": "Musk Says EU-Wide and China FSD Approval Could Come “This Month.” That’s a New Front Against BYD",
+              "summaryShort": "Key TakeawaysElon Musk said at Tesla’s Dec. 3 annual meeting that EU-wide and China approval for Full Self-Driving could come this month.",
+              "publishedAt": 1796533800,
+              "link": "https://www.tikr.com/blog/musk-says-eu-wide-and-china-fsd-approval-could-come-this-month-thats-a-new-front-against-byd?ref=yahoofinance&tlnk=yf-261206-f2j6g2wv",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/a7b6490e9c5d54de645706df73c64973"
+            },
+            {
+              "title": "Tesla Stock Climbed About 23% From Nov. 20 to Dec. 3. Here's the Price at Which I Think It's a Buy.",
+              "summaryShort": "My number comes from the EV maker's own earnings, and it's well below the Dec. 3 close.",
+              "publishedAt": 1796531821,
+              "link": "https://www.fool.com/investing/2026/12/05/tesla-stock-climbed-about-23-from-nov-20-to-dec-3-here-s-the-price-at-which-i-think-it-s-a-buy/",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/80385b6d319b4fc0d4316cd377bcc8c4.jpg"
             }
           ],
-          "bearishArticles": [],
+          "bearishArticles": [
+            {
+              "title": "Will SpaceX Buy Tesla? Gary Black Sees a Year-End Deal, Warns SpaceX Stock Could Fall Up to 20%",
+              "summaryShort": "Quick Read Investor Gary Black expects SpaceX to announce a stock-for-stock acquisition of Tesla by year-end, potentially valuing Tesla at…",
+              "publishedAt": 1796531406,
+              "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-buy-tesla-gary-black-043006436.html",
+              "sentiment": "bearish",
+              "sentimentLabel": "악재",
+              "imageUrl": "https://media.zenfs.com/en/benzinga_79/8b37a2f2161f35514d90bcdea3ea80e9.jpg"
+            }
+          ],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1796508997,
-          "newsAnalyzedTo": 1796527020,
+          "newsAnalyzedFrom": 1796531406,
+          "newsAnalyzedTo": 1796564897,
           "imageUrl": "https://images.financialmodelingprep.com/symbol/TSLA.png",
           "logoUrl": "https://images.financialmodelingprep.com/symbol/TSLA.png"
         },
@@ -1183,37 +1184,37 @@
           "name": "Broadcom",
           "market": "us",
           "segment": "us",
-          "score": -1,
+          "score": -5,
           "recommended": false,
-          "recommendLabel": "관망",
-          "stance": "watch",
-          "stanceLabel": "관망",
-          "reason": "관망 — 최근 7일 호재 뉴스 2건 · 최근 7일 악재 뉴스 2건 · 최근 1일 하락 -7.82%",
+          "recommendLabel": "주의",
+          "stance": "caution",
+          "stanceLabel": "주의",
+          "reason": "관망 — 최근 7일 호재 뉴스 1건 · 최근 7일 악재 뉴스 3건 · 최근 1일 하락 -7.82%",
           "price": 317.18,
           "changePct": -7.82,
-          "bullishNews": 2,
-          "bearishNews": 2,
+          "bullishNews": 1,
+          "bearishNews": 3,
           "bullishArticles": [
             {
-              "title": "5 Most Popular AI Infrastructure Stocks Among Hedge Funds",
-              "summaryShort": "According to IDC, worldwide spending on AI servers and storage reached $121.4 billion in the second quarter of 2026, up 53% from a year ear…",
-              "publishedAt": 1796475692,
-              "link": "https://finance.yahoo.com/technology/ai/articles/5-most-popular-ai-infrastructure-130132404.html",
+              "title": "Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing",
+              "summaryShort": "A 0.8% yield isn't much on its own, but a payout that rises over time adds up, and it's attached to one of the top chipmakers.",
+              "publishedAt": 1796565001,
+              "link": "https://www.fool.com/investing/2026/12/06/broadcom-pairs-fast-ai-growth-with-a-dividend-that-keeps-growing/",
               "sentiment": "bullish",
               "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/insidermonkey.com/87ffb4e1f5b8eaf366a9b6bf356fe9f6.jpg"
-            },
-            {
-              "title": "Is Broadcom Stock a Buy After OpenAI Reportedly Fell Short of Its Sales Target?",
-              "summaryShort": "The chip designer's plan for next year leans much less on OpenAI than its plan for fiscal 2028 does.",
-              "publishedAt": 1796443262,
-              "link": "https://www.fool.com/investing/2026/12/04/is-broadcom-stock-a-buy-after-openai-reportedly-fell-short-of-its-sales-target/",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/d047372d79d63f6fa02807c34152d09d.jpg"
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/99c8b7889914aa7b8f288d3e7215df19.png"
             }
           ],
           "bearishArticles": [
+            {
+              "title": "Dan Ives Says to Zero Out “15 to 20%” of Nvidia’s Revenue. Here’s What the Stock Trades at Then",
+              "summaryShort": "Key TakeawaysYorkville Ives’ Dan Ives told investors to treat 15% to 20% of Nvidia’s revenue as zero to cover China and its loophole channe…",
+              "publishedAt": 1796544655,
+              "link": "https://www.tikr.com/blog/dan-ives-says-to-zero-out-15-to-20-of-nvidias-revenue-heres-what-the-stock-trades-at-then?ref=yahoofinance&tlnk=yf-261206-4vf99xpc",
+              "sentiment": "bearish",
+              "sentimentLabel": "악재",
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/32dd13cab3b3eb1b594707fd2fe18e48"
+            },
             {
               "title": "Oracle, Broadcom and Microsoft Fell After OpenAI’s Reported Revenue Miss. How Safe Are Their Dividends?",
               "summaryShort": "Key TakeawaysOracle, Broadcom and Microsoft fell 9%, 8% and 4% on Dec. 4 after the Wall Street Journal reported that OpenAI’s revenue fell…",
@@ -1221,7 +1222,7 @@
               "link": "https://www.tikr.com/blog/oracle-broadcom-and-microsoft-fell-after-openais-reported-revenue-miss-how-safe-are-their-dividends?ref=yahoofinancedividend&tlnk=yf-261205-f422m346",
               "sentiment": "bearish",
               "sentimentLabel": "악재",
-              "imageUrl": "https://media.zenfs.com/en/tikr_258/d4f45859f36c9c43bb77510fc4a95cff"
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/2bf9686fc41fe5c802e3e605cf07f019"
             },
             {
               "title": "Chip Stocks Plunge as the SOX Falls 6.4% a Day After Topping 10,000",
@@ -1234,8 +1235,8 @@
             }
           ],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1796443262,
-          "newsAnalyzedTo": 1796499326,
+          "newsAnalyzedFrom": 1796483241,
+          "newsAnalyzedTo": 1796565001,
           "imageUrl": "https://images.financialmodelingprep.com/symbol/AVGO.png",
           "logoUrl": "https://images.financialmodelingprep.com/symbol/AVGO.png"
         },
@@ -1250,12 +1251,30 @@
           "recommendLabel": "추천",
           "stance": "recommend",
           "stanceLabel": "추천",
-          "reason": "적극 관심 — 최근 7일 호재 뉴스 3건 · 최근 1일 상승 +1.30%",
+          "reason": "적극 관심 — 최근 7일 호재 뉴스 4건 · 최근 7일 악재 뉴스 1건 · 최근 1일 상승 +1.30%",
           "price": 581.95,
           "changePct": 1.3,
-          "bullishNews": 3,
-          "bearishNews": 0,
+          "bullishNews": 4,
+          "bearishNews": 1,
           "bullishArticles": [
+            {
+              "title": "'Never bet against America': Warren Buffett bought his first stock with the Dow at 99, then bet billions on the US in the 2008 panic",
+              "summaryShort": "Buffett bought his first stock in the dark days of 1942 and bought big again during the 2008 panic.",
+              "publishedAt": 1796564670,
+              "link": "https://finance.yahoo.com/markets/article/never-bet-against-america-warren-buffett-bought-his-first-stock-with-the-dow-at-99-then-bet-billions-on-the-us-in-the-2008-panic-134430422.html",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://d29szjachogqwa.cloudfront.net/images/2026-12/4c0a6979-6166-4316-ae14-071df33e2992"
+            },
+            {
+              "title": "The Best 3 Financial Stocks to Buy for 2027",
+              "summaryShort": "One of these stocks ended near a record on Friday, but the other two trade over 20% under their highs.",
+              "publishedAt": 1796539382,
+              "link": "https://www.fool.com/investing/2026/12/06/the-best-3-financial-stocks-to-buy-for-2027/",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/75dc96fda12dc569130d181caffcf319.jpg"
+            },
             {
               "title": "Warren Buffett Warned That Many Companies Will Do Better Than Berkshire Hathaway in the Decades Ahead. Should You Still Buy the Stock?",
               "summaryShort": "The law of large numbers doesn't work in Berkshire's favor.",
@@ -1273,22 +1292,23 @@
               "sentiment": "bullish",
               "sentimentLabel": "호재",
               "imageUrl": "https://media.zenfs.com/en/benzinga_79/856efe3984c7619eedfa12316c40d290.jpg"
-            },
-            {
-              "title": "Warren Buffett Finished Buying This Stock 31 Years Ago. Here's Why It's My Top Dividend Stock to Buy for 2027.",
-              "summaryShort": "American Express has raised its quarterly dividend 58% in three years, and the business behind it looks built to keep that going.",
-              "publishedAt": 1796483102,
-              "link": "https://www.fool.com/investing/2026/12/05/warren-buffett-finished-buying-this-stock-31-years-ago-here-s-why-it-s-my-top-dividend-stock-to-buy-for-2027/",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/165677539204f6f3faa4ba5b0ca319f2.jpg"
             }
           ],
-          "bearishArticles": [],
+          "bearishArticles": [
+            {
+              "title": "Warren Buffett’s final warning as CEO: The ‘big thing we worry about’ is the US dollar ‘going to hell.’ Protect yourself",
+              "summaryShort": "Before his death, the legendary investor warned that America’s growing fiscal problems could threaten the dollar’s long-term value.",
+              "publishedAt": 1796558100,
+              "link": "https://finance.yahoo.com/markets/currencies/articles/warren-buffett-final-warning-ceo-115500089.html",
+              "sentiment": "bearish",
+              "sentimentLabel": "악재",
+              "imageUrl": "https://media.zenfs.com/en/moneywise_ecomm_711/d8ca1a3a64c6464ec2beebf3b778d63f.jpg"
+            }
+          ],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1796473202,
-          "newsAnalyzedTo": 1796521802,
-          "imageUrl": "https://media.zenfs.com/en/motleyfool.com/8cd2d869164ea26a9f96d99dd4a460ea.jpg"
+          "newsAnalyzedFrom": 1796517005,
+          "newsAnalyzedTo": 1796564670,
+          "imageUrl": "https://d29szjachogqwa.cloudfront.net/images/2026-12/4c0a6979-6166-4316-ae14-071df33e2992"
         },
         {
           "rank": 10,
@@ -1296,17 +1316,26 @@
           "name": "Eli Lilly",
           "market": "us",
           "segment": "us",
-          "score": 12,
+          "score": 14,
           "recommended": true,
           "recommendLabel": "추천",
           "stance": "recommend",
           "stanceLabel": "추천",
-          "reason": "적극 관심 — 최근 7일 호재 뉴스 5건 · 최근 1일 상승 +2.38%",
+          "reason": "적극 관심 — 최근 7일 호재 뉴스 6건 · 최근 1일 상승 +2.38%",
           "price": 1424.07,
           "changePct": 2.38,
-          "bullishNews": 5,
+          "bullishNews": 6,
           "bearishNews": 0,
           "bullishArticles": [
+            {
+              "title": "Eli Lilly Is Up 40% in a Year. Guggenheim Still Sees Room to Run to $1,553",
+              "summaryShort": "Key TakeawaysOn Dec. 4, Guggenheim raised its Eli Lilly price target to $1,553 from $1,284 and kept its Buy rating.",
+              "publishedAt": 1796540566,
+              "link": "https://www.tikr.com/blog/eli-lilly-is-up-40-in-a-year-guggenheim-still-sees-room-to-run-to-1553?ref=yahoofinance&tlnk=yf-261206-vgqf6p6g",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/871fe51621c1f77d0e46ca0c72bef407"
+            },
             {
               "title": "Everyone Is Watching Eli Lilly’s Weight-Loss Drugs. Few Are Watching Its Dividend",
               "summaryShort": "Lilly's dividend yield barely registers, yet the check keeps growing faster than almost anyone expects. Income investors weighing it agains…",
@@ -1341,21 +1370,12 @@
               "sentiment": "bullish",
               "sentimentLabel": "호재",
               "imageUrl": "https://media.zenfs.com/en/24_7_wall_st__718/9fec819aa20ef9e5ca12ffbeabcc0431.jpg"
-            },
-            {
-              "title": "Biogen Stock Hits 52-Week High Despite Mixed Lupus Drug Results",
-              "summaryShort": "BIIB jumps nearly 19% to a 52-week high as investors look past two failed lupus studies and focus on litifilimab's prospects in cutaneous l…",
-              "publishedAt": 1796397120,
-              "link": "https://finance.yahoo.com/healthcare/articles/biogen-stock-hits-52-week-151200366.html",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/zacks.com/7d0183f93b51892d562cc8047433f507.jpg_up.jpg"
             }
           ],
           "bearishArticles": [],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1796386550,
-          "newsAnalyzedTo": 1796503802,
+          "newsAnalyzedFrom": 1796397120,
+          "newsAnalyzedTo": 1796540566,
           "imageUrl": "https://images.financialmodelingprep.com/symbol/LLY.png",
           "logoUrl": "https://images.financialmodelingprep.com/symbol/LLY.png"
         }
