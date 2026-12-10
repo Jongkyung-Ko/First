@@ -2,10 +2,10 @@
   "version": 1,
   "strategyId": "rsi-divergence",
   "source": "live",
-  "savedAt": "2026-12-09T07:46:01.582911+00:00",
-  "updatedAt": "2026-12-09T07:46:01.582911+00:00",
-  "updatedAtKst": "2026-12-09T16:46:01.582911+09:00",
-  "updatedAtNy": "2026-12-09T02:46:01.582911-05:00",
+  "savedAt": "2026-12-10T01:03:19.421380+00:00",
+  "updatedAt": "2026-12-10T01:03:19.421380+00:00",
+  "updatedAtKst": "2026-12-10T10:03:19.421380+09:00",
+  "updatedAtNy": "2026-12-09T20:03:19.421380-05:00",
   "displayTimezone": "America/New_York",
   "updateSchedule": "바닥매집 18:00 · 전략 18:45~21:00(45분 간격) · 차트 21:30 (KST / 뉴욕 ET 각 현지 시각 · 갱신 표시는 뉴욕 기준)",
   "universe": "KOSPI·KOSDAQ·NASDAQ·NYSE 각 TOP 100",
@@ -40,10 +40,10 @@
       "title": "KOSPI TOP 100",
       "timezone": "Asia/Seoul",
       "updateSchedule": "매일 18:00~21:30 (KST) · 45분 간격 · 장 마감(15:30) 후",
-      "analysisDate": "2026-12-08",
-      "latestSignalDate": "2026-12-08",
+      "analysisDate": "2026-12-10",
+      "latestSignalDate": "2026-12-10",
       "activeSignals": [],
-      "activeDisplayDate": "2026-12-08",
+      "activeDisplayDate": "2026-12-10",
       "activeIsFallback": false,
       "recentSignals": [
         {
@@ -69,41 +69,17 @@
           "holdDay3ReturnPct": 8.805,
           "holdDay4ReturnPct": 9.6436,
           "holdDay5ReturnPct": 14.2558
-        },
-        {
-          "market": "kospi",
-          "currency": "KRW",
-          "pattern": "rsi_div",
-          "patternLabel": "RSI 다이버전스",
-          "ticker": "034020.KS",
-          "name": "두산에너빌리티",
-          "signalDate": "2026-11-25",
-          "close": 40000.0,
-          "closePct": -6.6511,
-          "up": false,
-          "rsi": 29.57,
-          "entryDate": "2026-11-25",
-          "entryClose": 40000.0,
-          "nextDate": "2026-11-26",
-          "nextClose": 40500.0,
-          "dayReturnPct": 1.25,
-          "directionMatch": "일치",
-          "holdDay1ReturnPct": 1.25,
-          "holdDay2ReturnPct": 9.75,
-          "holdDay3ReturnPct": 17.0,
-          "holdDay4ReturnPct": 21.25,
-          "holdDay5ReturnPct": 21.75
         }
       ],
       "matchStats": {
-        "match": 2,
+        "match": 1,
         "mismatch": 0,
-        "judged": 2,
+        "judged": 1,
         "matchRatePct": 100,
         "pending": 0
       },
       "activeCount": 0,
-      "recentCount": 2,
+      "recentCount": 1,
       "recentDays": 14,
       "scanErrors": [],
       "universeSize": 100,
@@ -114,10 +90,10 @@
       "title": "KOSDAQ TOP 100",
       "timezone": "Asia/Seoul",
       "updateSchedule": "매일 18:00~21:30 (KST) · 45분 간격 · 장 마감(15:30) 후",
-      "analysisDate": "2026-12-08",
-      "latestSignalDate": "2026-12-08",
+      "analysisDate": "2026-12-10",
+      "latestSignalDate": "2026-12-10",
       "activeSignals": [],
-      "activeDisplayDate": "2026-12-08",
+      "activeDisplayDate": "2026-12-10",
       "activeIsFallback": false,
       "recentSignals": [
         {
@@ -276,13 +252,13 @@
   },
   "activeByRegion": {
     "kr": {
-      "marketOpen": false,
+      "marketOpen": true,
       "sessionLabel": "09:00–15:30 KST",
       "timezone": "Asia/Seoul",
-      "phase": "장 마감",
-      "phaseHint": "종가 기준 T-1=2026-12-08",
-      "analysisDate": "2026-12-08",
-      "displayDate": "2026-12-08",
+      "phase": "장중",
+      "phaseHint": "당일 봉 기준 · 지금 진입·매집 관찰 구간",
+      "analysisDate": "2026-12-10",
+      "displayDate": "2026-12-10",
       "isFallback": false,
       "signals": [],
       "count": 0
@@ -304,9 +280,9 @@
   },
   "activeSignals": [],
   "activeCount": 0,
-  "analysisDate": "2026-12-08",
-  "latestSignalDate": "2026-12-08",
-  "activeDisplayDate": "2026-12-08",
+  "analysisDate": "2026-12-10",
+  "latestSignalDate": "2026-12-10",
+  "activeDisplayDate": "2026-12-10",
   "activeIsFallback": false,
   "recentSignals": [
     {
@@ -332,43 +308,19 @@
       "holdDay3ReturnPct": 8.805,
       "holdDay4ReturnPct": 9.6436,
       "holdDay5ReturnPct": 14.2558
-    },
-    {
-      "market": "kospi",
-      "currency": "KRW",
-      "pattern": "rsi_div",
-      "patternLabel": "RSI 다이버전스",
-      "ticker": "034020.KS",
-      "name": "두산에너빌리티",
-      "signalDate": "2026-11-25",
-      "close": 40000.0,
-      "closePct": -6.6511,
-      "up": false,
-      "rsi": 29.57,
-      "entryDate": "2026-11-25",
-      "entryClose": 40000.0,
-      "nextDate": "2026-11-26",
-      "nextClose": 40500.0,
-      "dayReturnPct": 1.25,
-      "directionMatch": "일치",
-      "holdDay1ReturnPct": 1.25,
-      "holdDay2ReturnPct": 9.75,
-      "holdDay3ReturnPct": 17.0,
-      "holdDay4ReturnPct": 21.25,
-      "holdDay5ReturnPct": 21.75
     }
   ],
-  "recentCount": 2,
+  "recentCount": 1,
   "scanErrors": [],
   "universeSize": 100,
   "regions": {
     "kospi": {
-      "updatedAt": "2026-12-08T22:01:34.347820+00:00",
-      "updatedAtNy": "2026-12-08T17:01:34.347820-05:00"
+      "updatedAt": "2026-12-10T01:03:19.421380+00:00",
+      "updatedAtNy": "2026-12-09T20:03:19.421380-05:00"
     },
     "kosdaq": {
-      "updatedAt": "2026-12-08T22:01:34.347820+00:00",
-      "updatedAtNy": "2026-12-08T17:01:34.347820-05:00"
+      "updatedAt": "2026-12-10T01:03:19.421380+00:00",
+      "updatedAtNy": "2026-12-09T20:03:19.421380-05:00"
     },
     "nasdaq": {
       "updatedAt": "2026-12-09T07:46:01.582911+00:00",
