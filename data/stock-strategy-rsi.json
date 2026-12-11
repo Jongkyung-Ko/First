@@ -2,10 +2,10 @@
   "version": 1,
   "strategyId": "rsi-divergence",
   "source": "live",
-  "savedAt": "2026-12-11T03:45:03.656536+00:00",
-  "updatedAt": "2026-12-11T03:45:03.656536+00:00",
-  "updatedAtKst": "2026-12-11T12:45:03.656536+09:00",
-  "updatedAtNy": "2026-12-10T22:45:03.656536-05:00",
+  "savedAt": "2026-12-11T12:09:18.136469+00:00",
+  "updatedAt": "2026-12-11T12:09:18.136469+00:00",
+  "updatedAtKst": "2026-12-11T21:09:18.136469+09:00",
+  "updatedAtNy": "2026-12-11T07:09:18.136469-05:00",
   "displayTimezone": "America/New_York",
   "updateSchedule": "바닥매집 18:00 · 전략 18:45~21:00(45분 간격) · 차트 21:30 (KST / 뉴욕 ET 각 현지 시각 · 갱신 표시는 뉴욕 기준)",
   "universe": "KOSPI·KOSDAQ·NASDAQ·NYSE 각 TOP 100",
@@ -90,10 +90,10 @@
       "title": "NASDAQ TOP 100",
       "timezone": "America/New_York",
       "updateSchedule": "매일 18:00~21:30 (뉴욕 ET) · 45분 간격 · 장 마감(16:00) 후",
-      "analysisDate": "2026-12-09",
-      "latestSignalDate": "2026-12-09",
+      "analysisDate": "2026-12-10",
+      "latestSignalDate": "2026-12-10",
       "activeSignals": [],
-      "activeDisplayDate": "2026-12-09",
+      "activeDisplayDate": "2026-12-10",
       "activeIsFallback": false,
       "recentSignals": [],
       "matchStats": {
@@ -115,9 +115,24 @@
       "title": "NYSE TOP 100",
       "timezone": "America/New_York",
       "updateSchedule": "매일 18:00~21:30 (뉴욕 ET) · 45분 간격 · 장 마감(16:00) 후",
-      "analysisDate": "2026-12-09",
-      "latestSignalDate": "2026-12-09",
+      "analysisDate": "2026-12-10",
+      "latestSignalDate": "2026-12-10",
       "activeSignals": [
+        {
+          "market": "nyse",
+          "currency": "USD",
+          "pattern": "rsi_div",
+          "patternLabel": "RSI 다이버전스",
+          "ticker": "BNS",
+          "name": "Bank of Nova Scotia",
+          "signalDate": "2026-12-10",
+          "close": 80.30000305175781,
+          "closePct": -2.8903,
+          "up": false,
+          "rsi": 25.6,
+          "entryDate": "2026-12-10",
+          "entryClose": 80.30000305175781
+        },
         {
           "market": "nyse",
           "currency": "USD",
@@ -125,16 +140,16 @@
           "patternLabel": "RSI 다이버전스",
           "ticker": "CRM",
           "name": "Salesforce",
-          "signalDate": "2026-12-09",
-          "close": 174.77000427246094,
-          "closePct": -4.6952,
+          "signalDate": "2026-12-10",
+          "close": 169.4199981689453,
+          "closePct": -3.0612,
           "up": false,
-          "rsi": 28.79,
-          "entryDate": "2026-12-09",
-          "entryClose": 174.77000427246094
+          "rsi": 26.31,
+          "entryDate": "2026-12-10",
+          "entryClose": 169.4199981689453
         }
       ],
-      "activeDisplayDate": "2026-12-09",
+      "activeDisplayDate": "2026-12-10",
       "activeIsFallback": false,
       "recentSignals": [
         {
@@ -144,13 +159,48 @@
           "patternLabel": "RSI 다이버전스",
           "ticker": "CRM",
           "name": "Salesforce",
+          "signalDate": "2026-12-10",
+          "close": 169.4199981689453,
+          "closePct": -3.0612,
+          "up": false,
+          "rsi": 26.31,
+          "entryDate": "2026-12-10",
+          "entryClose": 169.4199981689453
+        },
+        {
+          "market": "nyse",
+          "currency": "USD",
+          "pattern": "rsi_div",
+          "patternLabel": "RSI 다이버전스",
+          "ticker": "BNS",
+          "name": "Bank of Nova Scotia",
+          "signalDate": "2026-12-10",
+          "close": 80.30000305175781,
+          "closePct": -2.8903,
+          "up": false,
+          "rsi": 25.6,
+          "entryDate": "2026-12-10",
+          "entryClose": 80.30000305175781
+        },
+        {
+          "market": "nyse",
+          "currency": "USD",
+          "pattern": "rsi_div",
+          "patternLabel": "RSI 다이버전스",
+          "ticker": "CRM",
+          "name": "Salesforce",
           "signalDate": "2026-12-09",
           "close": 174.77000427246094,
           "closePct": -4.6952,
           "up": false,
           "rsi": 28.79,
           "entryDate": "2026-12-09",
-          "entryClose": 174.77000427246094
+          "entryClose": 174.77000427246094,
+          "nextDate": "2026-12-10",
+          "nextClose": 169.4199981689453,
+          "dayReturnPct": -3.0612,
+          "directionMatch": "불일치",
+          "holdDay1ReturnPct": -3.0612
         },
         {
           "market": "nyse",
@@ -171,7 +221,8 @@
           "dayReturnPct": 1.7591,
           "directionMatch": "일치",
           "holdDay1ReturnPct": 1.7591,
-          "holdDay2ReturnPct": -3.0187
+          "holdDay2ReturnPct": -3.0187,
+          "holdDay3ReturnPct": -5.9875
         },
         {
           "market": "nyse",
@@ -184,7 +235,7 @@
           "close": 82.95999908447266,
           "closePct": -1.0732,
           "up": false,
-          "rsi": 29.98,
+          "rsi": 29.97,
           "entryDate": "2026-12-07",
           "entryClose": 82.95999908447266,
           "nextDate": "2026-12-08",
@@ -192,7 +243,8 @@
           "dayReturnPct": 0.7594,
           "directionMatch": "일치",
           "holdDay1ReturnPct": 0.7594,
-          "holdDay2ReturnPct": -0.3255
+          "holdDay2ReturnPct": -0.3255,
+          "holdDay3ReturnPct": -3.2064
         },
         {
           "market": "nyse",
@@ -214,18 +266,19 @@
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -0.0111,
           "holdDay2ReturnPct": 1.7478,
-          "holdDay3ReturnPct": -3.0295
+          "holdDay3ReturnPct": -3.0295,
+          "holdDay4ReturnPct": -5.9979
         }
       ],
       "matchStats": {
         "match": 2,
-        "mismatch": 1,
-        "judged": 3,
-        "matchRatePct": 67,
-        "pending": 1
+        "mismatch": 2,
+        "judged": 4,
+        "matchRatePct": 50,
+        "pending": 2
       },
-      "activeCount": 1,
-      "recentCount": 4,
+      "activeCount": 2,
+      "recentCount": 6,
       "recentDays": 14,
       "scanErrors": [],
       "universeSize": 100,
@@ -234,11 +287,11 @@
   },
   "activeByRegion": {
     "kr": {
-      "marketOpen": true,
+      "marketOpen": false,
       "sessionLabel": "09:00–15:30 KST",
       "timezone": "Asia/Seoul",
-      "phase": "장중",
-      "phaseHint": "당일 봉 기준 · 지금 진입·매집 관찰 구간",
+      "phase": "장 마감",
+      "phaseHint": "종가 기준 T-1=2026-12-11",
       "analysisDate": "2026-12-11",
       "displayDate": "2026-12-11",
       "isFallback": false,
@@ -250,9 +303,9 @@
       "sessionLabel": "09:30–16:00 뉴욕(ET)",
       "timezone": "America/New_York",
       "phase": "장 마감",
-      "phaseHint": "종가 기준 T-1=2026-12-09",
-      "analysisDate": "2026-12-09",
-      "displayDate": "2026-12-09",
+      "phaseHint": "종가 기준 T-1=2026-12-10",
+      "analysisDate": "2026-12-10",
+      "displayDate": "2026-12-10",
       "isFallback": false,
       "signals": [
         {
@@ -260,20 +313,37 @@
           "currency": "USD",
           "pattern": "rsi_div",
           "patternLabel": "RSI 다이버전스",
+          "ticker": "BNS",
+          "name": "Bank of Nova Scotia",
+          "signalDate": "2026-12-10",
+          "close": 80.30000305175781,
+          "closePct": -2.8903,
+          "up": false,
+          "rsi": 25.6,
+          "entryDate": "2026-12-10",
+          "entryClose": 80.30000305175781,
+          "exchange": "NYSE",
+          "segment": "nyse"
+        },
+        {
+          "market": "nyse",
+          "currency": "USD",
+          "pattern": "rsi_div",
+          "patternLabel": "RSI 다이버전스",
           "ticker": "CRM",
           "name": "Salesforce",
-          "signalDate": "2026-12-09",
-          "close": 174.77000427246094,
-          "closePct": -4.6952,
+          "signalDate": "2026-12-10",
+          "close": 169.4199981689453,
+          "closePct": -3.0612,
           "up": false,
-          "rsi": 28.79,
-          "entryDate": "2026-12-09",
-          "entryClose": 174.77000427246094,
+          "rsi": 26.31,
+          "entryDate": "2026-12-10",
+          "entryClose": 169.4199981689453,
           "exchange": "NYSE",
           "segment": "nyse"
         }
       ],
-      "count": 1
+      "count": 2
     },
     "combined": [
       {
@@ -281,20 +351,37 @@
         "currency": "USD",
         "pattern": "rsi_div",
         "patternLabel": "RSI 다이버전스",
+        "ticker": "BNS",
+        "name": "Bank of Nova Scotia",
+        "signalDate": "2026-12-10",
+        "close": 80.30000305175781,
+        "closePct": -2.8903,
+        "up": false,
+        "rsi": 25.6,
+        "entryDate": "2026-12-10",
+        "entryClose": 80.30000305175781,
+        "exchange": "NYSE",
+        "segment": "nyse"
+      },
+      {
+        "market": "nyse",
+        "currency": "USD",
+        "pattern": "rsi_div",
+        "patternLabel": "RSI 다이버전스",
         "ticker": "CRM",
         "name": "Salesforce",
-        "signalDate": "2026-12-09",
-        "close": 174.77000427246094,
-        "closePct": -4.6952,
+        "signalDate": "2026-12-10",
+        "close": 169.4199981689453,
+        "closePct": -3.0612,
         "up": false,
-        "rsi": 28.79,
-        "entryDate": "2026-12-09",
-        "entryClose": 174.77000427246094,
+        "rsi": 26.31,
+        "entryDate": "2026-12-10",
+        "entryClose": 169.4199981689453,
         "exchange": "NYSE",
         "segment": "nyse"
       }
     ],
-    "count": 1
+    "count": 2
   },
   "activeSignals": [
     {
@@ -302,20 +389,37 @@
       "currency": "USD",
       "pattern": "rsi_div",
       "patternLabel": "RSI 다이버전스",
+      "ticker": "BNS",
+      "name": "Bank of Nova Scotia",
+      "signalDate": "2026-12-10",
+      "close": 80.30000305175781,
+      "closePct": -2.8903,
+      "up": false,
+      "rsi": 25.6,
+      "entryDate": "2026-12-10",
+      "entryClose": 80.30000305175781,
+      "exchange": "NYSE",
+      "segment": "nyse"
+    },
+    {
+      "market": "nyse",
+      "currency": "USD",
+      "pattern": "rsi_div",
+      "patternLabel": "RSI 다이버전스",
       "ticker": "CRM",
       "name": "Salesforce",
-      "signalDate": "2026-12-09",
-      "close": 174.77000427246094,
-      "closePct": -4.6952,
+      "signalDate": "2026-12-10",
+      "close": 169.4199981689453,
+      "closePct": -3.0612,
       "up": false,
-      "rsi": 28.79,
-      "entryDate": "2026-12-09",
-      "entryClose": 174.77000427246094,
+      "rsi": 26.31,
+      "entryDate": "2026-12-10",
+      "entryClose": 169.4199981689453,
       "exchange": "NYSE",
       "segment": "nyse"
     }
   ],
-  "activeCount": 1,
+  "activeCount": 2,
   "analysisDate": "2026-12-11",
   "latestSignalDate": "2026-12-11",
   "activeDisplayDate": "2026-12-11",
@@ -334,12 +438,12 @@
       "updatedAtNy": "2026-12-10T22:45:03.656536-05:00"
     },
     "nasdaq": {
-      "updatedAt": "2026-12-10T11:22:30.803818+00:00",
-      "updatedAtNy": "2026-12-10T06:22:30.803818-05:00"
+      "updatedAt": "2026-12-11T12:09:18.136469+00:00",
+      "updatedAtNy": "2026-12-11T07:09:18.136469-05:00"
     },
     "nyse": {
-      "updatedAt": "2026-12-10T11:22:30.803818+00:00",
-      "updatedAtNy": "2026-12-10T06:22:30.803818-05:00"
+      "updatedAt": "2026-12-11T12:09:18.136469+00:00",
+      "updatedAtNy": "2026-12-11T07:09:18.136469-05:00"
     }
   }
 }
