@@ -1,9 +1,9 @@
 {
   "version": 6,
   "source": "snapshot",
-  "savedAt": "2026-12-10T10:02:13.567106+00:00",
-  "updatedAt": "2026-12-10T10:02:55.753529+00:00",
-  "updatedAtKst": "2026-12-10T19:02:55.753529+09:00",
+  "savedAt": "2026-12-11T02:09:00.597100+00:00",
+  "updatedAt": "2026-12-11T02:09:31.662695+00:00",
+  "updatedAtKst": "2026-12-11T11:09:31.662695+09:00",
   "updateSchedule": "KOSPI·KOSDAQ 매일 18:00 (KST) · NASDAQ·NYSE 매일 18:00 (ET) · 장중·종가 T-2·T-1",
   "timezone": "Asia/Seoul",
   "strategy": {
@@ -88,7 +88,9 @@
           "nextClose": 332500.0,
           "dayReturnPct": 1.9939,
           "directionMatch": "일치",
-          "holdDay1ReturnPct": 1.9939
+          "holdDay1ReturnPct": 1.9939,
+          "holdDay2ReturnPct": 4.2945,
+          "holdDay3ReturnPct": 3.0675
         },
         {
           "market": "kospi",
@@ -114,7 +116,9 @@
           "dayReturnPct": 7.947,
           "directionMatch": "일치",
           "holdDay1ReturnPct": 7.947,
-          "holdDay2ReturnPct": 10.0993
+          "holdDay2ReturnPct": 10.0993,
+          "holdDay3ReturnPct": 12.5828,
+          "holdDay4ReturnPct": 11.2583
         },
         {
           "market": "kospi",
@@ -142,7 +146,8 @@
           "holdDay1ReturnPct": -1.9221,
           "holdDay2ReturnPct": -0.9105,
           "holdDay3ReturnPct": 0.0506,
-          "holdDay4ReturnPct": 0.4047
+          "holdDay4ReturnPct": 0.4047,
+          "holdDay5ReturnPct": 1.9221
         },
         {
           "market": "kospi",
@@ -268,7 +273,13 @@
           "closePct": -0.7394,
           "up": false,
           "entryDate": "2026-12-09",
-          "entryClose": 26850.0
+          "entryClose": 26850.0,
+          "nextDate": "2026-12-10",
+          "nextClose": 26950.0,
+          "dayReturnPct": 0.3724,
+          "directionMatch": "일치",
+          "holdDay1ReturnPct": 0.3724,
+          "holdDay2ReturnPct": -1.8622
         },
         {
           "market": "kosdaq",
@@ -288,7 +299,13 @@
           "closePct": -2.7675,
           "up": false,
           "entryDate": "2026-12-09",
-          "entryClose": 26350.0
+          "entryClose": 26350.0,
+          "nextDate": "2026-12-10",
+          "nextClose": 26000.0,
+          "dayReturnPct": -1.3283,
+          "directionMatch": "불일치",
+          "holdDay1ReturnPct": -1.3283,
+          "holdDay2ReturnPct": -7.4004
         },
         {
           "market": "kosdaq",
@@ -313,7 +330,9 @@
           "nextClose": 20900.0,
           "dayReturnPct": -0.9479,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -0.9479
+          "holdDay1ReturnPct": -0.9479,
+          "holdDay2ReturnPct": -3.0806,
+          "holdDay3ReturnPct": -6.6351
         },
         {
           "market": "kosdaq",
@@ -357,51 +376,10 @@
       "title": "NASDAQ TOP 100",
       "timezone": "America/New_York",
       "updateSchedule": "매일 18:00 (ET) · 장 마감(16:00) 후 T-2·T-1 분석",
-      "analysisDate": "2026-12-09",
-      "latestSignalDate": "2026-12-09",
-      "activeSignals": [
-        {
-          "market": "nasdaq",
-          "currency": "USD",
-          "pattern": "B",
-          "patternLabel": "패턴 B",
-          "ticker": "TTWO",
-          "name": "Take-Two",
-          "signalDate": "2026-12-09",
-          "day2": "2026-12-08",
-          "day1": "2026-12-09",
-          "vol2": 15.534,
-          "vol1": 17.6637,
-          "sma5_2": -0.3014,
-          "sma5_1": 0.0188,
-          "close": 240.50999450683594,
-          "closePct": 1.3783,
-          "up": true,
-          "entryDate": "2026-12-09",
-          "entryClose": 240.50999450683594
-        },
-        {
-          "market": "nasdaq",
-          "currency": "USD",
-          "pattern": "B",
-          "patternLabel": "패턴 B",
-          "ticker": "CDNS",
-          "name": "Cadence",
-          "signalDate": "2026-12-09",
-          "day2": "2026-12-08",
-          "day1": "2026-12-09",
-          "vol2": 15.8155,
-          "vol1": 13.5901,
-          "sma5_2": -0.3401,
-          "sma5_1": 0.3174,
-          "close": 311.8699951171875,
-          "closePct": 1.5863,
-          "up": true,
-          "entryDate": "2026-12-09",
-          "entryClose": 311.8699951171875
-        }
-      ],
-      "activeDisplayDate": "2026-12-09",
+      "analysisDate": "2026-12-10",
+      "latestSignalDate": "2026-12-10",
+      "activeSignals": [],
+      "activeDisplayDate": "2026-12-10",
       "activeIsFallback": false,
       "recentSignals": [
         {
@@ -499,7 +477,7 @@
           "holdDay4ReturnPct": 2.578
         }
       ],
-      "activeCount": 2,
+      "activeCount": 0,
       "recentCount": 4,
       "recentDays": 14,
       "scanErrors": [],
@@ -511,10 +489,10 @@
       "title": "NYSE TOP 100",
       "timezone": "America/New_York",
       "updateSchedule": "매일 18:00 (ET) · 장 마감(16:00) 후 T-2·T-1 분석",
-      "analysisDate": "2026-12-09",
-      "latestSignalDate": "2026-12-09",
+      "analysisDate": "2026-12-10",
+      "latestSignalDate": "2026-12-10",
       "activeSignals": [],
-      "activeDisplayDate": "2026-12-09",
+      "activeDisplayDate": "2026-12-10",
       "activeIsFallback": false,
       "recentSignals": [
         {
@@ -553,11 +531,11 @@
   },
   "activeByRegion": {
     "kr": {
-      "marketOpen": false,
+      "marketOpen": true,
       "sessionLabel": "09:00–15:30 KST",
       "timezone": "Asia/Seoul",
-      "phase": "장 마감",
-      "phaseHint": "종가 기준 T-1=2026-12-10",
+      "phase": "장중",
+      "phaseHint": "당일 봉 기준 · 매집 관찰 구간",
       "analysisDate": "2026-12-10",
       "displayDate": "2026-12-10",
       "isFallback": false,
@@ -569,153 +547,18 @@
       "sessionLabel": "09:30–16:00 ET",
       "timezone": "America/New_York",
       "phase": "장 마감",
-      "phaseHint": "종가 기준 T-1=2026-12-09",
-      "analysisDate": "2026-12-09",
-      "displayDate": "2026-12-09",
+      "phaseHint": "종가 기준 T-1=2026-12-10",
+      "analysisDate": "2026-12-10",
+      "displayDate": "2026-12-10",
       "isFallback": false,
-      "signals": [
-        {
-          "market": "nasdaq",
-          "currency": "USD",
-          "pattern": "B",
-          "patternLabel": "패턴 B",
-          "ticker": "CDNS",
-          "name": "Cadence",
-          "signalDate": "2026-12-09",
-          "day2": "2026-12-08",
-          "day1": "2026-12-09",
-          "vol2": 15.8155,
-          "vol1": 13.5901,
-          "sma5_2": -0.3401,
-          "sma5_1": 0.3174,
-          "close": 311.8699951171875,
-          "closePct": 1.5863,
-          "up": true,
-          "entryDate": "2026-12-09",
-          "entryClose": 311.8699951171875,
-          "exchange": "NASDAQ",
-          "segment": "nasdaq"
-        },
-        {
-          "market": "nasdaq",
-          "currency": "USD",
-          "pattern": "B",
-          "patternLabel": "패턴 B",
-          "ticker": "TTWO",
-          "name": "Take-Two",
-          "signalDate": "2026-12-09",
-          "day2": "2026-12-08",
-          "day1": "2026-12-09",
-          "vol2": 15.534,
-          "vol1": 17.6637,
-          "sma5_2": -0.3014,
-          "sma5_1": 0.0188,
-          "close": 240.50999450683594,
-          "closePct": 1.3783,
-          "up": true,
-          "entryDate": "2026-12-09",
-          "entryClose": 240.50999450683594,
-          "exchange": "NASDAQ",
-          "segment": "nasdaq"
-        }
-      ],
-      "count": 2
+      "signals": [],
+      "count": 0
     },
-    "combined": [
-      {
-        "market": "nasdaq",
-        "currency": "USD",
-        "pattern": "B",
-        "patternLabel": "패턴 B",
-        "ticker": "CDNS",
-        "name": "Cadence",
-        "signalDate": "2026-12-09",
-        "day2": "2026-12-08",
-        "day1": "2026-12-09",
-        "vol2": 15.8155,
-        "vol1": 13.5901,
-        "sma5_2": -0.3401,
-        "sma5_1": 0.3174,
-        "close": 311.8699951171875,
-        "closePct": 1.5863,
-        "up": true,
-        "entryDate": "2026-12-09",
-        "entryClose": 311.8699951171875,
-        "exchange": "NASDAQ",
-        "segment": "nasdaq"
-      },
-      {
-        "market": "nasdaq",
-        "currency": "USD",
-        "pattern": "B",
-        "patternLabel": "패턴 B",
-        "ticker": "TTWO",
-        "name": "Take-Two",
-        "signalDate": "2026-12-09",
-        "day2": "2026-12-08",
-        "day1": "2026-12-09",
-        "vol2": 15.534,
-        "vol1": 17.6637,
-        "sma5_2": -0.3014,
-        "sma5_1": 0.0188,
-        "close": 240.50999450683594,
-        "closePct": 1.3783,
-        "up": true,
-        "entryDate": "2026-12-09",
-        "entryClose": 240.50999450683594,
-        "exchange": "NASDAQ",
-        "segment": "nasdaq"
-      }
-    ],
-    "count": 2
+    "combined": [],
+    "count": 0
   },
-  "activeSignals": [
-    {
-      "market": "nasdaq",
-      "currency": "USD",
-      "pattern": "B",
-      "patternLabel": "패턴 B",
-      "ticker": "CDNS",
-      "name": "Cadence",
-      "signalDate": "2026-12-09",
-      "day2": "2026-12-08",
-      "day1": "2026-12-09",
-      "vol2": 15.8155,
-      "vol1": 13.5901,
-      "sma5_2": -0.3401,
-      "sma5_1": 0.3174,
-      "close": 311.8699951171875,
-      "closePct": 1.5863,
-      "up": true,
-      "entryDate": "2026-12-09",
-      "entryClose": 311.8699951171875,
-      "exchange": "NASDAQ",
-      "segment": "nasdaq"
-    },
-    {
-      "market": "nasdaq",
-      "currency": "USD",
-      "pattern": "B",
-      "patternLabel": "패턴 B",
-      "ticker": "TTWO",
-      "name": "Take-Two",
-      "signalDate": "2026-12-09",
-      "day2": "2026-12-08",
-      "day1": "2026-12-09",
-      "vol2": 15.534,
-      "vol1": 17.6637,
-      "sma5_2": -0.3014,
-      "sma5_1": 0.0188,
-      "close": 240.50999450683594,
-      "closePct": 1.3783,
-      "up": true,
-      "entryDate": "2026-12-09",
-      "entryClose": 240.50999450683594,
-      "exchange": "NASDAQ",
-      "segment": "nasdaq"
-    }
-  ],
-  "activeCount": 2,
+  "activeSignals": [],
+  "activeCount": 0,
   "analysisDate": "2026-12-10",
   "latestSignalDate": "2026-12-10",
   "activeDisplayDate": "2026-12-10",
@@ -744,7 +587,9 @@
       "nextClose": 332500.0,
       "dayReturnPct": 1.9939,
       "directionMatch": "일치",
-      "holdDay1ReturnPct": 1.9939
+      "holdDay1ReturnPct": 1.9939,
+      "holdDay2ReturnPct": 4.2945,
+      "holdDay3ReturnPct": 3.0675
     },
     {
       "market": "kospi",
@@ -770,7 +615,9 @@
       "dayReturnPct": 7.947,
       "directionMatch": "일치",
       "holdDay1ReturnPct": 7.947,
-      "holdDay2ReturnPct": 10.0993
+      "holdDay2ReturnPct": 10.0993,
+      "holdDay3ReturnPct": 12.5828,
+      "holdDay4ReturnPct": 11.2583
     },
     {
       "market": "kospi",
@@ -798,7 +645,8 @@
       "holdDay1ReturnPct": -1.9221,
       "holdDay2ReturnPct": -0.9105,
       "holdDay3ReturnPct": 0.0506,
-      "holdDay4ReturnPct": 0.4047
+      "holdDay4ReturnPct": 0.4047,
+      "holdDay5ReturnPct": 1.9221
     },
     {
       "market": "kospi",
@@ -893,7 +741,7 @@
   "universeSize": 100,
   "regions": {
     "kr": {
-      "updatedAt": "2026-12-09T23:46:05.522369+00:00",
+      "updatedAt": "2026-12-11T02:09:00.597100+00:00",
       "marketKeys": [
         "kospi",
         "kosdaq"
