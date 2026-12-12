@@ -2,10 +2,10 @@
   "version": 1,
   "strategyId": "candle-support",
   "source": "live",
-  "savedAt": "2026-12-12T03:38:26.889326+00:00",
-  "updatedAt": "2026-12-12T03:38:26.889326+00:00",
-  "updatedAtKst": "2026-12-12T12:38:26.889326+09:00",
-  "updatedAtNy": "2026-12-11T22:38:26.889326-05:00",
+  "savedAt": "2026-12-12T12:22:26.918622+00:00",
+  "updatedAt": "2026-12-12T12:22:26.918622+00:00",
+  "updatedAtKst": "2026-12-12T21:22:26.918622+09:00",
+  "updatedAtNy": "2026-12-12T07:22:26.918622-05:00",
   "displayTimezone": "America/New_York",
   "updateSchedule": "바닥매집 18:00 · 전략 18:45~21:00(45분 간격) · 차트 21:30 (KST / 뉴욕 ET 각 현지 시각 · 갱신 표시는 뉴욕 기준)",
   "universe": "KOSPI·KOSDAQ·NASDAQ·NYSE 각 TOP 100",
@@ -2275,12 +2275,47 @@
       "title": "NASDAQ TOP 100",
       "timezone": "America/New_York",
       "updateSchedule": "매일 18:00~21:30 (뉴욕 ET) · 45분 간격 · 장 마감(16:00) 후",
-      "analysisDate": "2026-12-10",
-      "latestSignalDate": "2026-12-10",
-      "activeSignals": [],
-      "activeDisplayDate": "2026-12-10",
+      "analysisDate": "2026-12-11",
+      "latestSignalDate": "2026-12-11",
+      "activeSignals": [
+        {
+          "market": "nasdaq",
+          "currency": "USD",
+          "pattern": "bullish_engulfing",
+          "patternLabel": "상승 장악형",
+          "supportType": "SMA20",
+          "ticker": "CTAS",
+          "name": "Cintas",
+          "signalDate": "2026-12-11",
+          "close": 223.08999633789062,
+          "closePct": 1.2665,
+          "up": true,
+          "sma20": 223.1435,
+          "sma60": 214.7567,
+          "entryDate": "2026-12-11",
+          "entryClose": 223.08999633789062
+        }
+      ],
+      "activeDisplayDate": "2026-12-11",
       "activeIsFallback": false,
       "recentSignals": [
+        {
+          "market": "nasdaq",
+          "currency": "USD",
+          "pattern": "bullish_engulfing",
+          "patternLabel": "상승 장악형",
+          "supportType": "SMA20",
+          "ticker": "CTAS",
+          "name": "Cintas",
+          "signalDate": "2026-12-11",
+          "close": 223.08999633789062,
+          "closePct": 1.2665,
+          "up": true,
+          "sma20": 223.1435,
+          "sma60": 214.7567,
+          "entryDate": "2026-12-11",
+          "entryClose": 223.08999633789062
+        },
         {
           "market": "nasdaq",
           "currency": "USD",
@@ -2301,7 +2336,8 @@
           "nextClose": 161.42999267578125,
           "dayReturnPct": -1.0542,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -1.0542
+          "holdDay1ReturnPct": -1.0542,
+          "holdDay2ReturnPct": -2.9911
         },
         {
           "market": "nasdaq",
@@ -2323,7 +2359,8 @@
           "nextClose": 145.1699981689453,
           "dayReturnPct": -5.6603,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -5.6603
+          "holdDay1ReturnPct": -5.6603,
+          "holdDay2ReturnPct": -3.2623
         },
         {
           "market": "nasdaq",
@@ -2345,7 +2382,8 @@
           "nextClose": 1289.4599609375,
           "dayReturnPct": -5.0331,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -5.0331
+          "holdDay1ReturnPct": -5.0331,
+          "holdDay2ReturnPct": 0.2511
         },
         {
           "market": "nasdaq",
@@ -2367,7 +2405,8 @@
           "nextClose": 51.689998626708984,
           "dayReturnPct": -3.2747,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -3.2747
+          "holdDay1ReturnPct": -3.2747,
+          "holdDay2ReturnPct": -1.9274
         },
         {
           "market": "nasdaq",
@@ -2389,7 +2428,8 @@
           "nextClose": 180.5,
           "dayReturnPct": -0.9602,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -0.9602
+          "holdDay1ReturnPct": -0.9602,
+          "holdDay2ReturnPct": -6.6996
         },
         {
           "market": "nasdaq",
@@ -2411,7 +2451,8 @@
           "nextClose": 220.3000030517578,
           "dayReturnPct": -1.6606,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -1.6606
+          "holdDay1ReturnPct": -1.6606,
+          "holdDay2ReturnPct": -0.4151
         },
         {
           "market": "nasdaq",
@@ -2433,7 +2474,8 @@
           "nextClose": 46.720001220703125,
           "dayReturnPct": -4.1051,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -4.1051
+          "holdDay1ReturnPct": -4.1051,
+          "holdDay2ReturnPct": -4.7824
         },
         {
           "market": "nasdaq",
@@ -2455,7 +2497,8 @@
           "nextClose": 151.5800018310547,
           "dayReturnPct": -2.4707,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -2.4707
+          "holdDay1ReturnPct": -2.4707,
+          "holdDay2ReturnPct": 0.0322
         },
         {
           "market": "nasdaq",
@@ -2477,7 +2520,8 @@
           "nextClose": 124.06999969482422,
           "dayReturnPct": -2.8198,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -2.8198
+          "holdDay1ReturnPct": -2.8198,
+          "holdDay2ReturnPct": -5.0913
         },
         {
           "market": "nasdaq",
@@ -2499,7 +2543,8 @@
           "nextClose": 341.42999267578125,
           "dayReturnPct": -3.0772,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -3.0772
+          "holdDay1ReturnPct": -3.0772,
+          "holdDay2ReturnPct": -3.8664
         },
         {
           "market": "nasdaq",
@@ -2522,7 +2567,8 @@
           "dayReturnPct": -1.3331,
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -1.3331,
-          "holdDay2ReturnPct": -2.4995
+          "holdDay2ReturnPct": -2.4995,
+          "holdDay3ReturnPct": -3.3026
         },
         {
           "market": "nasdaq",
@@ -2545,7 +2591,8 @@
           "dayReturnPct": -2.4907,
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -2.4907,
-          "holdDay2ReturnPct": -6.5057
+          "holdDay2ReturnPct": -6.5057,
+          "holdDay3ReturnPct": -4.8444
         },
         {
           "market": "nasdaq",
@@ -2568,7 +2615,8 @@
           "dayReturnPct": -0.882,
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -0.882,
-          "holdDay2ReturnPct": -4.4013
+          "holdDay2ReturnPct": -4.4013,
+          "holdDay3ReturnPct": -0.9595
         },
         {
           "market": "nasdaq",
@@ -2591,7 +2639,8 @@
           "dayReturnPct": -0.7247,
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -0.7247,
-          "holdDay2ReturnPct": -3.6773
+          "holdDay2ReturnPct": -3.6773,
+          "holdDay3ReturnPct": -2.7136
         },
         {
           "market": "nasdaq",
@@ -2614,7 +2663,8 @@
           "dayReturnPct": -0.5028,
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -0.5028,
-          "holdDay2ReturnPct": -3.5645
+          "holdDay2ReturnPct": -3.5645,
+          "holdDay3ReturnPct": -4.3497
         },
         {
           "market": "nasdaq",
@@ -2638,7 +2688,8 @@
           "directionMatch": "일치",
           "holdDay1ReturnPct": 2.3875,
           "holdDay2ReturnPct": 2.1383,
-          "holdDay3ReturnPct": -0.1968
+          "holdDay3ReturnPct": -0.1968,
+          "holdDay4ReturnPct": 1.8497
         },
         {
           "market": "nasdaq",
@@ -2663,7 +2714,8 @@
           "holdDay1ReturnPct": -2.5148,
           "holdDay2ReturnPct": -1.5334,
           "holdDay3ReturnPct": -0.3885,
-          "holdDay4ReturnPct": -4.4776
+          "holdDay4ReturnPct": -4.4776,
+          "holdDay5ReturnPct": -5.1523
         },
         {
           "market": "nasdaq",
@@ -3288,225 +3340,17 @@
           "holdDay3ReturnPct": 0.7282,
           "holdDay4ReturnPct": 2.2584,
           "holdDay5ReturnPct": 1.1939
-        },
-        {
-          "market": "nasdaq",
-          "currency": "USD",
-          "pattern": "hammer",
-          "patternLabel": "망치형",
-          "supportType": "SMA20",
-          "ticker": "PLTR",
-          "name": "Palantir",
-          "signalDate": "2026-11-27",
-          "close": 172.1699981689453,
-          "closePct": 5.2448,
-          "up": true,
-          "sma20": 165.1,
-          "sma60": 180.8182,
-          "entryDate": "2026-11-27",
-          "entryClose": 172.1699981689453,
-          "nextDate": "2026-11-30",
-          "nextClose": 168.38999938964844,
-          "dayReturnPct": -2.1955,
-          "directionMatch": "불일치",
-          "holdDay1ReturnPct": -2.1955,
-          "holdDay2ReturnPct": 4.8673,
-          "holdDay3ReturnPct": 6.7782,
-          "holdDay4ReturnPct": 5.5759,
-          "holdDay5ReturnPct": 3.3397
-        },
-        {
-          "market": "nasdaq",
-          "currency": "USD",
-          "pattern": "bullish_engulfing",
-          "patternLabel": "상승 장악형",
-          "supportType": "SMA20",
-          "ticker": "PEP",
-          "name": "PepsiCo",
-          "signalDate": "2026-11-27",
-          "close": 144.60000610351562,
-          "closePct": 0.4655,
-          "up": true,
-          "sma20": 141.9955,
-          "sma60": 135.0532,
-          "entryDate": "2026-11-27",
-          "entryClose": 144.60000610351562,
-          "nextDate": "2026-11-30",
-          "nextClose": 142.19000244140625,
-          "dayReturnPct": -1.6667,
-          "directionMatch": "불일치",
-          "holdDay1ReturnPct": -1.6667,
-          "holdDay2ReturnPct": -2.296,
-          "holdDay3ReturnPct": -2.2338,
-          "holdDay4ReturnPct": -3.5201,
-          "holdDay5ReturnPct": -4.4468
-        },
-        {
-          "market": "nasdaq",
-          "currency": "USD",
-          "pattern": "hammer",
-          "patternLabel": "망치형",
-          "supportType": "SMA60",
-          "ticker": "PCAR",
-          "name": "PACCAR",
-          "signalDate": "2026-11-27",
-          "close": 109.97000122070312,
-          "closePct": 1.8712,
-          "up": true,
-          "sma20": 105.0345,
-          "sma60": 109.9955,
-          "entryDate": "2026-11-27",
-          "entryClose": 109.97000122070312,
-          "nextDate": "2026-11-30",
-          "nextClose": 107.55000305175781,
-          "dayReturnPct": -2.2006,
-          "directionMatch": "불일치",
-          "holdDay1ReturnPct": -2.2006,
-          "holdDay2ReturnPct": 0.6274,
-          "holdDay3ReturnPct": -0.7184,
-          "holdDay4ReturnPct": 2.8553,
-          "holdDay5ReturnPct": 3.3827
-        },
-        {
-          "market": "nasdaq",
-          "currency": "USD",
-          "pattern": "hammer",
-          "patternLabel": "망치형",
-          "supportType": "SMA20",
-          "ticker": "ODFL",
-          "name": "Old Dominion",
-          "signalDate": "2026-11-27",
-          "close": 176.00999450683594,
-          "closePct": 0.7729,
-          "up": true,
-          "sma20": 172.5815,
-          "sma60": 177.9623,
-          "entryDate": "2026-11-27",
-          "entryClose": 176.00999450683594,
-          "nextDate": "2026-11-30",
-          "nextClose": 175.88999938964844,
-          "dayReturnPct": -0.0682,
-          "directionMatch": "불일치",
-          "holdDay1ReturnPct": -0.0682,
-          "holdDay2ReturnPct": 3.977,
-          "holdDay3ReturnPct": 4.5793,
-          "holdDay4ReturnPct": 5.352,
-          "holdDay5ReturnPct": 3.3578
-        },
-        {
-          "market": "nasdaq",
-          "currency": "USD",
-          "pattern": "hammer",
-          "patternLabel": "망치형",
-          "supportType": "SMA20",
-          "ticker": "FAST",
-          "name": "Fastenal",
-          "signalDate": "2026-11-27",
-          "close": 53.40999984741211,
-          "closePct": 0.9069,
-          "up": true,
-          "sma20": 53.4455,
-          "sma60": 51.4977,
-          "entryDate": "2026-11-27",
-          "entryClose": 53.40999984741211,
-          "nextDate": "2026-11-30",
-          "nextClose": 52.86000061035156,
-          "dayReturnPct": -1.0298,
-          "directionMatch": "불일치",
-          "holdDay1ReturnPct": -1.0298,
-          "holdDay2ReturnPct": 0.1498,
-          "holdDay3ReturnPct": -0.2808,
-          "holdDay4ReturnPct": 0.3745,
-          "holdDay5ReturnPct": 1.7225
-        },
-        {
-          "market": "nasdaq",
-          "currency": "USD",
-          "pattern": "hammer",
-          "patternLabel": "망치형",
-          "supportType": "SMA20",
-          "ticker": "DXCM",
-          "name": "DexCom",
-          "signalDate": "2026-11-27",
-          "close": 85.1500015258789,
-          "closePct": 0.3654,
-          "up": true,
-          "sma20": 82.558,
-          "sma60": 84.1237,
-          "entryDate": "2026-11-27",
-          "entryClose": 85.1500015258789,
-          "nextDate": "2026-11-30",
-          "nextClose": 82.51000213623047,
-          "dayReturnPct": -3.1004,
-          "directionMatch": "불일치",
-          "holdDay1ReturnPct": -3.1004,
-          "holdDay2ReturnPct": -0.3876,
-          "holdDay3ReturnPct": -0.0705,
-          "holdDay4ReturnPct": -15.9836,
-          "holdDay5ReturnPct": -14.8327
-        },
-        {
-          "market": "nasdaq",
-          "currency": "USD",
-          "pattern": "bullish_engulfing",
-          "patternLabel": "상승 장악형",
-          "supportType": "SMA20",
-          "ticker": "COST",
-          "name": "Costco",
-          "signalDate": "2026-11-27",
-          "close": 1097.81005859375,
-          "closePct": 1.0121,
-          "up": true,
-          "sma20": 1077.336,
-          "sma60": 986.198,
-          "entryDate": "2026-11-27",
-          "entryClose": 1097.81005859375,
-          "nextDate": "2026-11-30",
-          "nextClose": 1079.72998046875,
-          "dayReturnPct": -1.6469,
-          "directionMatch": "불일치",
-          "holdDay1ReturnPct": -1.6469,
-          "holdDay2ReturnPct": -1.8901,
-          "holdDay3ReturnPct": -0.685,
-          "holdDay4ReturnPct": -0.2323,
-          "holdDay5ReturnPct": 0.6586
-        },
-        {
-          "market": "nasdaq",
-          "currency": "USD",
-          "pattern": "bullish_engulfing",
-          "patternLabel": "상승 장악형",
-          "supportType": "SMA20",
-          "ticker": "AMGN",
-          "name": "Amgen",
-          "signalDate": "2026-11-27",
-          "close": 474.0799865722656,
-          "closePct": 1.0315,
-          "up": true,
-          "sma20": 461.405,
-          "sma60": 430.238,
-          "entryDate": "2026-11-27",
-          "entryClose": 474.0799865722656,
-          "nextDate": "2026-11-30",
-          "nextClose": 466.5199890136719,
-          "dayReturnPct": -1.5947,
-          "directionMatch": "불일치",
-          "holdDay1ReturnPct": -1.5947,
-          "holdDay2ReturnPct": -1.5715,
-          "holdDay3ReturnPct": 1.755,
-          "holdDay4ReturnPct": 0.7256,
-          "holdDay5ReturnPct": 2.3772
         }
       ],
       "matchStats": {
         "match": 14,
-        "mismatch": 35,
-        "judged": 49,
-        "matchRatePct": 29,
-        "pending": 0
+        "mismatch": 27,
+        "judged": 41,
+        "matchRatePct": 34,
+        "pending": 1
       },
-      "activeCount": 0,
-      "recentCount": 49,
+      "activeCount": 1,
+      "recentCount": 42,
       "recentDays": 14,
       "scanErrors": [],
       "universeSize": 100,
@@ -3517,33 +3361,50 @@
       "title": "NYSE TOP 100",
       "timezone": "America/New_York",
       "updateSchedule": "매일 18:00~21:30 (뉴욕 ET) · 45분 간격 · 장 마감(16:00) 후",
-      "analysisDate": "2026-12-10",
-      "latestSignalDate": "2026-12-10",
+      "analysisDate": "2026-12-11",
+      "latestSignalDate": "2026-12-11",
       "activeSignals": [
         {
           "market": "nyse",
           "currency": "USD",
-          "pattern": "bullish_engulfing",
-          "patternLabel": "상승 장악형",
+          "pattern": "morning_star",
+          "patternLabel": "샛별형",
           "supportType": "SMA20",
-          "ticker": "MCD",
-          "name": "McDonald's",
-          "signalDate": "2026-12-10",
-          "close": 283.32000732421875,
-          "closePct": 0.3613,
+          "ticker": "T",
+          "name": "AT&T",
+          "signalDate": "2026-12-11",
+          "close": 22.530000686645508,
+          "closePct": 0.267,
           "up": true,
-          "sma20": 278.3215,
-          "sma60": 258.3983,
-          "entryDate": "2026-12-10",
-          "entryClose": 283.32000732421875
+          "sma20": 22.6105,
+          "sma60": 22.925,
+          "entryDate": "2026-12-11",
+          "entryClose": 22.530000686645508
         }
       ],
-      "activeDisplayDate": "2026-12-10",
+      "activeDisplayDate": "2026-12-11",
       "activeIsFallback": false,
       "recentSignals": [
         {
           "market": "nyse",
           "currency": "USD",
+          "pattern": "morning_star",
+          "patternLabel": "샛별형",
+          "supportType": "SMA20",
+          "ticker": "T",
+          "name": "AT&T",
+          "signalDate": "2026-12-11",
+          "close": 22.530000686645508,
+          "closePct": 0.267,
+          "up": true,
+          "sma20": 22.6105,
+          "sma60": 22.925,
+          "entryDate": "2026-12-11",
+          "entryClose": 22.530000686645508
+        },
+        {
+          "market": "nyse",
+          "currency": "USD",
           "pattern": "bullish_engulfing",
           "patternLabel": "상승 장악형",
           "supportType": "SMA20",
@@ -3556,7 +3417,12 @@
           "sma20": 278.3215,
           "sma60": 258.3983,
           "entryDate": "2026-12-10",
-          "entryClose": 283.32000732421875
+          "entryClose": 283.32000732421875,
+          "nextDate": "2026-12-11",
+          "nextClose": 283.7799987792969,
+          "dayReturnPct": 0.1624,
+          "directionMatch": "일치",
+          "holdDay1ReturnPct": 0.1624
         },
         {
           "market": "nyse",
@@ -3578,7 +3444,8 @@
           "nextClose": 394.92999267578125,
           "dayReturnPct": -4.4355,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -4.4355
+          "holdDay1ReturnPct": -4.4355,
+          "holdDay2ReturnPct": -3.1336
         },
         {
           "market": "nyse",
@@ -3600,7 +3467,8 @@
           "nextClose": 25.34000015258789,
           "dayReturnPct": -2.5385,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -2.5385
+          "holdDay1ReturnPct": -2.5385,
+          "holdDay2ReturnPct": -2.3462
         },
         {
           "market": "nyse",
@@ -3622,7 +3490,8 @@
           "nextClose": 97.87000274658203,
           "dayReturnPct": -1.8453,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -1.8453
+          "holdDay1ReturnPct": -1.8453,
+          "holdDay2ReturnPct": -7.1808
         },
         {
           "market": "nyse",
@@ -3644,7 +3513,8 @@
           "nextClose": 204.72000122070312,
           "dayReturnPct": -0.4377,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -0.4377
+          "holdDay1ReturnPct": -0.4377,
+          "holdDay2ReturnPct": 0.2043
         },
         {
           "market": "nyse",
@@ -3666,7 +3536,8 @@
           "nextClose": 78.30999755859375,
           "dayReturnPct": -3.7961,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -3.7961
+          "holdDay1ReturnPct": -3.7961,
+          "holdDay2ReturnPct": -2.8747
         },
         {
           "market": "nyse",
@@ -3688,7 +3559,8 @@
           "nextClose": 598.5700073242188,
           "dayReturnPct": -6.5187,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -6.5187
+          "holdDay1ReturnPct": -6.5187,
+          "holdDay2ReturnPct": -6.9092
         },
         {
           "market": "nyse",
@@ -3710,7 +3582,8 @@
           "nextClose": 924.219970703125,
           "dayReturnPct": -4.3152,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -4.3152
+          "holdDay1ReturnPct": -4.3152,
+          "holdDay2ReturnPct": -3.1349
         },
         {
           "market": "nyse",
@@ -3732,7 +3605,8 @@
           "nextClose": 40.56999969482422,
           "dayReturnPct": -2.2645,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -2.2645
+          "holdDay1ReturnPct": -2.2645,
+          "holdDay2ReturnPct": -2.0236
         },
         {
           "market": "nyse",
@@ -3754,7 +3628,8 @@
           "nextClose": 162.3699951171875,
           "dayReturnPct": -3.6037,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -3.6037
+          "holdDay1ReturnPct": -3.6037,
+          "holdDay2ReturnPct": -3.7283
         },
         {
           "market": "nyse",
@@ -3776,7 +3651,8 @@
           "nextClose": 634.52001953125,
           "dayReturnPct": -4.4225,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -4.4225
+          "holdDay1ReturnPct": -4.4225,
+          "holdDay2ReturnPct": -5.2208
         },
         {
           "market": "nyse",
@@ -3798,7 +3674,8 @@
           "nextClose": 530.2000122070312,
           "dayReturnPct": -7.7704,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -7.7704
+          "holdDay1ReturnPct": -7.7704,
+          "holdDay2ReturnPct": -7.8052
         },
         {
           "market": "nyse",
@@ -3820,7 +3697,8 @@
           "nextClose": 73.83999633789062,
           "dayReturnPct": -4.4761,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -4.4761
+          "holdDay1ReturnPct": -4.4761,
+          "holdDay2ReturnPct": -4.3596
         },
         {
           "market": "nyse",
@@ -3842,7 +3720,8 @@
           "nextClose": 73.26000213623047,
           "dayReturnPct": -5.2509,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -5.2509
+          "holdDay1ReturnPct": -5.2509,
+          "holdDay2ReturnPct": -3.5954
         },
         {
           "market": "nyse",
@@ -3865,7 +3744,8 @@
           "dayReturnPct": 0.2928,
           "directionMatch": "일치",
           "holdDay1ReturnPct": 0.2928,
-          "holdDay2ReturnPct": -3.1757
+          "holdDay2ReturnPct": -3.1757,
+          "holdDay3ReturnPct": -3.3108
         },
         {
           "market": "nyse",
@@ -3888,7 +3768,8 @@
           "dayReturnPct": -0.7409,
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -0.7409,
-          "holdDay2ReturnPct": -2.3725
+          "holdDay2ReturnPct": -2.3725,
+          "holdDay3ReturnPct": -4.2424
         },
         {
           "market": "nyse",
@@ -3911,7 +3792,8 @@
           "dayReturnPct": -0.9995,
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -0.9995,
-          "holdDay2ReturnPct": -1.9268
+          "holdDay2ReturnPct": -1.9268,
+          "holdDay3ReturnPct": -2.9572
         },
         {
           "market": "nyse",
@@ -3934,7 +3816,8 @@
           "dayReturnPct": 3.4089,
           "directionMatch": "일치",
           "holdDay1ReturnPct": 3.4089,
-          "holdDay2ReturnPct": 0.0866
+          "holdDay2ReturnPct": 0.0866,
+          "holdDay3ReturnPct": 3.4298
         },
         {
           "market": "nyse",
@@ -3957,7 +3840,8 @@
           "dayReturnPct": -0.2669,
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -0.2669,
-          "holdDay2ReturnPct": -1.8477
+          "holdDay2ReturnPct": -1.8477,
+          "holdDay3ReturnPct": -4.1265
         },
         {
           "market": "nyse",
@@ -3980,7 +3864,8 @@
           "dayReturnPct": 0.3903,
           "directionMatch": "일치",
           "holdDay1ReturnPct": 0.3903,
-          "holdDay2ReturnPct": -3.8781
+          "holdDay2ReturnPct": -3.8781,
+          "holdDay3ReturnPct": -4.2252
         },
         {
           "market": "nyse",
@@ -4003,7 +3888,8 @@
           "dayReturnPct": 0.3903,
           "directionMatch": "일치",
           "holdDay1ReturnPct": 0.3903,
-          "holdDay2ReturnPct": -3.8781
+          "holdDay2ReturnPct": -3.8781,
+          "holdDay3ReturnPct": -4.2252
         },
         {
           "market": "nyse",
@@ -4027,7 +3913,8 @@
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -0.3108,
           "holdDay2ReturnPct": -1.4595,
-          "holdDay3ReturnPct": -4.0993
+          "holdDay3ReturnPct": -4.0993,
+          "holdDay4ReturnPct": -3.7577
         },
         {
           "market": "nyse",
@@ -4051,7 +3938,8 @@
           "directionMatch": "일치",
           "holdDay1ReturnPct": 1.1271,
           "holdDay2ReturnPct": -1.3055,
-          "holdDay3ReturnPct": -3.0901
+          "holdDay3ReturnPct": -3.0901,
+          "holdDay4ReturnPct": -2.226
         },
         {
           "market": "nyse",
@@ -4076,7 +3964,8 @@
           "holdDay1ReturnPct": 0.4845,
           "holdDay2ReturnPct": 1.1659,
           "holdDay3ReturnPct": -1.3486,
-          "holdDay4ReturnPct": -4.5388
+          "holdDay4ReturnPct": -4.5388,
+          "holdDay5ReturnPct": -4.8986
         },
         {
           "market": "nyse",
@@ -4101,7 +3990,8 @@
           "holdDay1ReturnPct": -0.1888,
           "holdDay2ReturnPct": -2.6563,
           "holdDay3ReturnPct": -3.775,
-          "holdDay4ReturnPct": -4.8937
+          "holdDay4ReturnPct": -4.8937,
+          "holdDay5ReturnPct": -3.5816
         },
         {
           "market": "nyse",
@@ -4126,7 +4016,8 @@
           "holdDay1ReturnPct": -4.0086,
           "holdDay2ReturnPct": -3.0001,
           "holdDay3ReturnPct": -2.5337,
-          "holdDay4ReturnPct": -7.6516
+          "holdDay4ReturnPct": -7.6516,
+          "holdDay5ReturnPct": -6.0381
         },
         {
           "market": "nyse",
@@ -4151,7 +4042,8 @@
           "holdDay1ReturnPct": -0.0622,
           "holdDay2ReturnPct": 0.4697,
           "holdDay3ReturnPct": 0.6873,
-          "holdDay4ReturnPct": 1.2053
+          "holdDay4ReturnPct": 1.2053,
+          "holdDay5ReturnPct": 0.4248
         },
         {
           "market": "nyse",
@@ -4958,95 +4850,17 @@
           "holdDay3ReturnPct": 1.4911,
           "holdDay4ReturnPct": -0.8946,
           "holdDay5ReturnPct": -3.5259
-        },
-        {
-          "market": "nyse",
-          "currency": "USD",
-          "pattern": "bullish_engulfing",
-          "patternLabel": "상승 장악형",
-          "supportType": "SMA60",
-          "ticker": "VZ",
-          "name": "Verizon",
-          "signalDate": "2026-11-27",
-          "close": 47.540000915527344,
-          "closePct": 0.5499,
-          "up": true,
-          "sma20": 46.1965,
-          "sma60": 46.3548,
-          "entryDate": "2026-11-27",
-          "entryClose": 47.540000915527344,
-          "nextDate": "2026-11-30",
-          "nextClose": 47.25,
-          "dayReturnPct": -0.61,
-          "directionMatch": "불일치",
-          "holdDay1ReturnPct": -0.61,
-          "holdDay2ReturnPct": -1.5566,
-          "holdDay3ReturnPct": 0.589,
-          "holdDay4ReturnPct": -0.2314,
-          "holdDay5ReturnPct": 1.9142
-        },
-        {
-          "market": "nyse",
-          "currency": "USD",
-          "pattern": "bullish_engulfing",
-          "patternLabel": "상승 장악형",
-          "supportType": "20일저점",
-          "ticker": "PM",
-          "name": "Philip Morris",
-          "signalDate": "2026-11-27",
-          "close": 187.8000030517578,
-          "closePct": 1.888,
-          "up": true,
-          "sma20": 195.3675,
-          "sma60": 194.888,
-          "entryDate": "2026-11-27",
-          "entryClose": 187.8000030517578,
-          "nextDate": "2026-11-30",
-          "nextClose": 182.9600067138672,
-          "dayReturnPct": -2.5772,
-          "directionMatch": "불일치",
-          "holdDay1ReturnPct": -2.5772,
-          "holdDay2ReturnPct": -4.2918,
-          "holdDay3ReturnPct": -1.1981,
-          "holdDay4ReturnPct": 0.1331,
-          "holdDay5ReturnPct": 1.5016
-        },
-        {
-          "market": "nyse",
-          "currency": "USD",
-          "pattern": "hammer",
-          "patternLabel": "망치형",
-          "supportType": "SMA20",
-          "ticker": "DHR",
-          "name": "Danaher",
-          "signalDate": "2026-11-27",
-          "close": 228.88999938964844,
-          "closePct": 0.6774,
-          "up": true,
-          "sma20": 229.836,
-          "sma60": 222.9942,
-          "entryDate": "2026-11-27",
-          "entryClose": 228.88999938964844,
-          "nextDate": "2026-11-30",
-          "nextClose": 228.97999572753906,
-          "dayReturnPct": 0.0393,
-          "directionMatch": "일치",
-          "holdDay1ReturnPct": 0.0393,
-          "holdDay2ReturnPct": -1.7913,
-          "holdDay3ReturnPct": -0.0918,
-          "holdDay4ReturnPct": -0.2228,
-          "holdDay5ReturnPct": 1.6209
         }
       ],
       "matchStats": {
         "match": 27,
-        "mismatch": 33,
-        "judged": 60,
-        "matchRatePct": 45,
+        "mismatch": 31,
+        "judged": 58,
+        "matchRatePct": 47,
         "pending": 1
       },
       "activeCount": 1,
-      "recentCount": 61,
+      "recentCount": 59,
       "recentDays": 14,
       "scanErrors": [],
       "universeSize": 100,
@@ -5110,32 +4924,51 @@
       "sessionLabel": "09:30–16:00 뉴욕(ET)",
       "timezone": "America/New_York",
       "phase": "장 마감",
-      "phaseHint": "종가 기준 T-1=2026-12-10",
-      "analysisDate": "2026-12-10",
-      "displayDate": "2026-12-10",
+      "phaseHint": "종가 기준 T-1=2026-12-11",
+      "analysisDate": "2026-12-11",
+      "displayDate": "2026-12-11",
       "isFallback": false,
       "signals": [
         {
-          "market": "nyse",
+          "market": "nasdaq",
           "currency": "USD",
           "pattern": "bullish_engulfing",
           "patternLabel": "상승 장악형",
           "supportType": "SMA20",
-          "ticker": "MCD",
-          "name": "McDonald's",
-          "signalDate": "2026-12-10",
-          "close": 283.32000732421875,
-          "closePct": 0.3613,
+          "ticker": "CTAS",
+          "name": "Cintas",
+          "signalDate": "2026-12-11",
+          "close": 223.08999633789062,
+          "closePct": 1.2665,
           "up": true,
-          "sma20": 278.3215,
-          "sma60": 258.3983,
-          "entryDate": "2026-12-10",
-          "entryClose": 283.32000732421875,
+          "sma20": 223.1435,
+          "sma60": 214.7567,
+          "entryDate": "2026-12-11",
+          "entryClose": 223.08999633789062,
+          "exchange": "NASDAQ",
+          "segment": "nasdaq"
+        },
+        {
+          "market": "nyse",
+          "currency": "USD",
+          "pattern": "morning_star",
+          "patternLabel": "샛별형",
+          "supportType": "SMA20",
+          "ticker": "T",
+          "name": "AT&T",
+          "signalDate": "2026-12-11",
+          "close": 22.530000686645508,
+          "closePct": 0.267,
+          "up": true,
+          "sma20": 22.6105,
+          "sma60": 22.925,
+          "entryDate": "2026-12-11",
+          "entryClose": 22.530000686645508,
           "exchange": "NYSE",
           "segment": "nyse"
         }
       ],
-      "count": 1
+      "count": 2
     },
     "combined": [
       {
@@ -5177,26 +5010,45 @@
         "segment": "kospi"
       },
       {
-        "market": "nyse",
+        "market": "nasdaq",
         "currency": "USD",
         "pattern": "bullish_engulfing",
         "patternLabel": "상승 장악형",
         "supportType": "SMA20",
-        "ticker": "MCD",
-        "name": "McDonald's",
-        "signalDate": "2026-12-10",
-        "close": 283.32000732421875,
-        "closePct": 0.3613,
+        "ticker": "CTAS",
+        "name": "Cintas",
+        "signalDate": "2026-12-11",
+        "close": 223.08999633789062,
+        "closePct": 1.2665,
         "up": true,
-        "sma20": 278.3215,
-        "sma60": 258.3983,
-        "entryDate": "2026-12-10",
-        "entryClose": 283.32000732421875,
+        "sma20": 223.1435,
+        "sma60": 214.7567,
+        "entryDate": "2026-12-11",
+        "entryClose": 223.08999633789062,
+        "exchange": "NASDAQ",
+        "segment": "nasdaq"
+      },
+      {
+        "market": "nyse",
+        "currency": "USD",
+        "pattern": "morning_star",
+        "patternLabel": "샛별형",
+        "supportType": "SMA20",
+        "ticker": "T",
+        "name": "AT&T",
+        "signalDate": "2026-12-11",
+        "close": 22.530000686645508,
+        "closePct": 0.267,
+        "up": true,
+        "sma20": 22.6105,
+        "sma60": 22.925,
+        "entryDate": "2026-12-11",
+        "entryClose": 22.530000686645508,
         "exchange": "NYSE",
         "segment": "nyse"
       }
     ],
-    "count": 3
+    "count": 4
   },
   "activeSignals": [
     {
@@ -5238,26 +5090,45 @@
       "segment": "kospi"
     },
     {
-      "market": "nyse",
+      "market": "nasdaq",
       "currency": "USD",
       "pattern": "bullish_engulfing",
       "patternLabel": "상승 장악형",
       "supportType": "SMA20",
-      "ticker": "MCD",
-      "name": "McDonald's",
-      "signalDate": "2026-12-10",
-      "close": 283.32000732421875,
-      "closePct": 0.3613,
+      "ticker": "CTAS",
+      "name": "Cintas",
+      "signalDate": "2026-12-11",
+      "close": 223.08999633789062,
+      "closePct": 1.2665,
       "up": true,
-      "sma20": 278.3215,
-      "sma60": 258.3983,
-      "entryDate": "2026-12-10",
-      "entryClose": 283.32000732421875,
+      "sma20": 223.1435,
+      "sma60": 214.7567,
+      "entryDate": "2026-12-11",
+      "entryClose": 223.08999633789062,
+      "exchange": "NASDAQ",
+      "segment": "nasdaq"
+    },
+    {
+      "market": "nyse",
+      "currency": "USD",
+      "pattern": "morning_star",
+      "patternLabel": "샛별형",
+      "supportType": "SMA20",
+      "ticker": "T",
+      "name": "AT&T",
+      "signalDate": "2026-12-11",
+      "close": 22.530000686645508,
+      "closePct": 0.267,
+      "up": true,
+      "sma20": 22.6105,
+      "sma60": 22.925,
+      "entryDate": "2026-12-11",
+      "entryClose": 22.530000686645508,
       "exchange": "NYSE",
       "segment": "nyse"
     }
   ],
-  "activeCount": 3,
+  "activeCount": 4,
   "analysisDate": "2026-12-11",
   "latestSignalDate": "2026-12-11",
   "activeDisplayDate": "2026-12-11",
@@ -6432,12 +6303,12 @@
       "updatedAtNy": "2026-12-11T22:38:26.889326-05:00"
     },
     "nasdaq": {
-      "updatedAt": "2026-12-11T12:09:23.679285+00:00",
-      "updatedAtNy": "2026-12-11T07:09:23.679285-05:00"
+      "updatedAt": "2026-12-12T12:22:26.918622+00:00",
+      "updatedAtNy": "2026-12-12T07:22:26.918622-05:00"
     },
     "nyse": {
-      "updatedAt": "2026-12-11T12:09:23.679285+00:00",
-      "updatedAtNy": "2026-12-11T07:09:23.679285-05:00"
+      "updatedAt": "2026-12-12T12:22:26.918622+00:00",
+      "updatedAtNy": "2026-12-12T07:22:26.918622-05:00"
     }
   }
 }
