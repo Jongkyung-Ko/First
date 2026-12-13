@@ -2,10 +2,10 @@
   "version": 1,
   "strategyId": "rsi-divergence",
   "source": "live",
-  "savedAt": "2026-12-13T02:11:34.942164+00:00",
-  "updatedAt": "2026-12-13T02:11:34.942164+00:00",
-  "updatedAtKst": "2026-12-13T11:11:34.942164+09:00",
-  "updatedAtNy": "2026-12-12T21:11:34.942164-05:00",
+  "savedAt": "2026-12-13T10:05:37.844479+00:00",
+  "updatedAt": "2026-12-13T10:05:37.844479+00:00",
+  "updatedAtKst": "2026-12-13T19:05:37.844479+09:00",
+  "updatedAtNy": "2026-12-13T05:05:37.844479-05:00",
   "displayTimezone": "America/New_York",
   "updateSchedule": "바닥매집 18:00 · 전략 18:45~21:00(45분 간격) · 차트 21:30 (KST / 뉴욕 ET 각 현지 시각 · 갱신 표시는 뉴욕 기준)",
   "universe": "KOSPI·KOSDAQ·NASDAQ·NYSE 각 TOP 100",
@@ -106,7 +106,9 @@
       "activeCount": 0,
       "recentCount": 0,
       "recentDays": 14,
-      "scanErrors": [],
+      "scanErrors": [
+        "GOOGL: database is locked"
+      ],
       "universeSize": 100,
       "currency": "USD"
     },
@@ -284,7 +286,7 @@
           "close": 180.2100067138672,
           "closePct": -0.0111,
           "up": false,
-          "rsi": 29.56,
+          "rsi": 29.57,
           "entryDate": "2026-12-07",
           "entryClose": 180.2100067138672,
           "nextDate": "2026-12-08",
@@ -563,12 +565,12 @@
       "updatedAtNy": "2026-12-12T21:11:34.942164-05:00"
     },
     "nasdaq": {
-      "updatedAt": "2026-12-12T12:22:20.414608+00:00",
-      "updatedAtNy": "2026-12-12T07:22:20.414608-05:00"
+      "updatedAt": "2026-12-13T10:05:37.844479+00:00",
+      "updatedAtNy": "2026-12-13T05:05:37.844479-05:00"
     },
     "nyse": {
-      "updatedAt": "2026-12-12T12:22:20.414608+00:00",
-      "updatedAtNy": "2026-12-12T07:22:20.414608-05:00"
+      "updatedAt": "2026-12-13T10:05:37.844479+00:00",
+      "updatedAtNy": "2026-12-13T05:05:37.844479-05:00"
     }
   }
 }
