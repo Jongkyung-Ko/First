@@ -1,9 +1,9 @@
 {
   "version": 6,
   "source": "snapshot",
-  "savedAt": "2026-12-14T00:17:57.931792+00:00",
-  "updatedAt": "2026-12-14T00:18:28.925266+00:00",
-  "updatedAtKst": "2026-12-14T09:18:28.925266+09:00",
+  "savedAt": "2026-12-14T09:44:11.708587+00:00",
+  "updatedAt": "2026-12-14T09:44:53.217106+00:00",
+  "updatedAtKst": "2026-12-14T18:44:53.217106+09:00",
   "updateSchedule": "KOSPI·KOSDAQ 매일 18:00 (KST) · NASDAQ·NYSE 매일 18:00 (ET) · 장중·종가 T-2·T-1",
   "timezone": "Asia/Seoul",
   "strategy": {
@@ -59,31 +59,10 @@
       "title": "KOSPI TOP 100",
       "timezone": "Asia/Seoul",
       "updateSchedule": "매일 18:00 (KST) · 장 마감(15:30) 후 T-2·T-1 분석",
-      "analysisDate": "2026-12-11",
-      "latestSignalDate": "2026-12-11",
-      "activeSignals": [
-        {
-          "market": "kospi",
-          "currency": "KRW",
-          "pattern": "A",
-          "patternLabel": "패턴 A",
-          "ticker": "047810.KS",
-          "name": "한국항공우주",
-          "signalDate": "2026-12-11",
-          "day2": "2026-12-10",
-          "day1": "2026-12-11",
-          "vol2": 20.9987,
-          "vol1": 17.7936,
-          "sma5_2": -1.498,
-          "sma5_1": -1.4095,
-          "close": 101500.0,
-          "closePct": -4.2453,
-          "up": false,
-          "entryDate": "2026-12-11",
-          "entryClose": 101500.0
-        }
-      ],
-      "activeDisplayDate": "2026-12-11",
+      "analysisDate": "2026-12-14",
+      "latestSignalDate": "2026-12-14",
+      "activeSignals": [],
+      "activeDisplayDate": "2026-12-14",
       "activeIsFallback": false,
       "recentSignals": [
         {
@@ -220,7 +199,7 @@
           "holdDay5ReturnPct": 3.3658
         }
       ],
-      "activeCount": 1,
+      "activeCount": 0,
       "recentCount": 5,
       "recentDays": 14,
       "scanErrors": [],
@@ -232,10 +211,10 @@
       "title": "KOSDAQ TOP 100",
       "timezone": "Asia/Seoul",
       "updateSchedule": "매일 18:00 (KST) · 장 마감(15:30) 후 T-2·T-1 분석",
-      "analysisDate": "2026-12-11",
-      "latestSignalDate": "2026-12-11",
+      "analysisDate": "2026-12-14",
+      "latestSignalDate": "2026-12-14",
       "activeSignals": [],
-      "activeDisplayDate": "2026-12-11",
+      "activeDisplayDate": "2026-12-14",
       "activeIsFallback": false,
       "recentSignals": [
         {
@@ -1054,39 +1033,16 @@
   },
   "activeByRegion": {
     "kr": {
-      "marketOpen": true,
+      "marketOpen": false,
       "sessionLabel": "09:00–15:30 KST",
       "timezone": "Asia/Seoul",
-      "phase": "장중",
-      "phaseHint": "당일 봉 기준 · 매집 관찰 구간",
-      "analysisDate": "2026-12-11",
-      "displayDate": "2026-12-11",
+      "phase": "장 마감",
+      "phaseHint": "종가 기준 T-1=2026-12-14",
+      "analysisDate": "2026-12-14",
+      "displayDate": "2026-12-14",
       "isFallback": false,
-      "signals": [
-        {
-          "market": "kospi",
-          "currency": "KRW",
-          "pattern": "A",
-          "patternLabel": "패턴 A",
-          "ticker": "047810.KS",
-          "name": "한국항공우주",
-          "signalDate": "2026-12-11",
-          "day2": "2026-12-10",
-          "day1": "2026-12-11",
-          "vol2": 20.9987,
-          "vol1": 17.7936,
-          "sma5_2": -1.498,
-          "sma5_1": -1.4095,
-          "close": 101500.0,
-          "closePct": -4.2453,
-          "up": false,
-          "entryDate": "2026-12-11",
-          "entryClose": 101500.0,
-          "exchange": "KOSPI",
-          "segment": "kospi"
-        }
-      ],
-      "count": 1
+      "signals": [],
+      "count": 0
     },
     "us": {
       "marketOpen": false,
@@ -1323,28 +1279,6 @@
     },
     "combined": [
       {
-        "market": "kospi",
-        "currency": "KRW",
-        "pattern": "A",
-        "patternLabel": "패턴 A",
-        "ticker": "047810.KS",
-        "name": "한국항공우주",
-        "signalDate": "2026-12-11",
-        "day2": "2026-12-10",
-        "day1": "2026-12-11",
-        "vol2": 20.9987,
-        "vol1": 17.7936,
-        "sma5_2": -1.498,
-        "sma5_1": -1.4095,
-        "close": 101500.0,
-        "closePct": -4.2453,
-        "up": false,
-        "entryDate": "2026-12-11",
-        "entryClose": 101500.0,
-        "exchange": "KOSPI",
-        "segment": "kospi"
-      },
-      {
         "market": "nasdaq",
         "currency": "USD",
         "pattern": "A",
@@ -1565,31 +1499,9 @@
         "segment": "nyse"
       }
     ],
-    "count": 11
+    "count": 10
   },
   "activeSignals": [
-    {
-      "market": "kospi",
-      "currency": "KRW",
-      "pattern": "A",
-      "patternLabel": "패턴 A",
-      "ticker": "047810.KS",
-      "name": "한국항공우주",
-      "signalDate": "2026-12-11",
-      "day2": "2026-12-10",
-      "day1": "2026-12-11",
-      "vol2": 20.9987,
-      "vol1": 17.7936,
-      "sma5_2": -1.498,
-      "sma5_1": -1.4095,
-      "close": 101500.0,
-      "closePct": -4.2453,
-      "up": false,
-      "entryDate": "2026-12-11",
-      "entryClose": 101500.0,
-      "exchange": "KOSPI",
-      "segment": "kospi"
-    },
     {
       "market": "nasdaq",
       "currency": "USD",
@@ -1811,10 +1723,10 @@
       "segment": "nyse"
     }
   ],
-  "activeCount": 11,
-  "analysisDate": "2026-12-11",
-  "latestSignalDate": "2026-12-11",
-  "activeDisplayDate": "2026-12-11",
+  "activeCount": 10,
+  "analysisDate": "2026-12-14",
+  "latestSignalDate": "2026-12-14",
+  "activeDisplayDate": "2026-12-14",
   "activeIsFallback": false,
   "recentSignals": [
     {
@@ -1963,7 +1875,7 @@
       ]
     },
     "us": {
-      "updatedAt": "2026-12-13T09:19:37.625660+00:00",
+      "updatedAt": "2026-12-14T09:44:11.708587+00:00",
       "marketKeys": [
         "nasdaq",
         "nyse"
