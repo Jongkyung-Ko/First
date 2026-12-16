@@ -2,10 +2,10 @@
   "version": 1,
   "strategyId": "rsi-divergence",
   "source": "live",
-  "savedAt": "2026-12-15T16:53:41.297151+00:00",
-  "updatedAt": "2026-12-15T16:53:41.297151+00:00",
-  "updatedAtKst": "2026-12-16T01:53:41.297151+09:00",
-  "updatedAtNy": "2026-12-15T11:53:41.297151-05:00",
+  "savedAt": "2026-12-16T04:50:26.164089+00:00",
+  "updatedAt": "2026-12-16T04:50:26.164089+00:00",
+  "updatedAtKst": "2026-12-16T13:50:26.164089+09:00",
+  "updatedAtNy": "2026-12-15T23:50:26.164089-05:00",
   "displayTimezone": "America/New_York",
   "updateSchedule": "바닥매집 18:00 · 전략 18:45~21:00(45분 간격) · 차트 21:30 (KST / 뉴욕 ET 각 현지 시각 · 갱신 표시는 뉴욕 기준)",
   "universe": "KOSPI·KOSDAQ·NASDAQ·NYSE 각 TOP 100",
@@ -40,21 +40,53 @@
       "title": "KOSPI TOP 100",
       "timezone": "Asia/Seoul",
       "updateSchedule": "매일 18:00~21:30 (KST) · 45분 간격 · 장 마감(15:30) 후",
-      "analysisDate": "2026-12-15",
-      "latestSignalDate": "2026-12-15",
-      "activeSignals": [],
-      "activeDisplayDate": "2026-12-15",
+      "analysisDate": "2026-12-16",
+      "latestSignalDate": "2026-12-16",
+      "activeSignals": [
+        {
+          "market": "kospi",
+          "currency": "KRW",
+          "pattern": "rsi_div",
+          "patternLabel": "RSI 다이버전스",
+          "ticker": "033780.KS",
+          "name": "KT&G",
+          "signalDate": "2026-12-16",
+          "close": 162000.0,
+          "closePct": -1.5796,
+          "up": false,
+          "rsi": 27.95,
+          "entryDate": "2026-12-16",
+          "entryClose": 162000.0
+        }
+      ],
+      "activeDisplayDate": "2026-12-16",
       "activeIsFallback": false,
-      "recentSignals": [],
+      "recentSignals": [
+        {
+          "market": "kospi",
+          "currency": "KRW",
+          "pattern": "rsi_div",
+          "patternLabel": "RSI 다이버전스",
+          "ticker": "033780.KS",
+          "name": "KT&G",
+          "signalDate": "2026-12-16",
+          "close": 162000.0,
+          "closePct": -1.5796,
+          "up": false,
+          "rsi": 27.95,
+          "entryDate": "2026-12-16",
+          "entryClose": 162000.0
+        }
+      ],
       "matchStats": {
         "match": 0,
         "mismatch": 0,
         "judged": 0,
         "matchRatePct": null,
-        "pending": 0
+        "pending": 1
       },
-      "activeCount": 0,
-      "recentCount": 0,
+      "activeCount": 1,
+      "recentCount": 1,
       "recentDays": 14,
       "scanErrors": [],
       "universeSize": 100,
@@ -65,10 +97,10 @@
       "title": "KOSDAQ TOP 100",
       "timezone": "Asia/Seoul",
       "updateSchedule": "매일 18:00~21:30 (KST) · 45분 간격 · 장 마감(15:30) 후",
-      "analysisDate": "2026-12-15",
-      "latestSignalDate": "2026-12-15",
+      "analysisDate": "2026-12-16",
+      "latestSignalDate": "2026-12-16",
       "activeSignals": [],
-      "activeDisplayDate": "2026-12-15",
+      "activeDisplayDate": "2026-12-16",
       "activeIsFallback": false,
       "recentSignals": [],
       "matchStats": {
@@ -522,23 +554,41 @@
   },
   "activeByRegion": {
     "kr": {
-      "marketOpen": false,
+      "marketOpen": true,
       "sessionLabel": "09:00–15:30 KST",
       "timezone": "Asia/Seoul",
-      "phase": "장 마감",
-      "phaseHint": "종가 기준 T-1=2026-12-15",
-      "analysisDate": "2026-12-15",
-      "displayDate": "2026-12-15",
-      "isFallback": false,
-      "signals": [],
-      "count": 0
-    },
-    "us": {
-      "marketOpen": true,
-      "sessionLabel": "09:30–16:00 뉴욕(ET)",
-      "timezone": "America/New_York",
       "phase": "장중",
       "phaseHint": "당일 봉 기준 · 지금 진입·매집 관찰 구간",
+      "analysisDate": "2026-12-16",
+      "displayDate": "2026-12-16",
+      "isFallback": false,
+      "signals": [
+        {
+          "market": "kospi",
+          "currency": "KRW",
+          "pattern": "rsi_div",
+          "patternLabel": "RSI 다이버전스",
+          "ticker": "033780.KS",
+          "name": "KT&G",
+          "signalDate": "2026-12-16",
+          "close": 162000.0,
+          "closePct": -1.5796,
+          "up": false,
+          "rsi": 27.95,
+          "entryDate": "2026-12-16",
+          "entryClose": 162000.0,
+          "exchange": "KOSPI",
+          "segment": "kospi"
+        }
+      ],
+      "count": 1
+    },
+    "us": {
+      "marketOpen": false,
+      "sessionLabel": "09:30–16:00 뉴욕(ET)",
+      "timezone": "America/New_York",
+      "phase": "장 마감",
+      "phaseHint": "종가 기준 T-1=2026-12-15",
       "analysisDate": "2026-12-15",
       "displayDate": "2026-12-15",
       "isFallback": false,
@@ -616,6 +666,23 @@
     },
     "combined": [
       {
+        "market": "kospi",
+        "currency": "KRW",
+        "pattern": "rsi_div",
+        "patternLabel": "RSI 다이버전스",
+        "ticker": "033780.KS",
+        "name": "KT&G",
+        "signalDate": "2026-12-16",
+        "close": 162000.0,
+        "closePct": -1.5796,
+        "up": false,
+        "rsi": 27.95,
+        "entryDate": "2026-12-16",
+        "entryClose": 162000.0,
+        "exchange": "KOSPI",
+        "segment": "kospi"
+      },
+      {
         "market": "nyse",
         "currency": "USD",
         "pattern": "rsi_div",
@@ -684,9 +751,26 @@
         "segment": "nyse"
       }
     ],
-    "count": 4
+    "count": 5
   },
   "activeSignals": [
+    {
+      "market": "kospi",
+      "currency": "KRW",
+      "pattern": "rsi_div",
+      "patternLabel": "RSI 다이버전스",
+      "ticker": "033780.KS",
+      "name": "KT&G",
+      "signalDate": "2026-12-16",
+      "close": 162000.0,
+      "closePct": -1.5796,
+      "up": false,
+      "rsi": 27.95,
+      "entryDate": "2026-12-16",
+      "entryClose": 162000.0,
+      "exchange": "KOSPI",
+      "segment": "kospi"
+    },
     {
       "market": "nyse",
       "currency": "USD",
@@ -756,23 +840,39 @@
       "segment": "nyse"
     }
   ],
-  "activeCount": 4,
-  "analysisDate": "2026-12-15",
-  "latestSignalDate": "2026-12-15",
-  "activeDisplayDate": "2026-12-15",
+  "activeCount": 5,
+  "analysisDate": "2026-12-16",
+  "latestSignalDate": "2026-12-16",
+  "activeDisplayDate": "2026-12-16",
   "activeIsFallback": false,
-  "recentSignals": [],
-  "recentCount": 0,
+  "recentSignals": [
+    {
+      "market": "kospi",
+      "currency": "KRW",
+      "pattern": "rsi_div",
+      "patternLabel": "RSI 다이버전스",
+      "ticker": "033780.KS",
+      "name": "KT&G",
+      "signalDate": "2026-12-16",
+      "close": 162000.0,
+      "closePct": -1.5796,
+      "up": false,
+      "rsi": 27.95,
+      "entryDate": "2026-12-16",
+      "entryClose": 162000.0
+    }
+  ],
+  "recentCount": 1,
   "scanErrors": [],
   "universeSize": 100,
   "regions": {
     "kospi": {
-      "updatedAt": "2026-12-15T07:53:21.197693+00:00",
-      "updatedAtNy": "2026-12-15T02:53:21.197693-05:00"
+      "updatedAt": "2026-12-16T04:50:26.164089+00:00",
+      "updatedAtNy": "2026-12-15T23:50:26.164089-05:00"
     },
     "kosdaq": {
-      "updatedAt": "2026-12-15T07:53:21.197693+00:00",
-      "updatedAtNy": "2026-12-15T02:53:21.197693-05:00"
+      "updatedAt": "2026-12-16T04:50:26.164089+00:00",
+      "updatedAtNy": "2026-12-15T23:50:26.164089-05:00"
     },
     "nasdaq": {
       "updatedAt": "2026-12-15T16:53:41.297151+00:00",
