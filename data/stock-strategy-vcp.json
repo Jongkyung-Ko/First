@@ -2,10 +2,10 @@
   "version": 1,
   "strategyId": "vcp",
   "source": "live",
-  "savedAt": "2026-12-17T17:30:18.382405+00:00",
-  "updatedAt": "2026-12-17T17:30:18.382405+00:00",
-  "updatedAtKst": "2026-12-18T02:30:18.382405+09:00",
-  "updatedAtNy": "2026-12-17T12:30:18.382405-05:00",
+  "savedAt": "2026-12-18T06:37:24.332821+00:00",
+  "updatedAt": "2026-12-18T06:37:24.332821+00:00",
+  "updatedAtKst": "2026-12-18T15:37:24.332821+09:00",
+  "updatedAtNy": "2026-12-18T01:37:24.332821-05:00",
   "displayTimezone": "America/New_York",
   "updateSchedule": "바닥매집 18:00 · 전략 18:45~21:00(45분 간격) · 차트 21:30 (KST / 뉴욕 ET 각 현지 시각 · 갱신 표시는 뉴욕 기준)",
   "universe": "KOSPI·KOSDAQ·NASDAQ·NYSE 각 TOP 100",
@@ -2468,30 +2468,49 @@
       "title": "NASDAQ TOP 100",
       "timezone": "America/New_York",
       "updateSchedule": "매일 18:00~21:30 (뉴욕 ET) · 45분 간격 · 장 마감(16:00) 후",
-      "analysisDate": "2026-12-16",
-      "latestSignalDate": "2026-12-16",
+      "analysisDate": "2026-12-17",
+      "latestSignalDate": "2026-12-17",
       "activeSignals": [
         {
           "market": "nasdaq",
           "currency": "USD",
           "pattern": "vcp_contraction",
           "patternLabel": "변동성 수축",
-          "ticker": "AXON",
-          "name": "Axon Enterprise",
-          "signalDate": "2026-12-16",
-          "close": 391.2799987792969,
-          "closePct": -0.1684,
-          "up": false,
-          "peakPrice": 439.76,
-          "pullbackPct": 11.02,
-          "pivotHigh": 411.04,
-          "range10Pct": 18.83,
-          "sma50": 374.5712,
-          "entryDate": "2026-12-16",
-          "entryClose": 391.2799987792969
+          "ticker": "ADI",
+          "name": "Analog Devices",
+          "signalDate": "2026-12-17",
+          "close": 362.8599853515625,
+          "closePct": 6.9626,
+          "up": true,
+          "peakPrice": 433.72,
+          "pullbackPct": 16.34,
+          "pivotHigh": 370.3,
+          "range10Pct": 11.16,
+          "sma50": 379.246,
+          "entryDate": "2026-12-17",
+          "entryClose": 362.8599853515625
+        },
+        {
+          "market": "nasdaq",
+          "currency": "USD",
+          "pattern": "vcp_contraction",
+          "patternLabel": "변동성 수축",
+          "ticker": "DASH",
+          "name": "DoorDash",
+          "signalDate": "2026-12-17",
+          "close": 169.94000244140625,
+          "closePct": 2.3365,
+          "up": true,
+          "peakPrice": 199.09,
+          "pullbackPct": 14.64,
+          "pivotHigh": 181.77,
+          "range10Pct": 10.33,
+          "sma50": 176.4877,
+          "entryDate": "2026-12-17",
+          "entryClose": 169.94000244140625
         }
       ],
-      "activeDisplayDate": "2026-12-16",
+      "activeDisplayDate": "2026-12-17",
       "activeIsFallback": false,
       "recentSignals": [
         {
@@ -2499,6 +2518,44 @@
           "currency": "USD",
           "pattern": "vcp_contraction",
           "patternLabel": "변동성 수축",
+          "ticker": "DASH",
+          "name": "DoorDash",
+          "signalDate": "2026-12-17",
+          "close": 169.94000244140625,
+          "closePct": 2.3365,
+          "up": true,
+          "peakPrice": 199.09,
+          "pullbackPct": 14.64,
+          "pivotHigh": 181.77,
+          "range10Pct": 10.33,
+          "sma50": 176.4877,
+          "entryDate": "2026-12-17",
+          "entryClose": 169.94000244140625
+        },
+        {
+          "market": "nasdaq",
+          "currency": "USD",
+          "pattern": "vcp_contraction",
+          "patternLabel": "변동성 수축",
+          "ticker": "ADI",
+          "name": "Analog Devices",
+          "signalDate": "2026-12-17",
+          "close": 362.8599853515625,
+          "closePct": 6.9626,
+          "up": true,
+          "peakPrice": 433.72,
+          "pullbackPct": 16.34,
+          "pivotHigh": 370.3,
+          "range10Pct": 11.16,
+          "sma50": 379.246,
+          "entryDate": "2026-12-17",
+          "entryClose": 362.8599853515625
+        },
+        {
+          "market": "nasdaq",
+          "currency": "USD",
+          "pattern": "vcp_contraction",
+          "patternLabel": "변동성 수축",
           "ticker": "AXON",
           "name": "Axon Enterprise",
           "signalDate": "2026-12-16",
@@ -2511,7 +2568,12 @@
           "range10Pct": 18.83,
           "sma50": 374.5712,
           "entryDate": "2026-12-16",
-          "entryClose": 391.2799987792969
+          "entryClose": 391.2799987792969,
+          "nextDate": "2026-12-17",
+          "nextClose": 414.6099853515625,
+          "dayReturnPct": 5.9625,
+          "directionMatch": "일치",
+          "holdDay1ReturnPct": 5.9625
         },
         {
           "market": "nasdaq",
@@ -2536,7 +2598,8 @@
           "dayReturnPct": -4.2802,
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -4.2802,
-          "holdDay2ReturnPct": -5.0384
+          "holdDay2ReturnPct": -5.0384,
+          "holdDay3ReturnPct": -4.7601
         },
         {
           "market": "nasdaq",
@@ -2561,7 +2624,8 @@
           "dayReturnPct": 0.1757,
           "directionMatch": "일치",
           "holdDay1ReturnPct": 0.1757,
-          "holdDay2ReturnPct": -5.4989
+          "holdDay2ReturnPct": -5.4989,
+          "holdDay3ReturnPct": -0.2987
         },
         {
           "market": "nasdaq",
@@ -2586,7 +2650,8 @@
           "dayReturnPct": -2.0322,
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -2.0322,
-          "holdDay2ReturnPct": -1.9412
+          "holdDay2ReturnPct": -1.9412,
+          "holdDay3ReturnPct": -0.5763
         },
         {
           "market": "nasdaq",
@@ -2611,7 +2676,8 @@
           "dayReturnPct": -2.6218,
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -2.6218,
-          "holdDay2ReturnPct": -3.6775
+          "holdDay2ReturnPct": -3.6775,
+          "holdDay3ReturnPct": -1.4269
         },
         {
           "market": "nasdaq",
@@ -2637,7 +2703,8 @@
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -0.7619,
           "holdDay2ReturnPct": -5.0095,
-          "holdDay3ReturnPct": -5.7619
+          "holdDay3ReturnPct": -5.7619,
+          "holdDay4ReturnPct": -5.4857
         },
         {
           "market": "nasdaq",
@@ -2663,7 +2730,8 @@
           "directionMatch": "일치",
           "holdDay1ReturnPct": 1.9341,
           "holdDay2ReturnPct": 2.1132,
-          "holdDay3ReturnPct": -3.6712
+          "holdDay3ReturnPct": -3.6712,
+          "holdDay4ReturnPct": 1.6297
         },
         {
           "market": "nasdaq",
@@ -2689,7 +2757,8 @@
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -5.3563,
           "holdDay2ReturnPct": -5.9418,
-          "holdDay3ReturnPct": 1.5758
+          "holdDay3ReturnPct": 1.5758,
+          "holdDay4ReturnPct": 13.1324
         },
         {
           "market": "nasdaq",
@@ -2715,7 +2784,8 @@
           "directionMatch": "일치",
           "holdDay1ReturnPct": 0.0911,
           "holdDay2ReturnPct": -1.9429,
-          "holdDay3ReturnPct": -1.8518
+          "holdDay3ReturnPct": -1.8518,
+          "holdDay4ReturnPct": -0.4857
         },
         {
           "market": "nasdaq",
@@ -2741,7 +2811,8 @@
           "directionMatch": "일치",
           "holdDay1ReturnPct": 0.3526,
           "holdDay2ReturnPct": -0.6022,
-          "holdDay3ReturnPct": -0.832
+          "holdDay3ReturnPct": -0.832,
+          "holdDay4ReturnPct": 2.7893
         },
         {
           "market": "nasdaq",
@@ -2768,7 +2839,8 @@
           "holdDay1ReturnPct": -1.3065,
           "holdDay2ReturnPct": -2.0585,
           "holdDay3ReturnPct": -6.2506,
-          "holdDay4ReturnPct": -6.9931
+          "holdDay4ReturnPct": -6.9931,
+          "holdDay5ReturnPct": -6.7206
         },
         {
           "market": "nasdaq",
@@ -2795,7 +2867,8 @@
           "holdDay1ReturnPct": -0.575,
           "holdDay2ReturnPct": -2.7534,
           "holdDay3ReturnPct": -1.6089,
-          "holdDay4ReturnPct": 1.1555
+          "holdDay4ReturnPct": 1.1555,
+          "holdDay5ReturnPct": 7.7017
         },
         {
           "market": "nasdaq",
@@ -2822,7 +2895,8 @@
           "holdDay1ReturnPct": 5.5643,
           "holdDay2ReturnPct": -0.09,
           "holdDay3ReturnPct": -0.708,
-          "holdDay4ReturnPct": 7.2278
+          "holdDay4ReturnPct": 7.2278,
+          "holdDay5ReturnPct": 19.4275
         },
         {
           "market": "nasdaq",
@@ -2849,7 +2923,8 @@
           "holdDay1ReturnPct": -0.4533,
           "holdDay2ReturnPct": -0.3626,
           "holdDay3ReturnPct": -2.3874,
-          "holdDay4ReturnPct": -2.2968
+          "holdDay4ReturnPct": -2.2968,
+          "holdDay5ReturnPct": -0.9368
         },
         {
           "market": "nasdaq",
@@ -2876,7 +2951,8 @@
           "holdDay1ReturnPct": -5.795,
           "holdDay2ReturnPct": -8.1274,
           "holdDay3ReturnPct": -9.7784,
-          "holdDay4ReturnPct": -9.9224
+          "holdDay4ReturnPct": -9.9224,
+          "holdDay5ReturnPct": -7.7618
         },
         {
           "market": "nasdaq",
@@ -2903,7 +2979,8 @@
           "holdDay1ReturnPct": 1.2745,
           "holdDay2ReturnPct": -3.2017,
           "holdDay3ReturnPct": -6.4656,
-          "holdDay4ReturnPct": -7.2428
+          "holdDay4ReturnPct": -7.2428,
+          "holdDay5ReturnPct": -5.4398
         },
         {
           "market": "nasdaq",
@@ -2930,7 +3007,8 @@
           "holdDay1ReturnPct": 2.2761,
           "holdDay2ReturnPct": 1.7596,
           "holdDay3ReturnPct": 1.7207,
-          "holdDay4ReturnPct": 1.5494
+          "holdDay4ReturnPct": 1.5494,
+          "holdDay5ReturnPct": 7.6043
         },
         {
           "market": "nasdaq",
@@ -2957,7 +3035,8 @@
           "holdDay1ReturnPct": 1.0004,
           "holdDay2ReturnPct": 1.3566,
           "holdDay3ReturnPct": 0.3922,
-          "holdDay4ReturnPct": 0.1601
+          "holdDay4ReturnPct": 0.1601,
+          "holdDay5ReturnPct": 3.8177
         },
         {
           "market": "nasdaq",
@@ -3406,101 +3485,17 @@
           "holdDay3ReturnPct": 0.6506,
           "holdDay4ReturnPct": -2.9232,
           "holdDay5ReturnPct": 0.5718
-        },
-        {
-          "market": "nasdaq",
-          "currency": "USD",
-          "pattern": "vcp_contraction",
-          "patternLabel": "변동성 수축",
-          "ticker": "TRI",
-          "name": "Thomson Reuters",
-          "signalDate": "2026-12-03",
-          "close": 107.47000122070312,
-          "closePct": -2.2467,
-          "up": false,
-          "peakPrice": 124.69,
-          "pullbackPct": 13.81,
-          "pivotHigh": 112.05,
-          "range10Pct": 11.26,
-          "sma50": 107.8902,
-          "entryDate": "2026-12-03",
-          "entryClose": 107.47000122070312,
-          "nextDate": "2026-12-04",
-          "nextClose": 110.2699966430664,
-          "dayReturnPct": 2.6054,
-          "directionMatch": "일치",
-          "holdDay1ReturnPct": 2.6054,
-          "holdDay2ReturnPct": 2.2425,
-          "holdDay3ReturnPct": 4.0662,
-          "holdDay4ReturnPct": 3.8708,
-          "holdDay5ReturnPct": -1.0049
-        },
-        {
-          "market": "nasdaq",
-          "currency": "USD",
-          "pattern": "vcp_breakout",
-          "patternLabel": "피벗 돌파",
-          "ticker": "FTNT",
-          "name": "Fortinet",
-          "signalDate": "2026-12-03",
-          "close": 164.5800018310547,
-          "closePct": 11.3231,
-          "up": true,
-          "peakPrice": 197.13,
-          "pullbackPct": 16.51,
-          "pivotHigh": 170.31,
-          "range10Pct": 28.17,
-          "sma50": 156.583,
-          "entryDate": "2026-12-03",
-          "entryClose": 164.5800018310547,
-          "nextDate": "2026-12-04",
-          "nextClose": 178.25,
-          "dayReturnPct": 8.306,
-          "directionMatch": "일치",
-          "holdDay1ReturnPct": 8.306,
-          "holdDay2ReturnPct": 2.315,
-          "holdDay3ReturnPct": 12.14,
-          "holdDay4ReturnPct": 6.8234,
-          "holdDay5ReturnPct": 4.1378
-        },
-        {
-          "market": "nasdaq",
-          "currency": "USD",
-          "pattern": "vcp_contraction",
-          "patternLabel": "변동성 수축",
-          "ticker": "DASH",
-          "name": "DoorDash",
-          "signalDate": "2026-12-03",
-          "close": 174.52999877929688,
-          "closePct": -0.6603,
-          "up": false,
-          "peakPrice": 199.09,
-          "pullbackPct": 12.34,
-          "pivotHigh": 178.0,
-          "range10Pct": 14.27,
-          "sma50": 179.7743,
-          "entryDate": "2026-12-03",
-          "entryClose": 174.52999877929688,
-          "nextDate": "2026-12-04",
-          "nextClose": 171.38999938964844,
-          "dayReturnPct": -1.7991,
-          "directionMatch": "불일치",
-          "holdDay1ReturnPct": -1.7991,
-          "holdDay2ReturnPct": 3.4722,
-          "holdDay3ReturnPct": -0.2808,
-          "holdDay4ReturnPct": -1.1603,
-          "holdDay5ReturnPct": -4.6697
         }
       ],
       "matchStats": {
-        "match": 14,
-        "mismatch": 22,
-        "judged": 36,
-        "matchRatePct": 39,
-        "pending": 1
+        "match": 13,
+        "mismatch": 21,
+        "judged": 34,
+        "matchRatePct": 38,
+        "pending": 2
       },
-      "activeCount": 1,
-      "recentCount": 37,
+      "activeCount": 2,
+      "recentCount": 36,
       "recentDays": 14,
       "scanErrors": [],
       "universeSize": 100,
@@ -3511,10 +3506,10 @@
       "title": "NYSE TOP 100",
       "timezone": "America/New_York",
       "updateSchedule": "매일 18:00~21:30 (뉴욕 ET) · 45분 간격 · 장 마감(16:00) 후",
-      "analysisDate": "2026-12-16",
-      "latestSignalDate": "2026-12-16",
+      "analysisDate": "2026-12-17",
+      "latestSignalDate": "2026-12-17",
       "activeSignals": [],
-      "activeDisplayDate": "2026-12-16",
+      "activeDisplayDate": "2026-12-17",
       "activeIsFallback": false,
       "recentSignals": [
         {
@@ -3539,7 +3534,8 @@
           "nextClose": 148.3800048828125,
           "dayReturnPct": -0.716,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -0.716
+          "holdDay1ReturnPct": -0.716,
+          "holdDay2ReturnPct": 0.1673
         },
         {
           "market": "nyse",
@@ -3563,7 +3559,8 @@
           "nextClose": 578.2999877929688,
           "dayReturnPct": -1.6864,
           "directionMatch": "불일치",
-          "holdDay1ReturnPct": -1.6864
+          "holdDay1ReturnPct": -1.6864,
+          "holdDay2ReturnPct": -0.9469
         },
         {
           "market": "nyse",
@@ -3587,7 +3584,8 @@
           "nextClose": 204.11000061035156,
           "dayReturnPct": 7.1556,
           "directionMatch": "일치",
-          "holdDay1ReturnPct": 7.1556
+          "holdDay1ReturnPct": 7.1556,
+          "holdDay2ReturnPct": 15.3244
         },
         {
           "market": "nyse",
@@ -3612,7 +3610,8 @@
           "dayReturnPct": -0.0468,
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -0.0468,
-          "holdDay2ReturnPct": -0.7624
+          "holdDay2ReturnPct": -0.7624,
+          "holdDay3ReturnPct": 0.1204
         },
         {
           "market": "nyse",
@@ -3637,7 +3636,8 @@
           "dayReturnPct": -2.2376,
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -2.2376,
-          "holdDay2ReturnPct": -3.5313
+          "holdDay2ReturnPct": -3.5313,
+          "holdDay3ReturnPct": -2.0124
         },
         {
           "market": "nyse",
@@ -3662,7 +3662,8 @@
           "dayReturnPct": -1.6658,
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -1.6658,
-          "holdDay2ReturnPct": -2.8679
+          "holdDay2ReturnPct": -2.8679,
+          "holdDay3ReturnPct": -2.2325
         },
         {
           "market": "nyse",
@@ -3687,7 +3688,8 @@
           "dayReturnPct": 0.6606,
           "directionMatch": "일치",
           "holdDay1ReturnPct": 0.6606,
-          "holdDay2ReturnPct": 7.8634
+          "holdDay2ReturnPct": 7.8634,
+          "holdDay3ReturnPct": 16.0862
         },
         {
           "market": "nyse",
@@ -3713,7 +3715,8 @@
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -1.4435,
           "holdDay2ReturnPct": -1.4897,
-          "holdDay3ReturnPct": -2.195
+          "holdDay3ReturnPct": -2.195,
+          "holdDay4ReturnPct": -1.3249
         },
         {
           "market": "nyse",
@@ -3739,7 +3742,8 @@
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -0.4927,
           "holdDay2ReturnPct": -2.7192,
-          "holdDay3ReturnPct": -4.0065
+          "holdDay3ReturnPct": -4.0065,
+          "holdDay4ReturnPct": -2.4951
         },
         {
           "market": "nyse",
@@ -3765,7 +3769,8 @@
           "directionMatch": "일치",
           "holdDay1ReturnPct": 1.1464,
           "holdDay2ReturnPct": -0.5385,
-          "holdDay3ReturnPct": -1.7544
+          "holdDay3ReturnPct": -1.7544,
+          "holdDay4ReturnPct": -1.1117
         },
         {
           "market": "nyse",
@@ -3792,7 +3797,8 @@
           "holdDay1ReturnPct": -5.2605,
           "holdDay2ReturnPct": -6.0742,
           "holdDay3ReturnPct": -8.9311,
-          "holdDay4ReturnPct": -8.7634
+          "holdDay4ReturnPct": -8.7634,
+          "holdDay5ReturnPct": -6.7573
         },
         {
           "market": "nyse",
@@ -3819,7 +3825,8 @@
           "holdDay1ReturnPct": 0.5942,
           "holdDay2ReturnPct": 2.0797,
           "holdDay3ReturnPct": 2.1519,
-          "holdDay4ReturnPct": 0.8993
+          "holdDay4ReturnPct": 0.8993,
+          "holdDay5ReturnPct": 3.6294
         },
         {
           "market": "nyse",
@@ -3846,7 +3853,8 @@
           "holdDay1ReturnPct": -0.2498,
           "holdDay2ReturnPct": -1.6898,
           "holdDay3ReturnPct": -1.7358,
-          "holdDay4ReturnPct": -2.4393
+          "holdDay4ReturnPct": -2.4393,
+          "holdDay5ReturnPct": -1.5714
         },
         {
           "market": "nyse",
@@ -3873,7 +3881,8 @@
           "holdDay1ReturnPct": -5.5265,
           "holdDay2ReturnPct": -6.2833,
           "holdDay3ReturnPct": -8.8823,
-          "holdDay4ReturnPct": -8.2207
+          "holdDay4ReturnPct": -8.2207,
+          "holdDay5ReturnPct": -6.35
         },
         {
           "market": "nyse",
@@ -3900,7 +3909,8 @@
           "holdDay1ReturnPct": -5.0518,
           "holdDay2ReturnPct": -7.3447,
           "holdDay3ReturnPct": -8.9941,
-          "holdDay4ReturnPct": -8.6243
+          "holdDay4ReturnPct": -8.6243,
+          "holdDay5ReturnPct": -6.0133
         },
         {
           "market": "nyse",
@@ -3927,7 +3937,8 @@
           "holdDay1ReturnPct": -1.3198,
           "holdDay2ReturnPct": -0.1886,
           "holdDay3ReturnPct": -1.8512,
-          "holdDay4ReturnPct": -3.0511
+          "holdDay4ReturnPct": -3.0511,
+          "holdDay5ReturnPct": -2.4169
         },
         {
           "market": "nyse",
@@ -4600,157 +4611,17 @@
           "holdDay3ReturnPct": -0.8811,
           "holdDay4ReturnPct": -1.551,
           "holdDay5ReturnPct": -6.5244
-        },
-        {
-          "market": "nyse",
-          "currency": "USD",
-          "pattern": "vcp_contraction",
-          "patternLabel": "변동성 수축",
-          "ticker": "UBER",
-          "name": "Uber",
-          "signalDate": "2026-12-03",
-          "close": 65.33999633789062,
-          "closePct": -1.1946,
-          "up": false,
-          "peakPrice": 72.5,
-          "pullbackPct": 9.88,
-          "pivotHigh": 70.89,
-          "range10Pct": 9.14,
-          "sma50": 68.1344,
-          "entryDate": "2026-12-03",
-          "entryClose": 65.33999633789062,
-          "nextDate": "2026-12-04",
-          "nextClose": 64.55999755859375,
-          "dayReturnPct": -1.1938,
-          "directionMatch": "불일치",
-          "holdDay1ReturnPct": -1.1938,
-          "holdDay2ReturnPct": -2.2651,
-          "holdDay3ReturnPct": -4.5301,
-          "holdDay4ReturnPct": -5.7698,
-          "holdDay5ReturnPct": -7.3309
-        },
-        {
-          "market": "nyse",
-          "currency": "USD",
-          "pattern": "vcp_contraction",
-          "patternLabel": "변동성 수축",
-          "ticker": "SYK",
-          "name": "Stryker",
-          "signalDate": "2026-12-03",
-          "close": 313.6499938964844,
-          "closePct": -0.7342,
-          "up": false,
-          "peakPrice": 349.48,
-          "pullbackPct": 10.25,
-          "pivotHigh": 334.89,
-          "range10Pct": 9.5,
-          "sma50": 302.6956,
-          "entryDate": "2026-12-03",
-          "entryClose": 313.6499938964844,
-          "nextDate": "2026-12-04",
-          "nextClose": 316.2900085449219,
-          "dayReturnPct": 0.8417,
-          "directionMatch": "일치",
-          "holdDay1ReturnPct": 0.8417,
-          "holdDay2ReturnPct": 0.0701,
-          "holdDay3ReturnPct": -2.5283,
-          "holdDay4ReturnPct": -2.4868,
-          "holdDay5ReturnPct": -5.9557
-        },
-        {
-          "market": "nyse",
-          "currency": "USD",
-          "pattern": "vcp_contraction",
-          "patternLabel": "변동성 수축",
-          "ticker": "SHEL",
-          "name": "Shell",
-          "signalDate": "2026-12-03",
-          "close": 97.7300033569336,
-          "closePct": -1.3028,
-          "up": false,
-          "peakPrice": 109.37,
-          "pullbackPct": 10.64,
-          "pivotHigh": 100.13,
-          "range10Pct": 7.58,
-          "sma50": 99.7448,
-          "entryDate": "2026-12-03",
-          "entryClose": 97.7300033569336,
-          "nextDate": "2026-12-04",
-          "nextClose": 97.87000274658203,
-          "dayReturnPct": 0.1433,
-          "directionMatch": "일치",
-          "holdDay1ReturnPct": 0.1433,
-          "holdDay2ReturnPct": 1.2586,
-          "holdDay3ReturnPct": 1.8316,
-          "holdDay4ReturnPct": 2.026,
-          "holdDay5ReturnPct": 0.1433
-        },
-        {
-          "market": "nyse",
-          "currency": "USD",
-          "pattern": "vcp_contraction",
-          "patternLabel": "변동성 수축",
-          "ticker": "CVS",
-          "name": "CVS Health",
-          "signalDate": "2026-12-03",
-          "close": 85.30999755859375,
-          "closePct": 1.3183,
-          "up": true,
-          "peakPrice": 95.26,
-          "pullbackPct": 10.45,
-          "pivotHigh": 90.71,
-          "range10Pct": 9.03,
-          "sma50": 87.143,
-          "entryDate": "2026-12-03",
-          "entryClose": 85.30999755859375,
-          "nextDate": "2026-12-04",
-          "nextClose": 86.05000305175781,
-          "dayReturnPct": 0.8674,
-          "directionMatch": "일치",
-          "holdDay1ReturnPct": 0.8674,
-          "holdDay2ReturnPct": -1.8052,
-          "holdDay3ReturnPct": -2.3444,
-          "holdDay4ReturnPct": -1.8169,
-          "holdDay5ReturnPct": -3.8214
-        },
-        {
-          "market": "nyse",
-          "currency": "USD",
-          "pattern": "vcp_contraction",
-          "patternLabel": "변동성 수축",
-          "ticker": "COP",
-          "name": "ConocoPhillips",
-          "signalDate": "2026-12-03",
-          "close": 137.50999450683594,
-          "closePct": -2.2533,
-          "up": false,
-          "peakPrice": 154.28,
-          "pullbackPct": 10.87,
-          "pivotHigh": 143.55,
-          "range10Pct": 8.03,
-          "sma50": 138.1748,
-          "entryDate": "2026-12-03",
-          "entryClose": 137.50999450683594,
-          "nextDate": "2026-12-04",
-          "nextClose": 137.3300018310547,
-          "dayReturnPct": -0.1309,
-          "directionMatch": "불일치",
-          "holdDay1ReturnPct": -0.1309,
-          "holdDay2ReturnPct": -1.0908,
-          "holdDay3ReturnPct": -0.5527,
-          "holdDay4ReturnPct": -1.0108,
-          "holdDay5ReturnPct": -1.6799
         }
       ],
       "matchStats": {
-        "match": 14,
-        "mismatch": 31,
-        "judged": 45,
-        "matchRatePct": 31,
+        "match": 11,
+        "mismatch": 29,
+        "judged": 40,
+        "matchRatePct": 28,
         "pending": 0
       },
       "activeCount": 0,
-      "recentCount": 45,
+      "recentCount": 40,
       "recentDays": 14,
       "scanErrors": [],
       "universeSize": 100,
@@ -4961,13 +4832,13 @@
       "count": 9
     },
     "us": {
-      "marketOpen": true,
+      "marketOpen": false,
       "sessionLabel": "09:30–16:00 뉴욕(ET)",
       "timezone": "America/New_York",
-      "phase": "장중",
-      "phaseHint": "당일 봉 기준 · 지금 진입·매집 관찰 구간",
-      "analysisDate": "2026-12-16",
-      "displayDate": "2026-12-16",
+      "phase": "장 마감",
+      "phaseHint": "종가 기준 T-1=2026-12-17",
+      "analysisDate": "2026-12-17",
+      "displayDate": "2026-12-17",
       "isFallback": false,
       "signals": [
         {
@@ -4975,24 +4846,45 @@
           "currency": "USD",
           "pattern": "vcp_contraction",
           "patternLabel": "변동성 수축",
-          "ticker": "AXON",
-          "name": "Axon Enterprise",
-          "signalDate": "2026-12-16",
-          "close": 391.2799987792969,
-          "closePct": -0.1684,
-          "up": false,
-          "peakPrice": 439.76,
-          "pullbackPct": 11.02,
-          "pivotHigh": 411.04,
-          "range10Pct": 18.83,
-          "sma50": 374.5712,
-          "entryDate": "2026-12-16",
-          "entryClose": 391.2799987792969,
+          "ticker": "ADI",
+          "name": "Analog Devices",
+          "signalDate": "2026-12-17",
+          "close": 362.8599853515625,
+          "closePct": 6.9626,
+          "up": true,
+          "peakPrice": 433.72,
+          "pullbackPct": 16.34,
+          "pivotHigh": 370.3,
+          "range10Pct": 11.16,
+          "sma50": 379.246,
+          "entryDate": "2026-12-17",
+          "entryClose": 362.8599853515625,
+          "exchange": "NASDAQ",
+          "segment": "nasdaq"
+        },
+        {
+          "market": "nasdaq",
+          "currency": "USD",
+          "pattern": "vcp_contraction",
+          "patternLabel": "변동성 수축",
+          "ticker": "DASH",
+          "name": "DoorDash",
+          "signalDate": "2026-12-17",
+          "close": 169.94000244140625,
+          "closePct": 2.3365,
+          "up": true,
+          "peakPrice": 199.09,
+          "pullbackPct": 14.64,
+          "pivotHigh": 181.77,
+          "range10Pct": 10.33,
+          "sma50": 176.4877,
+          "entryDate": "2026-12-17",
+          "entryClose": 169.94000244140625,
           "exchange": "NASDAQ",
           "segment": "nasdaq"
         }
       ],
-      "count": 1
+      "count": 2
     },
     "combined": [
       {
@@ -5189,24 +5081,45 @@
         "currency": "USD",
         "pattern": "vcp_contraction",
         "patternLabel": "변동성 수축",
-        "ticker": "AXON",
-        "name": "Axon Enterprise",
-        "signalDate": "2026-12-16",
-        "close": 391.2799987792969,
-        "closePct": -0.1684,
-        "up": false,
-        "peakPrice": 439.76,
-        "pullbackPct": 11.02,
-        "pivotHigh": 411.04,
-        "range10Pct": 18.83,
-        "sma50": 374.5712,
-        "entryDate": "2026-12-16",
-        "entryClose": 391.2799987792969,
+        "ticker": "ADI",
+        "name": "Analog Devices",
+        "signalDate": "2026-12-17",
+        "close": 362.8599853515625,
+        "closePct": 6.9626,
+        "up": true,
+        "peakPrice": 433.72,
+        "pullbackPct": 16.34,
+        "pivotHigh": 370.3,
+        "range10Pct": 11.16,
+        "sma50": 379.246,
+        "entryDate": "2026-12-17",
+        "entryClose": 362.8599853515625,
+        "exchange": "NASDAQ",
+        "segment": "nasdaq"
+      },
+      {
+        "market": "nasdaq",
+        "currency": "USD",
+        "pattern": "vcp_contraction",
+        "patternLabel": "변동성 수축",
+        "ticker": "DASH",
+        "name": "DoorDash",
+        "signalDate": "2026-12-17",
+        "close": 169.94000244140625,
+        "closePct": 2.3365,
+        "up": true,
+        "peakPrice": 199.09,
+        "pullbackPct": 14.64,
+        "pivotHigh": 181.77,
+        "range10Pct": 10.33,
+        "sma50": 176.4877,
+        "entryDate": "2026-12-17",
+        "entryClose": 169.94000244140625,
         "exchange": "NASDAQ",
         "segment": "nasdaq"
       }
     ],
-    "count": 10
+    "count": 11
   },
   "activeSignals": [
     {
@@ -5403,24 +5316,45 @@
       "currency": "USD",
       "pattern": "vcp_contraction",
       "patternLabel": "변동성 수축",
-      "ticker": "AXON",
-      "name": "Axon Enterprise",
-      "signalDate": "2026-12-16",
-      "close": 391.2799987792969,
-      "closePct": -0.1684,
-      "up": false,
-      "peakPrice": 439.76,
-      "pullbackPct": 11.02,
-      "pivotHigh": 411.04,
-      "range10Pct": 18.83,
-      "sma50": 374.5712,
-      "entryDate": "2026-12-16",
-      "entryClose": 391.2799987792969,
+      "ticker": "ADI",
+      "name": "Analog Devices",
+      "signalDate": "2026-12-17",
+      "close": 362.8599853515625,
+      "closePct": 6.9626,
+      "up": true,
+      "peakPrice": 433.72,
+      "pullbackPct": 16.34,
+      "pivotHigh": 370.3,
+      "range10Pct": 11.16,
+      "sma50": 379.246,
+      "entryDate": "2026-12-17",
+      "entryClose": 362.8599853515625,
+      "exchange": "NASDAQ",
+      "segment": "nasdaq"
+    },
+    {
+      "market": "nasdaq",
+      "currency": "USD",
+      "pattern": "vcp_contraction",
+      "patternLabel": "변동성 수축",
+      "ticker": "DASH",
+      "name": "DoorDash",
+      "signalDate": "2026-12-17",
+      "close": 169.94000244140625,
+      "closePct": 2.3365,
+      "up": true,
+      "peakPrice": 199.09,
+      "pullbackPct": 14.64,
+      "pivotHigh": 181.77,
+      "range10Pct": 10.33,
+      "sma50": 176.4877,
+      "entryDate": "2026-12-17",
+      "entryClose": 169.94000244140625,
       "exchange": "NASDAQ",
       "segment": "nasdaq"
     }
   ],
-  "activeCount": 10,
+  "activeCount": 11,
   "analysisDate": "2026-12-16",
   "latestSignalDate": "2026-12-16",
   "activeDisplayDate": "2026-12-16",
@@ -6490,12 +6424,12 @@
       "updatedAtNy": "2026-12-17T12:30:18.382405-05:00"
     },
     "nasdaq": {
-      "updatedAt": "2026-12-17T07:19:19.596709+00:00",
-      "updatedAtNy": "2026-12-17T02:19:19.596709-05:00"
+      "updatedAt": "2026-12-18T06:37:24.332821+00:00",
+      "updatedAtNy": "2026-12-18T01:37:24.332821-05:00"
     },
     "nyse": {
-      "updatedAt": "2026-12-17T07:19:19.596709+00:00",
-      "updatedAtNy": "2026-12-17T02:19:19.596709-05:00"
+      "updatedAt": "2026-12-18T06:37:24.332821+00:00",
+      "updatedAtNy": "2026-12-18T01:37:24.332821-05:00"
     }
   }
 }
