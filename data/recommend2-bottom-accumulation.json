@@ -1,9 +1,9 @@
 {
   "version": 6,
   "source": "snapshot",
-  "savedAt": "2026-12-19T00:56:27.309415+00:00",
-  "updatedAt": "2026-12-19T00:57:04.184393+00:00",
-  "updatedAtKst": "2026-12-19T09:57:04.184393+09:00",
+  "savedAt": "2026-12-19T14:48:07.086335+00:00",
+  "updatedAt": "2026-12-19T14:48:38.441701+00:00",
+  "updatedAtKst": "2026-12-19T23:48:38.441701+09:00",
   "updateSchedule": "KOSPI·KOSDAQ 매일 18:00 (KST) · NASDAQ·NYSE 매일 18:00 (ET) · 장중·종가 T-2·T-1",
   "timezone": "Asia/Seoul",
   "strategy": {
@@ -61,10 +61,91 @@
       "updateSchedule": "매일 18:00 (KST) · 장 마감(15:30) 후 T-2·T-1 분석",
       "analysisDate": "2026-12-18",
       "latestSignalDate": "2026-12-18",
-      "activeSignals": [],
+      "activeSignals": [
+        {
+          "market": "kospi",
+          "currency": "KRW",
+          "pattern": "A",
+          "patternLabel": "패턴 A",
+          "ticker": "267250.KS",
+          "name": "HD현대",
+          "signalDate": "2026-12-18",
+          "day2": "2026-12-17",
+          "day1": "2026-12-18",
+          "vol2": 18.348,
+          "vol1": 25.907,
+          "sma5_2": -1.3337,
+          "sma5_1": -1.2205,
+          "close": 145100.0,
+          "closePct": -1.7603,
+          "up": false,
+          "entryDate": "2026-12-18",
+          "entryClose": 145100.0
+        },
+        {
+          "market": "kospi",
+          "currency": "KRW",
+          "pattern": "A",
+          "patternLabel": "패턴 A",
+          "ticker": "090430.KS",
+          "name": "아모레퍼시픽",
+          "signalDate": "2026-12-18",
+          "day2": "2026-12-17",
+          "day1": "2026-12-18",
+          "vol2": 11.0746,
+          "vol1": 21.1165,
+          "sma5_2": -0.968,
+          "sma5_1": -0.765,
+          "close": 137000.0,
+          "closePct": -0.7965,
+          "up": false,
+          "entryDate": "2026-12-18",
+          "entryClose": 137000.0
+        }
+      ],
       "activeDisplayDate": "2026-12-18",
       "activeIsFallback": false,
       "recentSignals": [
+        {
+          "market": "kospi",
+          "currency": "KRW",
+          "pattern": "A",
+          "patternLabel": "패턴 A",
+          "ticker": "267250.KS",
+          "name": "HD현대",
+          "signalDate": "2026-12-18",
+          "day2": "2026-12-17",
+          "day1": "2026-12-18",
+          "vol2": 18.348,
+          "vol1": 25.907,
+          "sma5_2": -1.3337,
+          "sma5_1": -1.2205,
+          "close": 145100.0,
+          "closePct": -1.7603,
+          "up": false,
+          "entryDate": "2026-12-18",
+          "entryClose": 145100.0
+        },
+        {
+          "market": "kospi",
+          "currency": "KRW",
+          "pattern": "A",
+          "patternLabel": "패턴 A",
+          "ticker": "090430.KS",
+          "name": "아모레퍼시픽",
+          "signalDate": "2026-12-18",
+          "day2": "2026-12-17",
+          "day1": "2026-12-18",
+          "vol2": 11.0746,
+          "vol1": 21.1165,
+          "sma5_2": -0.968,
+          "sma5_1": -0.765,
+          "close": 137000.0,
+          "closePct": -0.7965,
+          "up": false,
+          "entryDate": "2026-12-18",
+          "entryClose": 137000.0
+        },
         {
           "market": "kospi",
           "currency": "KRW",
@@ -83,7 +164,12 @@
           "closePct": -1.2712,
           "up": false,
           "entryDate": "2026-12-17",
-          "entryClose": 46600.0
+          "entryClose": 46600.0,
+          "nextDate": "2026-12-18",
+          "nextClose": 46000.0,
+          "dayReturnPct": -1.2876,
+          "directionMatch": "불일치",
+          "holdDay1ReturnPct": -1.2876
         },
         {
           "market": "kospi",
@@ -111,7 +197,8 @@
           "holdDay1ReturnPct": 0.0,
           "holdDay2ReturnPct": -1.8719,
           "holdDay3ReturnPct": -3.4483,
-          "holdDay4ReturnPct": -4.4335
+          "holdDay4ReturnPct": -4.4335,
+          "holdDay5ReturnPct": -5.0246
         },
         {
           "market": "kospi",
@@ -172,8 +259,8 @@
           "holdDay5ReturnPct": 14.5695
         }
       ],
-      "activeCount": 0,
-      "recentCount": 4,
+      "activeCount": 2,
+      "recentCount": 6,
       "recentDays": 14,
       "scanErrors": [],
       "universeSize": 100,
@@ -208,7 +295,12 @@
           "closePct": 6.4516,
           "up": true,
           "entryDate": "2026-12-17",
-          "entryClose": 79200.0
+          "entryClose": 79200.0,
+          "nextDate": "2026-12-18",
+          "nextClose": 77800.0,
+          "dayReturnPct": -1.7677,
+          "directionMatch": "불일치",
+          "holdDay1ReturnPct": -1.7677
         },
         {
           "market": "kosdaq",
@@ -233,7 +325,8 @@
           "nextClose": 36450.0,
           "dayReturnPct": 4.5911,
           "directionMatch": "일치",
-          "holdDay1ReturnPct": 4.5911
+          "holdDay1ReturnPct": 4.5911,
+          "holdDay2ReturnPct": 3.0129
         },
         {
           "market": "kosdaq",
@@ -258,7 +351,8 @@
           "nextClose": 154100.0,
           "dayReturnPct": 3.1459,
           "directionMatch": "일치",
-          "holdDay1ReturnPct": 3.1459
+          "holdDay1ReturnPct": 3.1459,
+          "holdDay2ReturnPct": 1.5395
         },
         {
           "market": "kosdaq",
@@ -1821,8 +1915,53 @@
       "analysisDate": "2026-12-18",
       "displayDate": "2026-12-18",
       "isFallback": false,
-      "signals": [],
-      "count": 0
+      "signals": [
+        {
+          "market": "kospi",
+          "currency": "KRW",
+          "pattern": "A",
+          "patternLabel": "패턴 A",
+          "ticker": "090430.KS",
+          "name": "아모레퍼시픽",
+          "signalDate": "2026-12-18",
+          "day2": "2026-12-17",
+          "day1": "2026-12-18",
+          "vol2": 11.0746,
+          "vol1": 21.1165,
+          "sma5_2": -0.968,
+          "sma5_1": -0.765,
+          "close": 137000.0,
+          "closePct": -0.7965,
+          "up": false,
+          "entryDate": "2026-12-18",
+          "entryClose": 137000.0,
+          "exchange": "KOSPI",
+          "segment": "kospi"
+        },
+        {
+          "market": "kospi",
+          "currency": "KRW",
+          "pattern": "A",
+          "patternLabel": "패턴 A",
+          "ticker": "267250.KS",
+          "name": "HD현대",
+          "signalDate": "2026-12-18",
+          "day2": "2026-12-17",
+          "day1": "2026-12-18",
+          "vol2": 18.348,
+          "vol1": 25.907,
+          "sma5_2": -1.3337,
+          "sma5_1": -1.2205,
+          "close": 145100.0,
+          "closePct": -1.7603,
+          "up": false,
+          "entryDate": "2026-12-18",
+          "entryClose": 145100.0,
+          "exchange": "KOSPI",
+          "segment": "kospi"
+        }
+      ],
+      "count": 2
     },
     "us": {
       "marketOpen": false,
@@ -1836,16 +1975,146 @@
       "signals": [],
       "count": 0
     },
-    "combined": [],
-    "count": 0
+    "combined": [
+      {
+        "market": "kospi",
+        "currency": "KRW",
+        "pattern": "A",
+        "patternLabel": "패턴 A",
+        "ticker": "090430.KS",
+        "name": "아모레퍼시픽",
+        "signalDate": "2026-12-18",
+        "day2": "2026-12-17",
+        "day1": "2026-12-18",
+        "vol2": 11.0746,
+        "vol1": 21.1165,
+        "sma5_2": -0.968,
+        "sma5_1": -0.765,
+        "close": 137000.0,
+        "closePct": -0.7965,
+        "up": false,
+        "entryDate": "2026-12-18",
+        "entryClose": 137000.0,
+        "exchange": "KOSPI",
+        "segment": "kospi"
+      },
+      {
+        "market": "kospi",
+        "currency": "KRW",
+        "pattern": "A",
+        "patternLabel": "패턴 A",
+        "ticker": "267250.KS",
+        "name": "HD현대",
+        "signalDate": "2026-12-18",
+        "day2": "2026-12-17",
+        "day1": "2026-12-18",
+        "vol2": 18.348,
+        "vol1": 25.907,
+        "sma5_2": -1.3337,
+        "sma5_1": -1.2205,
+        "close": 145100.0,
+        "closePct": -1.7603,
+        "up": false,
+        "entryDate": "2026-12-18",
+        "entryClose": 145100.0,
+        "exchange": "KOSPI",
+        "segment": "kospi"
+      }
+    ],
+    "count": 2
   },
-  "activeSignals": [],
-  "activeCount": 0,
+  "activeSignals": [
+    {
+      "market": "kospi",
+      "currency": "KRW",
+      "pattern": "A",
+      "patternLabel": "패턴 A",
+      "ticker": "090430.KS",
+      "name": "아모레퍼시픽",
+      "signalDate": "2026-12-18",
+      "day2": "2026-12-17",
+      "day1": "2026-12-18",
+      "vol2": 11.0746,
+      "vol1": 21.1165,
+      "sma5_2": -0.968,
+      "sma5_1": -0.765,
+      "close": 137000.0,
+      "closePct": -0.7965,
+      "up": false,
+      "entryDate": "2026-12-18",
+      "entryClose": 137000.0,
+      "exchange": "KOSPI",
+      "segment": "kospi"
+    },
+    {
+      "market": "kospi",
+      "currency": "KRW",
+      "pattern": "A",
+      "patternLabel": "패턴 A",
+      "ticker": "267250.KS",
+      "name": "HD현대",
+      "signalDate": "2026-12-18",
+      "day2": "2026-12-17",
+      "day1": "2026-12-18",
+      "vol2": 18.348,
+      "vol1": 25.907,
+      "sma5_2": -1.3337,
+      "sma5_1": -1.2205,
+      "close": 145100.0,
+      "closePct": -1.7603,
+      "up": false,
+      "entryDate": "2026-12-18",
+      "entryClose": 145100.0,
+      "exchange": "KOSPI",
+      "segment": "kospi"
+    }
+  ],
+  "activeCount": 2,
   "analysisDate": "2026-12-18",
   "latestSignalDate": "2026-12-18",
   "activeDisplayDate": "2026-12-18",
   "activeIsFallback": false,
   "recentSignals": [
+    {
+      "market": "kospi",
+      "currency": "KRW",
+      "pattern": "A",
+      "patternLabel": "패턴 A",
+      "ticker": "267250.KS",
+      "name": "HD현대",
+      "signalDate": "2026-12-18",
+      "day2": "2026-12-17",
+      "day1": "2026-12-18",
+      "vol2": 18.348,
+      "vol1": 25.907,
+      "sma5_2": -1.3337,
+      "sma5_1": -1.2205,
+      "close": 145100.0,
+      "closePct": -1.7603,
+      "up": false,
+      "entryDate": "2026-12-18",
+      "entryClose": 145100.0
+    },
+    {
+      "market": "kospi",
+      "currency": "KRW",
+      "pattern": "A",
+      "patternLabel": "패턴 A",
+      "ticker": "090430.KS",
+      "name": "아모레퍼시픽",
+      "signalDate": "2026-12-18",
+      "day2": "2026-12-17",
+      "day1": "2026-12-18",
+      "vol2": 11.0746,
+      "vol1": 21.1165,
+      "sma5_2": -0.968,
+      "sma5_1": -0.765,
+      "close": 137000.0,
+      "closePct": -0.7965,
+      "up": false,
+      "entryDate": "2026-12-18",
+      "entryClose": 137000.0
+    },
     {
       "market": "kospi",
       "currency": "KRW",
@@ -1864,7 +2133,12 @@
       "closePct": -1.2712,
       "up": false,
       "entryDate": "2026-12-17",
-      "entryClose": 46600.0
+      "entryClose": 46600.0,
+      "nextDate": "2026-12-18",
+      "nextClose": 46000.0,
+      "dayReturnPct": -1.2876,
+      "directionMatch": "불일치",
+      "holdDay1ReturnPct": -1.2876
     },
     {
       "market": "kospi",
@@ -1892,7 +2166,8 @@
       "holdDay1ReturnPct": 0.0,
       "holdDay2ReturnPct": -1.8719,
       "holdDay3ReturnPct": -3.4483,
-      "holdDay4ReturnPct": -4.4335
+      "holdDay4ReturnPct": -4.4335,
+      "holdDay5ReturnPct": -5.0246
     },
     {
       "market": "kospi",
@@ -1953,12 +2228,12 @@
       "holdDay5ReturnPct": 14.5695
     }
   ],
-  "recentCount": 4,
+  "recentCount": 6,
   "scanErrors": [],
   "universeSize": 100,
   "regions": {
     "kr": {
-      "updatedAt": "2026-12-18T15:29:02.945468+00:00",
+      "updatedAt": "2026-12-19T14:48:07.086335+00:00",
       "marketKeys": [
         "kospi",
         "kosdaq"
