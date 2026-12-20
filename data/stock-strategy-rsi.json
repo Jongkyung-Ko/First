@@ -2,10 +2,10 @@
   "version": 1,
   "strategyId": "rsi-divergence",
   "source": "live",
-  "savedAt": "2026-12-19T15:34:01.671689+00:00",
-  "updatedAt": "2026-12-19T15:34:01.671689+00:00",
-  "updatedAtKst": "2026-12-20T00:34:01.671689+09:00",
-  "updatedAtNy": "2026-12-19T10:34:01.671689-05:00",
+  "savedAt": "2026-12-20T02:02:41.732846+00:00",
+  "updatedAt": "2026-12-20T02:02:41.732846+00:00",
+  "updatedAtKst": "2026-12-20T11:02:41.732846+09:00",
+  "updatedAtNy": "2026-12-19T21:02:41.732846-05:00",
   "displayTimezone": "America/New_York",
   "updateSchedule": "바닥매집 18:00 · 전략 18:45~21:00(45분 간격) · 차트 21:30 (KST / 뉴욕 ET 각 현지 시각 · 갱신 표시는 뉴욕 기준)",
   "universe": "KOSPI·KOSDAQ·NASDAQ·NYSE 각 TOP 100",
@@ -112,10 +112,10 @@
       "title": "NASDAQ TOP 100",
       "timezone": "America/New_York",
       "updateSchedule": "매일 18:00~21:30 (뉴욕 ET) · 45분 간격 · 장 마감(16:00) 후",
-      "analysisDate": "2026-12-17",
-      "latestSignalDate": "2026-12-17",
+      "analysisDate": "2026-12-18",
+      "latestSignalDate": "2026-12-18",
       "activeSignals": [],
-      "activeDisplayDate": "2026-12-17",
+      "activeDisplayDate": "2026-12-18",
       "activeIsFallback": false,
       "recentSignals": [
         {
@@ -137,7 +137,8 @@
           "dayReturnPct": 1.595,
           "directionMatch": "일치",
           "holdDay1ReturnPct": 1.595,
-          "holdDay2ReturnPct": 2.1855
+          "holdDay2ReturnPct": 2.1855,
+          "holdDay3ReturnPct": 3.5181
         }
       ],
       "matchStats": {
@@ -150,7 +151,9 @@
       "activeCount": 0,
       "recentCount": 1,
       "recentDays": 14,
-      "scanErrors": [],
+      "scanErrors": [
+        "GOOGL: database is locked"
+      ],
       "universeSize": 100,
       "currency": "USD"
     },
@@ -159,26 +162,10 @@
       "title": "NYSE TOP 100",
       "timezone": "America/New_York",
       "updateSchedule": "매일 18:00~21:30 (뉴욕 ET) · 45분 간격 · 장 마감(16:00) 후",
-      "analysisDate": "2026-12-17",
-      "latestSignalDate": "2026-12-17",
-      "activeSignals": [
-        {
-          "market": "nyse",
-          "currency": "USD",
-          "pattern": "rsi_div",
-          "patternLabel": "RSI 다이버전스",
-          "ticker": "CRM",
-          "name": "Salesforce",
-          "signalDate": "2026-12-17",
-          "close": 159.24000549316406,
-          "closePct": 1.5756,
-          "up": true,
-          "rsi": 24.58,
-          "entryDate": "2026-12-17",
-          "entryClose": 159.24000549316406
-        }
-      ],
-      "activeDisplayDate": "2026-12-17",
+      "analysisDate": "2026-12-18",
+      "latestSignalDate": "2026-12-18",
+      "activeSignals": [],
+      "activeDisplayDate": "2026-12-18",
       "activeIsFallback": false,
       "recentSignals": [
         {
@@ -194,7 +181,12 @@
           "up": true,
           "rsi": 24.58,
           "entryDate": "2026-12-17",
-          "entryClose": 159.24000549316406
+          "entryClose": 159.24000549316406,
+          "nextDate": "2026-12-18",
+          "nextClose": 157.66000366210938,
+          "dayReturnPct": -0.9922,
+          "directionMatch": "불일치",
+          "holdDay1ReturnPct": -0.9922
         },
         {
           "market": "nyse",
@@ -214,7 +206,8 @@
           "nextClose": 178.6699981689453,
           "dayReturnPct": 0.7784,
           "directionMatch": "일치",
-          "holdDay1ReturnPct": 0.7784
+          "holdDay1ReturnPct": 0.7784,
+          "holdDay2ReturnPct": 0.8404
         },
         {
           "market": "nyse",
@@ -234,7 +227,8 @@
           "nextClose": 159.24000549316406,
           "dayReturnPct": 1.5756,
           "directionMatch": "일치",
-          "holdDay1ReturnPct": 1.5756
+          "holdDay1ReturnPct": 1.5756,
+          "holdDay2ReturnPct": 0.5677
         },
         {
           "market": "nyse",
@@ -254,7 +248,8 @@
           "nextClose": 78.5999984741211,
           "dayReturnPct": 1.0153,
           "directionMatch": "일치",
-          "holdDay1ReturnPct": 1.0153
+          "holdDay1ReturnPct": 1.0153,
+          "holdDay2ReturnPct": 1.2209
         },
         {
           "market": "nyse",
@@ -274,7 +269,8 @@
           "nextClose": 145.92999267578125,
           "dayReturnPct": 1.2418,
           "directionMatch": "일치",
-          "holdDay1ReturnPct": 1.2418
+          "holdDay1ReturnPct": 1.2418,
+          "holdDay2ReturnPct": 1.4222
         },
         {
           "market": "nyse",
@@ -295,7 +291,8 @@
           "dayReturnPct": -2.6878,
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -2.6878,
-          "holdDay2ReturnPct": -1.1546
+          "holdDay2ReturnPct": -1.1546,
+          "holdDay3ReturnPct": -2.1353
         },
         {
           "market": "nyse",
@@ -316,7 +313,8 @@
           "dayReturnPct": 0.2577,
           "directionMatch": "일치",
           "holdDay1ReturnPct": 0.2577,
-          "holdDay2ReturnPct": 1.2756
+          "holdDay2ReturnPct": 1.2756,
+          "holdDay3ReturnPct": 1.4818
         },
         {
           "market": "nyse",
@@ -337,7 +335,8 @@
           "dayReturnPct": -0.6137,
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -0.6137,
-          "holdDay2ReturnPct": 0.6206
+          "holdDay2ReturnPct": 0.6206,
+          "holdDay3ReturnPct": 0.7998
         },
         {
           "market": "nyse",
@@ -350,7 +349,7 @@
           "close": 164.5,
           "closePct": -0.0304,
           "up": false,
-          "rsi": 24.24,
+          "rsi": 24.25,
           "entryDate": "2026-12-14",
           "entryClose": 164.5,
           "nextDate": "2026-12-15",
@@ -359,7 +358,8 @@
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -2.0669,
           "holdDay2ReturnPct": -4.6991,
-          "holdDay3ReturnPct": -3.1976
+          "holdDay3ReturnPct": -3.1976,
+          "holdDay4ReturnPct": -4.1581
         },
         {
           "market": "nyse",
@@ -381,7 +381,8 @@
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -0.2827,
           "holdDay2ReturnPct": -0.0257,
-          "holdDay3ReturnPct": 0.9893
+          "holdDay3ReturnPct": 0.9893,
+          "holdDay4ReturnPct": 1.1949
         },
         {
           "market": "nyse",
@@ -403,7 +404,8 @@
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -0.6372,
           "holdDay2ReturnPct": -1.2469,
-          "holdDay3ReturnPct": -0.0206
+          "holdDay3ReturnPct": -0.0206,
+          "holdDay4ReturnPct": 0.1576
         },
         {
           "market": "nyse",
@@ -426,7 +428,8 @@
           "holdDay1ReturnPct": -0.0304,
           "holdDay2ReturnPct": -2.0966,
           "holdDay3ReturnPct": -4.728,
-          "holdDay4ReturnPct": -3.227
+          "holdDay4ReturnPct": -3.227,
+          "holdDay5ReturnPct": -4.1872
         },
         {
           "market": "nyse",
@@ -449,7 +452,8 @@
           "holdDay1ReturnPct": -2.2604,
           "holdDay2ReturnPct": -2.5367,
           "holdDay3ReturnPct": -2.2856,
-          "holdDay4ReturnPct": -1.2935
+          "holdDay4ReturnPct": -1.2935,
+          "holdDay5ReturnPct": -1.0925
         },
         {
           "market": "nyse",
@@ -472,7 +476,8 @@
           "holdDay1ReturnPct": -2.6868,
           "holdDay2ReturnPct": -3.3069,
           "holdDay3ReturnPct": -3.9003,
-          "holdDay4ReturnPct": -2.7069
+          "holdDay4ReturnPct": -2.7069,
+          "holdDay5ReturnPct": -2.5335
         },
         {
           "market": "nyse",
@@ -485,7 +490,7 @@
           "close": 169.4199981689453,
           "closePct": -3.0612,
           "up": false,
-          "rsi": 26.31,
+          "rsi": 26.32,
           "entryDate": "2026-12-10",
           "entryClose": 169.4199981689453,
           "nextDate": "2026-12-11",
@@ -593,30 +598,6 @@
           "holdDay3ReturnPct": -3.2064,
           "holdDay4ReturnPct": -4.014,
           "holdDay5ReturnPct": -6.1837
-        },
-        {
-          "market": "nyse",
-          "currency": "USD",
-          "pattern": "rsi_div",
-          "patternLabel": "RSI 다이버전스",
-          "ticker": "CRM",
-          "name": "Salesforce",
-          "signalDate": "2026-12-04",
-          "close": 180.22999572753906,
-          "closePct": -1.449,
-          "up": false,
-          "rsi": 29.58,
-          "entryDate": "2026-12-04",
-          "entryClose": 180.22999572753906,
-          "nextDate": "2026-12-07",
-          "nextClose": 180.2100067138672,
-          "dayReturnPct": -0.0111,
-          "directionMatch": "불일치",
-          "holdDay1ReturnPct": -0.0111,
-          "holdDay2ReturnPct": 1.7478,
-          "holdDay3ReturnPct": -3.0295,
-          "holdDay4ReturnPct": -5.9979,
-          "holdDay5ReturnPct": -8.7
         }
       ],
       "matchStats": {
@@ -624,10 +605,10 @@
         "mismatch": 12,
         "judged": 19,
         "matchRatePct": 37,
-        "pending": 1
+        "pending": 0
       },
-      "activeCount": 1,
-      "recentCount": 20,
+      "activeCount": 0,
+      "recentCount": 19,
       "recentDays": 14,
       "scanErrors": [],
       "universeSize": 100,
@@ -652,72 +633,18 @@
       "sessionLabel": "09:30–16:00 뉴욕(ET)",
       "timezone": "America/New_York",
       "phase": "장 마감",
-      "phaseHint": "종가 기준 T-1=2026-12-17",
-      "analysisDate": "2026-12-17",
-      "displayDate": "2026-12-17",
+      "phaseHint": "종가 기준 T-1=2026-12-18",
+      "analysisDate": "2026-12-18",
+      "displayDate": "2026-12-18",
       "isFallback": false,
-      "signals": [
-        {
-          "market": "nyse",
-          "currency": "USD",
-          "pattern": "rsi_div",
-          "patternLabel": "RSI 다이버전스",
-          "ticker": "CRM",
-          "name": "Salesforce",
-          "signalDate": "2026-12-17",
-          "close": 159.24000549316406,
-          "closePct": 1.5756,
-          "up": true,
-          "rsi": 24.58,
-          "entryDate": "2026-12-17",
-          "entryClose": 159.24000549316406,
-          "exchange": "NYSE",
-          "segment": "nyse"
-        }
-      ],
-      "count": 1
+      "signals": [],
+      "count": 0
     },
-    "combined": [
-      {
-        "market": "nyse",
-        "currency": "USD",
-        "pattern": "rsi_div",
-        "patternLabel": "RSI 다이버전스",
-        "ticker": "CRM",
-        "name": "Salesforce",
-        "signalDate": "2026-12-17",
-        "close": 159.24000549316406,
-        "closePct": 1.5756,
-        "up": true,
-        "rsi": 24.58,
-        "entryDate": "2026-12-17",
-        "entryClose": 159.24000549316406,
-        "exchange": "NYSE",
-        "segment": "nyse"
-      }
-    ],
-    "count": 1
+    "combined": [],
+    "count": 0
   },
-  "activeSignals": [
-    {
-      "market": "nyse",
-      "currency": "USD",
-      "pattern": "rsi_div",
-      "patternLabel": "RSI 다이버전스",
-      "ticker": "CRM",
-      "name": "Salesforce",
-      "signalDate": "2026-12-17",
-      "close": 159.24000549316406,
-      "closePct": 1.5756,
-      "up": true,
-      "rsi": 24.58,
-      "entryDate": "2026-12-17",
-      "entryClose": 159.24000549316406,
-      "exchange": "NYSE",
-      "segment": "nyse"
-    }
-  ],
-  "activeCount": 1,
+  "activeSignals": [],
+  "activeCount": 0,
   "analysisDate": "2026-12-18",
   "latestSignalDate": "2026-12-18",
   "activeDisplayDate": "2026-12-18",
@@ -758,12 +685,12 @@
       "updatedAtNy": "2026-12-19T10:34:01.671689-05:00"
     },
     "nasdaq": {
-      "updatedAt": "2026-12-19T02:24:10.643349+00:00",
-      "updatedAtNy": "2026-12-18T21:24:10.643349-05:00"
+      "updatedAt": "2026-12-20T02:02:41.732846+00:00",
+      "updatedAtNy": "2026-12-19T21:02:41.732846-05:00"
     },
     "nyse": {
-      "updatedAt": "2026-12-19T02:24:10.643349+00:00",
-      "updatedAtNy": "2026-12-18T21:24:10.643349-05:00"
+      "updatedAt": "2026-12-20T02:02:41.732846+00:00",
+      "updatedAtNy": "2026-12-19T21:02:41.732846-05:00"
     }
   }
 }
