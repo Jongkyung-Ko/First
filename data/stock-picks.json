@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T10:28:56.906143+00:00",
+  "updatedAt": "2026-12-20T17:32:57.655306+00:00",
   "updateSchedule": "KST 08:00, 14:00 · US Eastern 08:00, 14:00 (GitHub Actions)",
   "trigger": "schedule",
   "markets": {
@@ -16,17 +16,26 @@
           "name": "삼성전자",
           "market": "kr",
           "segment": "kospi",
-          "score": 3,
-          "recommended": false,
-          "recommendLabel": "관망",
-          "stance": "watch",
-          "stanceLabel": "관망",
-          "reason": "관망 — 최근 7일 호재 뉴스 3건 · 최근 7일 악재 뉴스 1건 · 최근 1일 하락 -0.50%",
+          "score": 5,
+          "recommended": true,
+          "recommendLabel": "추천",
+          "stance": "recommend",
+          "stanceLabel": "추천",
+          "reason": "관심 — 최근 7일 호재 뉴스 4건 · 최근 7일 악재 뉴스 1건 · 최근 1일 하락 -0.50%",
           "price": 178100.0,
           "changePct": -0.5,
-          "bullishNews": 3,
+          "bullishNews": 4,
           "bearishNews": 1,
           "bullishArticles": [
+            {
+              "title": "Samsung Electronics (KOSE:A005930) Stock Still Looks Undervalued Despite Its 151% Run",
+              "summaryShort": "Samsung Electronics has delivered a powerful multi‑year share price run, and the stock now sits in the spotlight as investors ask whether i…",
+              "publishedAt": 1797786441,
+              "link": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-kose-a005930-stock-170721124.html",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/simply_wall_st__316/ad223a120cc7c9b90e421b55c40b98f1.jpg"
+            },
             {
               "title": "3 AI Infrastructure Stocks Retail Investors Are Watching Beyond Higher Rates",
               "summaryShort": "Investors are staring at stubborn inflation, the prospect of higher US interest rates into 2027, and central banks that still talk tough on…",
@@ -63,12 +72,12 @@
               "link": "https://www.tikr.com/blog/microns-china-sales-are-down-to-the-single-digit-range-says-its-ceo-chinas-order-cuts-target-sk-hynix-instead?ref=yahoofinance&tlnk=yf-261219-c7ghvq2g",
               "sentiment": "bearish",
               "sentimentLabel": "악재",
-              "imageUrl": "https://media.zenfs.com/en/tikr_258/e2c762038c487cc9077c705687e50b5c"
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/75315c132fb7941802d8ecb6a2e0e578"
             }
           ],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1797612493,
-          "newsAnalyzedTo": 1797725558,
+          "newsAnalyzedFrom": 1797612660,
+          "newsAnalyzedTo": 1797786441,
           "imageUrl": "https://images.financialmodelingprep.com/symbol/005930.KS.png",
           "logoUrl": "https://images.financialmodelingprep.com/symbol/005930.KS.png"
         },
@@ -89,6 +98,15 @@
           "bullishNews": 5,
           "bearishNews": 3,
           "bullishArticles": [
+            {
+              "title": "Trump-Xi Chip Talk Likely Means “Memory Chips for Washing Machines,” per Nicholas Burns. AI-Grade Memory Still Needs a US License",
+              "summaryShort": "Key TakeawaysSK hynix jumped 9% after Donald Trump and Xi Jinping agreed to cooperate in the chip sector, but no one has said what the agre…",
+              "publishedAt": 1797780127,
+              "link": "https://www.tikr.com/blog/trump-xi-chip-talk-likely-means-memory-chips-for-washing-machines-per-nicholas-burns-ai-grade-memory-still-needs-a-us-license?ref=yahoofinance&tlnk=yf-261220-pg2hpc3q",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/eed78a920ef9f8d6d48d7eb4f70e5d2f"
+            },
             {
               "title": "Micron Investors Take Profits After Fiscal Q1 Beat, Raise",
               "summaryShort": "Micron posted a beat-and-raise earnings report, but investors sensed a peak for the memory-chip giant and took profits. Micron stock slid o…",
@@ -117,15 +135,6 @@
               "imageUrl": "https://media.zenfs.com/en/motleyfool.com/d6baa99912e3bdf855a82d934fbba1b2.jpg"
             },
             {
-              "title": "Why Micron Stock’s Post-Earnings Tumble Is a Good Sign for AI",
-              "summaryShort": "Investors seem hung up on Micron’s slowing growth and flat margins. The bigger story may be strong AI-driven demand that’s set to continue.",
-              "publishedAt": 1797614160,
-              "link": "https://www.barrons.com/articles/micron-technology-earnings-stock-price-8a4c5185?siteid=yhoof2&yptr=yahoo",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/Barrons.com/728285c6b2ef121d5fb68e8c9ff5bd81.jpg_up.jpg"
-            },
-            {
               "title": "Micron's monster quarter came with a nasty surprise for AI investors",
               "summaryShort": "Micron's quarter had one huge red flag.",
               "publishedAt": 1797600916,
@@ -143,7 +152,7 @@
               "link": "https://www.tikr.com/blog/microns-china-sales-are-down-to-the-single-digit-range-says-its-ceo-chinas-order-cuts-target-sk-hynix-instead?ref=yahoofinance&tlnk=yf-261219-c7ghvq2g",
               "sentiment": "bearish",
               "sentimentLabel": "악재",
-              "imageUrl": "https://media.zenfs.com/en/tikr_258/e2c762038c487cc9077c705687e50b5c"
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/75315c132fb7941802d8ecb6a2e0e578"
             },
             {
               "title": "“About Half of Our Volume” for Fiscal 2028 Is Already Contracted, Says Micron’s CEO. The 2028 Bears Have Less Room",
@@ -166,7 +175,7 @@
           ],
           "newsWindowDays": 7,
           "newsAnalyzedFrom": 1797600916,
-          "newsAnalyzedTo": 1797708063,
+          "newsAnalyzedTo": 1797780127,
           "imageUrl": "https://images.financialmodelingprep.com/symbol/000660.KS.png",
           "logoUrl": "https://images.financialmodelingprep.com/symbol/000660.KS.png"
         },
@@ -681,17 +690,26 @@
           "name": "Apple",
           "market": "us",
           "segment": "us",
-          "score": 8,
+          "score": 6,
           "recommended": true,
           "recommendLabel": "추천",
           "stance": "recommend",
           "stanceLabel": "추천",
-          "reason": "적극 관심 — 최근 7일 호재 뉴스 5건 · 최근 7일 악재 뉴스 2건 · 최근 1일 상승 +2.75%",
+          "reason": "관심 — 최근 7일 호재 뉴스 3건 · 최근 7일 악재 뉴스 1건 · 최근 1일 상승 +2.75%",
           "price": 337.76,
           "changePct": 2.75,
-          "bullishNews": 5,
-          "bearishNews": 2,
+          "bullishNews": 3,
+          "bearishNews": 1,
           "bullishArticles": [
+            {
+              "title": "Opinion: AI Will Be “15 to 20 Percent” of Apple Services, per Dan Ives. Time to Buy?",
+              "summaryShort": "Key TakeawaysDan Ives named Apple his single best buy and said AI will make up 15% to 20% of its services within two to three years. On fis…",
+              "publishedAt": 1797771929,
+              "link": "https://www.tikr.com/blog/opinion-ai-will-be-15-to-20-percent-of-apple-services-per-dan-ives-time-to-buy?ref=yahoofinance&tlnk=yf-261220-vc6w77pv",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/52923ce9968526e6253522cadbb341d0"
+            },
             {
               "title": "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy",
               "summaryShort": "Investing.com -- Here are the biggest analyst moves in the area of artificial intelligence (AI) for this week.",
@@ -708,33 +726,6 @@
               "sentiment": "bullish",
               "sentimentLabel": "호재",
               "imageUrl": "https://media.zenfs.com/en/24_7_wall_st__718/71ed1c644be691e5ef5d0687eeb03e0a.jpg"
-            },
-            {
-              "title": "The S&P 500 Is 43 Points From Ending a 3-Month Losing Streak",
-              "summaryShort": "A furious three-day rally erased most of the damage, but the S&P 500 must clear one exact line on one exact day. Eight thin holiday session…",
-              "publishedAt": 1797682671,
-              "link": "https://247wallst.com/investing/2026/12/19/the-sp-500-is-43-points-from-ending-a-3-month-losing-streak/",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/24_7_wall_st__718/c195658276c10038b8a02723d8a961f9.jpg"
-            },
-            {
-              "title": "MarketBeat Week In Review - 12/14 - 12/18",
-              "summaryShort": "A tech-led rally revives Santa Claus rally hopes ahead of the Dec. 23 PCE report, as MarketBeat recaps its most popular stock analyses from…",
-              "publishedAt": 1797681600,
-              "link": "https://www.marketbeat.com/articles/marketbeat-week-in-review-2026-12-14-12-18/?utm_source=yahoofinance&utm_medium=yahoofinance",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/marketbeat_955/44201abc471f96a6a8b5d0bf5687ce50.jpg_up.jpg"
-            },
-            {
-              "title": "Prediction: $10,000 Invested in Apple Stock Today Will Be Worth This Much in 2031",
-              "summaryShort": "It's outperforming the market this year, as usual.",
-              "publishedAt": 1797668401,
-              "link": "https://www.fool.com/investing/2026/12/19/prediction-usd10-000-invested-in-apple-stock-today-will-be-worth-this-much-in-2031/",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/0b2bc2340ce170fee95b0faf9d73edf4.jpg"
             }
           ],
           "bearishArticles": [
@@ -746,20 +737,11 @@
               "sentiment": "bearish",
               "sentimentLabel": "악재",
               "imageUrl": "https://media.zenfs.com/en/tikr_258/5d267783bcfc4b37eedde66e588b2837"
-            },
-            {
-              "title": "If Micron’s Margin Is “Not Going to Decline Below 70 Percent,” One Analyst’s Target Holds. Can Micron Prove It?",
-              "summaryShort": "Key TakeawaysMicron guided its gross margin to about 87% for the quarter ending in early March, flat with its latest quarter. Susquehanna’s…",
-              "publishedAt": 1797681859,
-              "link": "https://www.tikr.com/blog/if-microns-margin-is-not-going-to-decline-below-70-percent-one-analysts-target-holds-can-micron-prove-it?ref=yahoofinance&tlnk=yf-261219-mfjh652x",
-              "sentiment": "bearish",
-              "sentimentLabel": "악재",
-              "imageUrl": "https://media.zenfs.com/en/tikr_258/bb085fd683d922a2792f695456066437"
             }
           ],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1797668401,
-          "newsAnalyzedTo": 1797759010,
+          "newsAnalyzedFrom": 1797684602,
+          "newsAnalyzedTo": 1797786181,
           "imageUrl": "https://images.financialmodelingprep.com/symbol/AAPL.png",
           "logoUrl": "https://images.financialmodelingprep.com/symbol/AAPL.png"
         },
@@ -769,17 +751,53 @@
           "name": "Microsoft",
           "market": "us",
           "segment": "us",
-          "score": 10,
+          "score": 14,
           "recommended": true,
           "recommendLabel": "추천",
           "stance": "recommend",
           "stanceLabel": "추천",
-          "reason": "적극 관심 — 최근 7일 호재 뉴스 4건 · 최근 1일 상승 +2.95%",
+          "reason": "적극 관심 — 최근 7일 호재 뉴스 6건 · 최근 1일 상승 +2.95%",
           "price": 452.15,
           "changePct": 2.95,
-          "bullishNews": 4,
+          "bullishNews": 6,
           "bearishNews": 0,
           "bullishArticles": [
+            {
+              "title": "Cloudflare CFO Says Its Network Will Have Post-Quantum Encryption by March 2027. AI Is Accelerating the Race Against the Clock.",
+              "summaryShort": "Cloudflare tore up its 2029 encryption plan after a federal warning about AI-assisted math research. Its CEO expects two years of disruptio…",
+              "publishedAt": 1797786792,
+              "link": "https://247wallst.com/investing/2026/12/20/cloudflare-cfo-says-its-network-will-have-post-quantum-encryption-by-march-2027-ai-is-accelerating-the-race-against-the-clock/",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/24_7_wall_st__718/109af8b74b80442b8391d565cfaaa0ec.jpg"
+            },
+            {
+              "title": "63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That’s Great News for Amazon",
+              "summaryShort": "Key TakeawaysIn a Bank of America survey of 110 enterprise AI decision-makers, 63% expect Anthropic to capture the biggest share of their n…",
+              "publishedAt": 1797779186,
+              "link": "https://www.tikr.com/blog/63-of-businesses-expect-anthropic-to-take-the-biggest-share-of-new-ai-spend-thats-great-news-for-amazon?ref=yahoofinance&tlnk=yf-261220-4pwpvcwm",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/0f1ee480073cd25adae21efd73854235"
+            },
+            {
+              "title": "Bill Ackman Calls Stocks “Stupid Cheap” Yet Passed on Nvidia. So Are Its Margins Safe?",
+              "summaryShort": "Key TakeawaysBill Ackman called the stocks he knows “stupid cheap” and named Microsoft and Netflix, but said Nvidia’s gross margin is too h…",
+              "publishedAt": 1797774792,
+              "link": "https://www.tikr.com/blog/bill-ackman-calls-stocks-stupid-cheap-yet-passed-on-nvidia-so-are-its-margins-safe?ref=yahoofinance&tlnk=yf-261220-jg336m53",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/fe39b06663e4e28f1a40a0f34bde632b"
+            },
+            {
+              "title": "The Street Has Lowballed AI Capex by “50% a Year,” per Goldman’s Tony Pasquarello. That’s Great News for Nvidia",
+              "summaryShort": "Key TakeawaysGoldman Sachs’ Tony Pasquarello said the market underestimated AI capital spending by about 50% a year during the AI boom. Ana…",
+              "publishedAt": 1797773843,
+              "link": "https://www.tikr.com/blog/the-street-has-lowballed-ai-capex-by-50-a-year-per-goldmans-tony-pasquarello-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-261220-5php9pxr",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/033bca6285ca919b42f9ce60d37ce0af"
+            },
             {
               "title": "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy",
               "summaryShort": "Investing.com -- Here are the biggest analyst moves in the area of artificial intelligence (AI) for this week.",
@@ -787,39 +805,12 @@
               "link": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093010923.html",
               "sentiment": "bullish",
               "sentimentLabel": "호재"
-            },
-            {
-              "title": "Pinterest Just Gained 12% in a Month on Takeover Talk: Take Profits, or Buy More?",
-              "summaryShort": "Key TakeawaysPinterest stock is up 12% in the past month, mostly on takeover talk after a Nov. 23 executive-pay filing and a new Microsoft…",
-              "publishedAt": 1797758512,
-              "link": "https://www.tikr.com/blog/pinterest-just-gained-12-in-a-month-on-takeover-talk-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261220-cxhw2q9c",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/tikr_258/736b8882733957ad6c20cee0fd184713"
-            },
-            {
-              "title": "Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0",
-              "summaryShort": "Satya Nadella sold 838,584 Microsoft shares for $285 million in November 2021, less than six weeks before Washington's 7% capital gains tax…",
-              "publishedAt": 1797711420,
-              "link": "https://247wallst.com/investing/2026/12/19/satya-nadella-sold-half-his-microsoft-stock-for-285-million-in-2021-weeks-before-washingtons-7-capital-gains-tax-a-66-year-old-with-2500-shares-can-sell-half-and-owe-the-state-0/",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/24_7_wall_st__718/5952da4dae51037d55bacfe4ffcf668a.jpg"
-            },
-            {
-              "title": "What Atea (OB:ATEA) Holders Saw Early",
-              "summaryShort": "Atea’s recent headlines talk about double digit profit growth and awards from Microsoft, yet the more surprising story sits in what owning…",
-              "publishedAt": 1797707231,
-              "link": "https://finance.yahoo.com/markets/stocks/articles/atea-ob-atea-holders-saw-190711229.html",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/simply_wall_st__316/871af692fc2d5847de076172309213fa.jpg"
             }
           ],
           "bearishArticles": [],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1797702679,
-          "newsAnalyzedTo": 1797759010,
+          "newsAnalyzedFrom": 1797758512,
+          "newsAnalyzedTo": 1797786792,
           "imageUrl": "https://images.financialmodelingprep.com/symbol/MSFT.png",
           "logoUrl": "https://images.financialmodelingprep.com/symbol/MSFT.png"
         },
@@ -834,35 +825,72 @@
           "recommendLabel": "추천",
           "stance": "recommend",
           "stanceLabel": "추천",
-          "reason": "관심 — 최근 7일 호재 뉴스 2건 · 최근 1일 상승 +2.50%",
+          "reason": "관심 — 최근 7일 호재 뉴스 4건 · 최근 7일 악재 뉴스 2건 · 최근 1일 상승 +2.50%",
           "price": 141.22,
           "changePct": 2.5,
-          "bullishNews": 2,
-          "bearishNews": 0,
+          "bullishNews": 4,
+          "bearishNews": 2,
           "bullishArticles": [
             {
-              "title": "Here's the Nvidia Stock Price I Expect When 2031 Ends",
-              "summaryShort": "My estimate counts on growth of only 8% a year from a chipmaker whose earnings per share more than doubled last quarter.",
-              "publishedAt": 1797757501,
-              "link": "https://www.fool.com/investing/2026/12/20/here-s-the-nvidia-stock-price-i-expect-when-2031-ends/",
+              "title": "3 Stocks to Buy Before 2027 That Can Power AI Data Centers Without Waiting on the Grid",
+              "summaryShort": "Grid delays are creating robust demand for on-site power, and these three industrial players are scoring major deals.",
+              "publishedAt": 1797786182,
+              "link": "https://www.fool.com/investing/2026/12/20/stocks-buy-before-2027-power-ai-data-centers-without-waiting-on-grid/",
               "sentiment": "bullish",
               "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/f0dcfb05229c4e07b9802ff88c7583a7.jpg"
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/919fbfaad34281caa8883033209cd953.jpg"
             },
             {
-              "title": "Should You Buy Nvidia Stock Before Jensen Huang's Next Keynote? Here's the Price Where I'd Load Up.",
-              "summaryShort": "Nvidia's stock moves after past GTC keynotes have been driven mostly by rates, tariffs, and AI-spending fears, not by the keynotes themselv…",
-              "publishedAt": 1797744002,
-              "link": "https://www.fool.com/investing/2026/12/20/should-you-buy-nvidia-stock-before-jensen-huang-s-next-keynote-here-s-the-price-where-i-d-load-up/",
+              "title": "Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data Centers.",
+              "summaryShort": "Vertiv, Eaton, and GE Vernova supply the cooling, electrical systems, and turbines behind the AI build-out, and each posted strong quarterl…",
+              "publishedAt": 1797782581,
+              "link": "https://www.fool.com/investing/2026/12/20/didn-t-get-anthropic-shares-at-usd74-3-industrial-stocks-that-get-paid-every-time-it-spends-a-dollar-on-data-centers/",
               "sentiment": "bullish",
               "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/0cc8171fb025b91fc1444e1e0655a150.jpg"
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/49220eb0a6d1631d57b5a0d2acca70f2.jpg"
+            },
+            {
+              "title": "Trump-Xi Chip Talk Likely Means “Memory Chips for Washing Machines,” per Nicholas Burns. AI-Grade Memory Still Needs a US License",
+              "summaryShort": "Key TakeawaysSK hynix jumped 9% after Donald Trump and Xi Jinping agreed to cooperate in the chip sector, but no one has said what the agre…",
+              "publishedAt": 1797780127,
+              "link": "https://www.tikr.com/blog/trump-xi-chip-talk-likely-means-memory-chips-for-washing-machines-per-nicholas-burns-ai-grade-memory-still-needs-a-us-license?ref=yahoofinance&tlnk=yf-261220-pg2hpc3q",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/eed78a920ef9f8d6d48d7eb4f70e5d2f"
+            },
+            {
+              "title": "Export controls are the new hottest issue in AI: What to watch this week",
+              "summaryShort": "The week before Christmas may have a light calendar, but a volatile — if resurgent — stock market still has a lot on its mind. Here's a pre…",
+              "publishedAt": 1797764400,
+              "link": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://d29szjachogqwa.cloudfront.net/images/2026-12/ba1801e3-ad75-484f-9d13-0157e06f77b1"
             }
           ],
-          "bearishArticles": [],
+          "bearishArticles": [
+            {
+              "title": "If a Market Crash Is Coming in 2027, Here Are 5 Stocks I'm Loading Up On",
+              "summaryShort": "They're all top companies, but they're expensive.",
+              "publishedAt": 1797787201,
+              "link": "https://www.fool.com/investing/2026/12/20/if-a-market-crash-is-coming-in-2027-here-are-5-stocks-i-m-loading-up-on/",
+              "sentiment": "bearish",
+              "sentimentLabel": "악재",
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/2b28ce64fc510938ea8445da258aee59.jpg"
+            },
+            {
+              "title": "HBM in Data Centers Is “So Constrained” AI Designers Are Working Around It. Micron’s Scarcity Cuts Both Ways",
+              "summaryShort": "Key TakeawaysMicron says its HBM is sold out for calendar 2027, with pricing and volumes already finalized. Link Ventures’ Dave Blundin say…",
+              "publishedAt": 1797785464,
+              "link": "https://www.tikr.com/blog/hbm-in-data-centers-is-so-constrained-ai-designers-are-working-around-it-microns-scarcity-cuts-both-ways?ref=yahoofinance&tlnk=yf-261220-mg56jpjv",
+              "sentiment": "bearish",
+              "sentimentLabel": "악재",
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/a4130aaba90e34cffda50fd21827819a"
+            }
+          ],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1797737720,
-          "newsAnalyzedTo": 1797757501,
+          "newsAnalyzedFrom": 1797764400,
+          "newsAnalyzedTo": 1797787201,
           "imageUrl": "https://images.financialmodelingprep.com/symbol/NVDA.png",
           "logoUrl": "https://images.financialmodelingprep.com/symbol/NVDA.png"
         },
@@ -872,59 +900,67 @@
           "name": "Alphabet",
           "market": "us",
           "segment": "us",
-          "score": 6,
+          "score": 12,
           "recommended": true,
           "recommendLabel": "추천",
           "stance": "recommend",
           "stanceLabel": "추천",
-          "reason": "관심 — 최근 7일 호재 뉴스 3건 · 최근 7일 악재 뉴스 1건 · 최근 1일 상승 +0.92%",
+          "reason": "적극 관심 — 최근 7일 호재 뉴스 5건 · 최근 1일 상승 +0.92%",
           "price": 282.49,
           "changePct": 0.92,
-          "bullishNews": 3,
-          "bearishNews": 1,
+          "bullishNews": 5,
+          "bearishNews": 0,
           "bullishArticles": [
             {
-              "title": "YouTube Is Alphabet's Most Overlooked Business",
-              "summaryShort": "Investors focus on AI models and cloud growth, but this video platform could be one of the tech giant’s most durable businesses.",
-              "publishedAt": 1797758402,
-              "link": "https://www.fool.com/investing/2026/12/20/youtube-is-alphabet-s-most-overlooked-business/",
+              "title": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
+              "summaryShort": "Amazon's profit line is leaning on a stock it doesn't control, and the gains may be flattering more than its core business. Before the next…",
+              "publishedAt": 1797781110,
+              "link": "https://247wallst.com/investing/2026/12/20/amazon-and-google-now-own-about-575-billion-of-anthropic-stock/",
               "sentiment": "bullish",
               "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/4853874fcdd69f4872a7d1689fa25628.jpg"
+              "imageUrl": "https://media.zenfs.com/en/24_7_wall_st__718/b5b084b30d94148f603ecccb0909aa20.jpg"
             },
             {
-              "title": "Reddit Soars 14% in a Week as Its Update “Puts to Rest” Google Deal Speculation, per B. Riley",
-              "summaryShort": "Key TakeawaysReddit stock rose 14% in the past week after Citi and B. Riley backed its update that Google data-deal talks are ongoing.",
-              "publishedAt": 1797736796,
-              "link": "https://www.tikr.com/blog/reddit-soars-14-in-a-week-as-its-update-puts-to-rest-google-deal-speculation-per-b-riley?ref=yahoofinance&tlnk=yf-261220-r6x47mjf",
+              "title": "JPMorgan Sees $19 Billion of Index Buying as Anthropic Stock Joins the Nasdaq-100 Monday",
+              "summaryShort": "Index funds had to buy Anthropic before Monday, and the stock ran hard into the deadline. History shows what often happens to Nasdaq-100 ne…",
+              "publishedAt": 1797780183,
+              "link": "https://247wallst.com/investing/2026/12/20/jpmorgan-sees-19-billion-of-index-buying-as-anthropic-stock-joins-the-nasdaq-100-monday/",
               "sentiment": "bullish",
               "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/tikr_258/e14605bc72a05b3121ad7420a4261b97"
+              "imageUrl": "https://media.zenfs.com/en/24_7_wall_st__718/275c0c414486d0722ed9383ea3870508.jpg"
             },
             {
-              "title": "Opinion: “99% of the Population” Will Barely Feel AI, per Elad Gil. So Who Pays for Microsoft’s Build?",
-              "summaryShort": "Key TakeawaysInvestor Elad Gil predicted on the No Priors podcast that “99% of the population will largely be unaffected by AI” over the ne…",
-              "publishedAt": 1797692790,
-              "link": "https://www.tikr.com/blog/elad-gil-99-percent-ai-unaffected-microsoft-capex?ref=yahoofinance&tlnk=yf-261219-wj54m4v3",
+              "title": "63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That’s Great News for Amazon",
+              "summaryShort": "Key TakeawaysIn a Bank of America survey of 110 enterprise AI decision-makers, 63% expect Anthropic to capture the biggest share of their n…",
+              "publishedAt": 1797779186,
+              "link": "https://www.tikr.com/blog/63-of-businesses-expect-anthropic-to-take-the-biggest-share-of-new-ai-spend-thats-great-news-for-amazon?ref=yahoofinance&tlnk=yf-261220-4pwpvcwm",
               "sentiment": "bullish",
               "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/tikr_258/b69629d031b253eb2ccd16991d9a6c44"
-            }
-          ],
-          "bearishArticles": [
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/0f1ee480073cd25adae21efd73854235"
+            },
             {
-              "title": "Cramer’s OpenAI warning sends a signal to Oracle stock investors",
-              "summaryShort": "Cramer’s offhand line on CNBC lands on the companies that sold OpenAI its computing power. One of them has far less room for error.",
-              "publishedAt": 1797721620,
-              "link": "https://www.thestreet.com/investing/stocks/cramers-openai-warning-sends-a-signal-to-oracle-stock-investors",
-              "sentiment": "bearish",
-              "sentimentLabel": "악재",
-              "imageUrl": "https://media.zenfs.com/en/thestreet_881/66b13adacc4e69a9caf751b014659ea9.jpg"
+              "title": "Alphabet Stock Is Lagging, But Its AI Machine May Be Built to Win",
+              "summaryShort": "Alphabet shares have fallen despite AI gains, as surging Gemini usage, cheaper TPU-powered serving costs, and Cloud growth contrast with he…",
+              "publishedAt": 1797774600,
+              "link": "https://www.marketbeat.com/articles/alphabet-stock-is-lagging-but-its-ai-machine-may-be-built-to-win/?utm_source=yahoofinance&utm_medium=yahoofinance",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/marketbeat_955/9e08bf95a6987aa80ed95685170c05e8.png_up.jpg"
+            },
+            {
+              "title": "The Street Has Lowballed AI Capex by “50% a Year,” per Goldman’s Tony Pasquarello. That’s Great News for Nvidia",
+              "summaryShort": "Key TakeawaysGoldman Sachs’ Tony Pasquarello said the market underestimated AI capital spending by about 50% a year during the AI boom. Ana…",
+              "publishedAt": 1797773843,
+              "link": "https://www.tikr.com/blog/the-street-has-lowballed-ai-capex-by-50-a-year-per-goldmans-tony-pasquarello-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-261220-5php9pxr",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/033bca6285ca919b42f9ce60d37ce0af"
             }
           ],
+          "bearishArticles": [],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1797692788,
-          "newsAnalyzedTo": 1797758402,
+          "newsAnalyzedFrom": 1797773843,
+          "newsAnalyzedTo": 1797781821,
           "imageUrl": "https://images.financialmodelingprep.com/symbol/GOOGL.png",
           "logoUrl": "https://images.financialmodelingprep.com/symbol/GOOGL.png"
         },
@@ -934,41 +970,67 @@
           "name": "Amazon",
           "market": "us",
           "segment": "us",
-          "score": 2,
-          "recommended": false,
-          "recommendLabel": "관망",
-          "stance": "watch",
-          "stanceLabel": "관망",
-          "reason": "관망 — 최근 7일 호재 뉴스 1건 · 최근 7일 악재 뉴스 1건 · 최근 1일 상승 +1.91%",
+          "score": 12,
+          "recommended": true,
+          "recommendLabel": "추천",
+          "stance": "recommend",
+          "stanceLabel": "추천",
+          "reason": "적극 관심 — 최근 7일 호재 뉴스 5건 · 최근 1일 상승 +1.91%",
           "price": 264.38,
           "changePct": 1.91,
-          "bullishNews": 1,
-          "bearishNews": 1,
+          "bullishNews": 5,
+          "bearishNews": 0,
           "bullishArticles": [
             {
-              "title": "2 No-Brainer E-Commerce Stocks to Buy Hand Over Fist Before 2027",
-              "summaryShort": "These leading e-commerce companies are getting stronger, while their stocks are trading off their highs.",
-              "publishedAt": 1797757202,
-              "link": "https://www.fool.com/investing/2026/12/20/2-no-brainer-e-commerce-stocks-to-buy-hand-over-fist-before-2027/",
+              "title": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
+              "summaryShort": "Amazon's profit line is leaning on a stock it doesn't control, and the gains may be flattering more than its core business. Before the next…",
+              "publishedAt": 1797781110,
+              "link": "https://247wallst.com/investing/2026/12/20/amazon-and-google-now-own-about-575-billion-of-anthropic-stock/",
               "sentiment": "bullish",
               "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/7a5fb6f0021d8a2c7fefcb267d0c38a1.jpg"
-            }
-          ],
-          "bearishArticles": [
+              "imageUrl": "https://media.zenfs.com/en/24_7_wall_st__718/b5b084b30d94148f603ecccb0909aa20.jpg"
+            },
             {
-              "title": "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
-              "summaryShort": "Quick Read Cathie Wood’s ARK Invest continued trimming Nvidia, selling another $1.4 million in shares Wednesday after unloading roughly $42…",
-              "publishedAt": 1797706807,
-              "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-190007139.html",
-              "sentiment": "bearish",
-              "sentimentLabel": "악재",
-              "imageUrl": "https://media.zenfs.com/en/benzinga_79/b7cb208358ba0b5beceb3ef08b86ce8f.jpg"
+              "title": "JPMorgan Sees $19 Billion of Index Buying as Anthropic Stock Joins the Nasdaq-100 Monday",
+              "summaryShort": "Index funds had to buy Anthropic before Monday, and the stock ran hard into the deadline. History shows what often happens to Nasdaq-100 ne…",
+              "publishedAt": 1797780183,
+              "link": "https://247wallst.com/investing/2026/12/20/jpmorgan-sees-19-billion-of-index-buying-as-anthropic-stock-joins-the-nasdaq-100-monday/",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/24_7_wall_st__718/275c0c414486d0722ed9383ea3870508.jpg"
+            },
+            {
+              "title": "63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That’s Great News for Amazon",
+              "summaryShort": "Key TakeawaysIn a Bank of America survey of 110 enterprise AI decision-makers, 63% expect Anthropic to capture the biggest share of their n…",
+              "publishedAt": 1797779186,
+              "link": "https://www.tikr.com/blog/63-of-businesses-expect-anthropic-to-take-the-biggest-share-of-new-ai-spend-thats-great-news-for-amazon?ref=yahoofinance&tlnk=yf-261220-4pwpvcwm",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/0f1ee480073cd25adae21efd73854235"
+            },
+            {
+              "title": "The Street Has Lowballed AI Capex by “50% a Year,” per Goldman’s Tony Pasquarello. That’s Great News for Nvidia",
+              "summaryShort": "Key TakeawaysGoldman Sachs’ Tony Pasquarello said the market underestimated AI capital spending by about 50% a year during the AI boom. Ana…",
+              "publishedAt": 1797773843,
+              "link": "https://www.tikr.com/blog/the-street-has-lowballed-ai-capex-by-50-a-year-per-goldmans-tony-pasquarello-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-261220-5php9pxr",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/033bca6285ca919b42f9ce60d37ce0af"
+            },
+            {
+              "title": "SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.",
+              "summaryShort": "SpaceX has called off its merger with Tesla. Amazon has called on Blue Origin to provide 120 rocket rides to space.",
+              "publishedAt": 1797762301,
+              "link": "https://www.fool.com/investing/2026/12/20/spacex-buy-tesla-failed-jeff-bezos-better-idea-amazon-blue-origin/",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/b9e652208b8b4f6dcec68ace81a80c27.jpg"
             }
           ],
+          "bearishArticles": [],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1797706807,
-          "newsAnalyzedTo": 1797757202,
+          "newsAnalyzedFrom": 1797762301,
+          "newsAnalyzedTo": 1797781110,
           "imageUrl": "https://images.financialmodelingprep.com/symbol/AMZN.png",
           "logoUrl": "https://images.financialmodelingprep.com/symbol/AMZN.png"
         },
@@ -978,17 +1040,26 @@
           "name": "Meta",
           "market": "us",
           "segment": "us",
-          "score": 4,
+          "score": 6,
           "recommended": true,
           "recommendLabel": "추천",
           "stance": "recommend",
           "stanceLabel": "추천",
-          "reason": "관심 — 최근 7일 호재 뉴스 3건 · 최근 7일 악재 뉴스 2건 · 최근 1일 상승 +1.23%",
+          "reason": "관심 — 최근 7일 호재 뉴스 2건 · 최근 1일 상승 +1.23%",
           "price": 712.46,
           "changePct": 1.23,
-          "bullishNews": 3,
-          "bearishNews": 2,
+          "bullishNews": 2,
+          "bearishNews": 0,
           "bullishArticles": [
+            {
+              "title": "The Street Has Lowballed AI Capex by “50% a Year,” per Goldman’s Tony Pasquarello. That’s Great News for Nvidia",
+              "summaryShort": "Key TakeawaysGoldman Sachs’ Tony Pasquarello said the market underestimated AI capital spending by about 50% a year during the AI boom. Ana…",
+              "publishedAt": 1797773843,
+              "link": "https://www.tikr.com/blog/the-street-has-lowballed-ai-capex-by-50-a-year-per-goldmans-tony-pasquarello-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-261220-5php9pxr",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/033bca6285ca919b42f9ce60d37ce0af"
+            },
             {
               "title": "Meta Power Deal Might Change The Case For Investing In Vistra (VST)",
               "summaryShort": "Vistra has entered long-term power deals with Meta for 2,609 MW of carbon-free supply and joined a $2.3b Midland data center and generation…",
@@ -997,49 +1068,12 @@
               "sentiment": "bullish",
               "sentimentLabel": "호재",
               "imageUrl": "https://media.zenfs.com/en/simply_wall_st__316/38f01c82f7ac982a1015376da64ef835.jpg"
-            },
-            {
-              "title": "500 Million Reasons to Buy Meta Platforms Stock Today",
-              "summaryShort": "Meta Platforms launched its Muse AI agent in India, one of its largest markets.",
-              "publishedAt": 1797705004,
-              "link": "https://www.barchart.com/story/news/9365947/500-million-reasons-to-buy-meta-platforms-stock-today",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/barchart_com_477/6cd32edbd84057b627556d96a52697ea.jpg"
-            },
-            {
-              "title": "Meta’s 2027 Plan Is to Train a Model “in the Same Class as Today’s Leaders.” Meta’s Capex Isn’t Done",
-              "summaryShort": "Key TakeawaysA reported internal memo puts training an AI model “in the same class as today’s leaders” among Meta’s 2027 goals, along with…",
-              "publishedAt": 1797685597,
-              "link": "https://www.tikr.com/blog/metas-2027-plan-is-to-train-a-model-in-the-same-class-as-todays-leaders-metas-capex-isnt-done?ref=yahoofinance&tlnk=yf-261219-r6mj7749",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/tikr_258/4e29a78f45fe33c1ca1e04acc23e3924"
             }
           ],
-          "bearishArticles": [
-            {
-              "title": "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
-              "summaryShort": "Quick Read Cathie Wood’s ARK Invest continued trimming Nvidia, selling another $1.4 million in shares Wednesday after unloading roughly $42…",
-              "publishedAt": 1797706807,
-              "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-190007139.html",
-              "sentiment": "bearish",
-              "sentimentLabel": "악재",
-              "imageUrl": "https://media.zenfs.com/en/benzinga_79/b7cb208358ba0b5beceb3ef08b86ce8f.jpg"
-            },
-            {
-              "title": "What Does Meta (META) Face From A New UK WhatsApp AI Probe?",
-              "summaryShort": "Meta Platforms (NasdaqGS:META) is facing a new UK Competition and Markets Authority antitrust probe into WhatsApp access for rival AI agent…",
-              "publishedAt": 1797696478,
-              "link": "https://finance.yahoo.com/technology/ai/articles/does-meta-meta-face-uk-160758793.html",
-              "sentiment": "bearish",
-              "sentimentLabel": "악재",
-              "imageUrl": "https://media.zenfs.com/en/simply_wall_st__316/e70faf69adb58a11417039c474d60f34.jpg"
-            }
-          ],
+          "bearishArticles": [],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1797685597,
-          "newsAnalyzedTo": 1797741005,
+          "newsAnalyzedFrom": 1797714230,
+          "newsAnalyzedTo": 1797781821,
           "imageUrl": "https://images.financialmodelingprep.com/symbol/META.png",
           "logoUrl": "https://images.financialmodelingprep.com/symbol/META.png"
         },
@@ -1049,59 +1083,67 @@
           "name": "Tesla",
           "market": "us",
           "segment": "us",
-          "score": 6,
+          "score": 12,
           "recommended": true,
           "recommendLabel": "추천",
           "stance": "recommend",
           "stanceLabel": "추천",
-          "reason": "관심 — 최근 7일 호재 뉴스 3건 · 최근 7일 악재 뉴스 1건 · 최근 1일 상승 +4.60%",
+          "reason": "적극 관심 — 최근 7일 호재 뉴스 5건 · 최근 1일 상승 +4.60%",
           "price": 393.33,
           "changePct": 4.6,
-          "bullishNews": 3,
-          "bearishNews": 1,
+          "bullishNews": 5,
+          "bearishNews": 0,
           "bullishArticles": [
             {
-              "title": "Micron Says One Humanoid Could Need Over 100GB of DRAM. Robot Fleets Would Compete With AI Servers for Its Wafers",
-              "summaryShort": "Key TakeawaysMicron CEO Sanjay Mehrotra said on the company’s Dec. 17 earnings call that high-end humanoid robots need more than 100GB of D…",
-              "publishedAt": 1797725182,
-              "link": "https://www.tikr.com/blog/micron-says-one-humanoid-could-need-over-100gb-of-dram-robot-fleets-would-compete-with-ai-servers-for-its-wafers?ref=yahoofinance&tlnk=yf-261219-mvjxj69c",
+              "title": "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits?",
+              "summaryShort": "Tesla just notched a sharp weekly rally and a fresh $40 million Texas grant, yet its profits are sliding while spending climbs. What does a…",
+              "publishedAt": 1797778359,
+              "link": "https://247wallst.com/investing/2026/12/20/tesla-stock-jumped-13-in-a-week-at-432-times-earnings-time-to-take-profits/",
               "sentiment": "bullish",
               "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/tikr_258/bc20f1ca69a6eaf08cefa06ce617656b"
+              "imageUrl": "https://media.zenfs.com/en/24_7_wall_st__718/1455cc841f9707588aceacf3338abac0.jpg"
             },
             {
-              "title": "Tesla (TSLA) Stock Looks Fully Priced Despite Big Sales Ambitions",
-              "summaryShort": "Tesla has delivered a mixed ride for shareholders over different time frames, yet the real question for you today is whether a stock at US$…",
-              "publishedAt": 1797721628,
-              "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-looks-fully-230708888.html",
+              "title": "Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+              "summaryShort": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones.",
+              "publishedAt": 1797775971,
+              "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/?src=A00220&yptr=yahoo",
               "sentiment": "bullish",
               "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/simply_wall_st__316/f1bd86af8d23c0cf0576ac0995e70122.jpg"
+              "imageUrl": "https://media.zenfs.com/en/ibd.com/8c78ff5caff1abade9f14672809dad35.jpg_up.jpg"
             },
             {
-              "title": "Cathie Wood’s Ark Invest Predicts Tesla Stock Will Soar 1,031% by 2031. Time to Buy?",
-              "summaryShort": "Even most avid Tesla bulls probably aren’t this optimistic.",
-              "publishedAt": 1797713402,
-              "link": "https://www.fool.com/investing/2026/12/19/cathie-wood-s-ark-invest-predicts-tesla-stock-will-soar-1-031-by-2031-time-to-buy/",
+              "title": "Tesla Just Gained 13% in a Week on Self-Driving Wins in Europe and South America: Take Profits, or Buy More?",
+              "summaryShort": "Key TakeawaysTesla stock gained 13% in the week to Dec. 18, more than twice the Nasdaq’s gain.",
+              "publishedAt": 1797774702,
+              "link": "https://www.tikr.com/blog/tesla-just-gained-13-in-a-week-on-self-driving-wins-in-europe-and-south-america-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261220-8f555763",
               "sentiment": "bullish",
               "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/d3118b8cdfe0060ce263d8bfa8eb470f.png"
-            }
-          ],
-          "bearishArticles": [
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/e622982ffa8549d0727fb42d384d1a07"
+            },
             {
-              "title": "Musk: Used Model S or X With AI4 Will “Ultimately Exceed Their Original Price.” Tesla’s Falling Deliveries Need That",
-              "summaryShort": "Key TakeawaysElon Musk posted on Dec. 18 that used Tesla prices are rising fast and guessed that a Model S or X with AI4 will eventually se…",
-              "publishedAt": 1797708075,
-              "link": "https://www.tikr.com/blog/musk-used-model-s-or-x-with-ai4-will-ultimately-exceed-their-original-price-teslas-falling-deliveries-need-that?ref=yahoofinance&tlnk=yf-261219-xw7m54ww",
-              "sentiment": "bearish",
-              "sentimentLabel": "악재",
-              "imageUrl": "https://media.zenfs.com/en/tikr_258/9aeaf520d97a3ecada47fa08957bfe81"
+              "title": "SpaceX-Tesla Merger Has a “Strong Likelihood” of Returning in 2027, per Gary Black. SpaceX Holders Would Foot the Bill",
+              "summaryShort": "Key TakeawaysGary Black expects SpaceX to propose an all-stock merger with Tesla again in 2027, after talks ended on Dec. 7.",
+              "publishedAt": 1797763830,
+              "link": "https://www.tikr.com/blog/spacex-tesla-merger-has-a-strong-likelihood-of-returning-in-2027-per-gary-black-spacex-holders-would-foot-the-bill?ref=yahoofinance&tlnk=yf-261220-vjh5fwhr",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/78da59d6dab59ab3cfd418b8651be53e"
+            },
+            {
+              "title": "SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.",
+              "summaryShort": "SpaceX has called off its merger with Tesla. Amazon has called on Blue Origin to provide 120 rocket rides to space.",
+              "publishedAt": 1797762301,
+              "link": "https://www.fool.com/investing/2026/12/20/spacex-buy-tesla-failed-jeff-bezos-better-idea-amazon-blue-origin/",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/b9e652208b8b4f6dcec68ace81a80c27.jpg"
             }
           ],
+          "bearishArticles": [],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1797702444,
-          "newsAnalyzedTo": 1797745802,
+          "newsAnalyzedFrom": 1797753549,
+          "newsAnalyzedTo": 1797784981,
           "imageUrl": "https://images.financialmodelingprep.com/symbol/TSLA.png",
           "logoUrl": "https://images.financialmodelingprep.com/symbol/TSLA.png"
         },
@@ -1111,17 +1153,35 @@
           "name": "Broadcom",
           "market": "us",
           "segment": "us",
-          "score": 8,
+          "score": 10,
           "recommended": true,
           "recommendLabel": "추천",
           "stance": "recommend",
           "stanceLabel": "추천",
-          "reason": "적극 관심 — 최근 7일 호재 뉴스 4건 · 최근 7일 악재 뉴스 1건 · 최근 1일 상승 +0.51%",
+          "reason": "적극 관심 — 최근 7일 호재 뉴스 5건 · 최근 7일 악재 뉴스 1건 · 최근 1일 상승 +0.51%",
           "price": 391.05,
           "changePct": 0.51,
-          "bullishNews": 4,
+          "bullishNews": 5,
           "bearishNews": 1,
           "bullishArticles": [
+            {
+              "title": "63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That’s Great News for Amazon",
+              "summaryShort": "Key TakeawaysIn a Bank of America survey of 110 enterprise AI decision-makers, 63% expect Anthropic to capture the biggest share of their n…",
+              "publishedAt": 1797779186,
+              "link": "https://www.tikr.com/blog/63-of-businesses-expect-anthropic-to-take-the-biggest-share-of-new-ai-spend-thats-great-news-for-amazon?ref=yahoofinance&tlnk=yf-261220-4pwpvcwm",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/0f1ee480073cd25adae21efd73854235"
+            },
+            {
+              "title": "Bill Ackman Calls Stocks “Stupid Cheap” Yet Passed on Nvidia. So Are Its Margins Safe?",
+              "summaryShort": "Key TakeawaysBill Ackman called the stocks he knows “stupid cheap” and named Microsoft and Netflix, but said Nvidia’s gross margin is too h…",
+              "publishedAt": 1797774792,
+              "link": "https://www.tikr.com/blog/bill-ackman-calls-stocks-stupid-cheap-yet-passed-on-nvidia-so-are-its-margins-safe?ref=yahoofinance&tlnk=yf-261220-jg336m53",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/fe39b06663e4e28f1a40a0f34bde632b"
+            },
             {
               "title": "MarketBeat Week In Review - 12/14 - 12/18",
               "summaryShort": "A tech-led rally revives Santa Claus rally hopes ahead of the Dec. 23 PCE report, as MarketBeat recaps its most popular stock analyses from…",
@@ -1148,15 +1208,6 @@
               "sentiment": "bullish",
               "sentimentLabel": "호재",
               "imageUrl": "https://media.zenfs.com/en/simply_wall_st__316/d8667990be0f7a973b8be81c8989089e.jpg"
-            },
-            {
-              "title": "My 3 Favorite AI Semiconductor Stocks for 2027",
-              "summaryShort": "I'd be a buyer of Nvidia, Broadcom, and Cerebras going into 2027.",
-              "publishedAt": 1797672362,
-              "link": "https://www.fool.com/investing/2026/12/19/my-3-favorite-ai-semiconductor-stocks-for-2027/",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/cb45ca347024be6b2726cb491d032f41.png"
             }
           ],
           "bearishArticles": [
@@ -1171,8 +1222,8 @@
             }
           ],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1797633426,
-          "newsAnalyzedTo": 1797732180,
+          "newsAnalyzedFrom": 1797677446,
+          "newsAnalyzedTo": 1797786793,
           "imageUrl": "https://images.financialmodelingprep.com/symbol/AVGO.png",
           "logoUrl": "https://images.financialmodelingprep.com/symbol/AVGO.png"
         },
@@ -1182,17 +1233,44 @@
           "name": "Berkshire Hathaway",
           "market": "us",
           "segment": "us",
-          "score": 6,
+          "score": 12,
           "recommended": true,
           "recommendLabel": "추천",
           "stance": "recommend",
           "stanceLabel": "추천",
-          "reason": "관심 — 최근 7일 호재 뉴스 4건 · 최근 7일 악재 뉴스 2건 · 최근 1일 상승 +1.69%",
+          "reason": "적극 관심 — 최근 7일 호재 뉴스 5건 · 최근 1일 상승 +1.69%",
           "price": 576.17,
           "changePct": 1.69,
-          "bullishNews": 4,
-          "bearishNews": 2,
+          "bullishNews": 5,
+          "bearishNews": 0,
           "bullishArticles": [
+            {
+              "title": "Warren Buffett Said Buyers Should \"Much Prefer Sinking Prices.\" Berkshire Hathaway Stock Rose More Than 70% in the Year After Its 1987, 2000, and 2009 Bottoms.",
+              "summaryShort": "Buffett's counterintuitive advice has served investors well, including investors in his company, Berkshire Hathaway.",
+              "publishedAt": 1797772922,
+              "link": "https://www.fool.com/investing/2026/12/20/warren-buffett-said-buyers-should-much-prefer-sinking-prices-berkshire-hathaway-stock-rose-more-than-70-in-the-year-after-its-1987-2000-and-2009-bottoms/",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/ccbdd05c405731fb48dab7a3e59bea6b.jpg"
+            },
+            {
+              "title": "‘$100 From 1965 Is Now a Little Over 6 Million’: Wes Moss on Why Berkshire Is Beating the S&P 4-to-1 Without Buffett",
+              "summaryShort": "Berkshire's 60-year record looks like a slam dunk for ditching your index fund. But the recent numbers tell a different story, and the gap…",
+              "publishedAt": 1797765759,
+              "link": "https://247wallst.com/personal-finance/2026/12/20/100-from-1965-is-now-a-little-over-6-million-wes-moss-on-why-berkshire-is-beating-the-sp-4-to-1-without-buffett/",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/24_7_wall_st__718/10193a673437f1971349a47a8faf4ff3.jpg"
+            },
+            {
+              "title": "Berkshire Hathaway Owns Alphabet. Here's Why Warren Buffett's Successor Might Buy More.",
+              "summaryShort": "Alphabet looks better today than when Buffett first bought shares for Berkshire.",
+              "publishedAt": 1797763681,
+              "link": "https://www.fool.com/investing/2026/12/20/berkshire-hathaway-owns-alphabet-heres-why-warren-buffetts-successor-might-buy-more/",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/c518cb31ffd79e7745401d2a6d78dd32.jpg"
+            },
             {
               "title": "Warren Buffett Said in 1999 That the Stock Market Was Unlikely to Repeat Its Previous 17 Years. History Says He Was Right.",
               "summaryShort": "Even the modest return he predicted for the next 17 years turned out to be too high.",
@@ -1210,50 +1288,13 @@
               "sentiment": "bullish",
               "sentimentLabel": "호재",
               "imageUrl": "https://media.zenfs.com/en/motleyfool.com/c518cb31ffd79e7745401d2a6d78dd32.jpg"
-            },
-            {
-              "title": "Warren Buffett's Most Timeless Investing Rule Points Straight to These 3 Stocks",
-              "summaryShort": "Buffett joked that his favorite holding period was forever, which sets a very high bar for your stock purchases.",
-              "publishedAt": 1797698101,
-              "link": "https://www.fool.com/investing/2026/12/19/warren-buffetts-most-timeless-investing-rule-points-straight-to-these-3-stocks/",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/c518cb31ffd79e7745401d2a6d78dd32.jpg"
-            },
-            {
-              "title": "Warren Buffett's \"American Tailwind\" Just Got a 4.9% Productivity Boost",
-              "summaryShort": "The late investor's favorite growth engine just picked up speed, and it might matter more than the Fed's next move.",
-              "publishedAt": 1797690901,
-              "link": "https://www.fool.com/investing/2026/12/19/warren-buffett-s-american-tailwind-just-got-a-4-9-productivity-boost/",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재",
-              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/fd82c8a2706c0bffe167ac9095471bfa.jpg"
             }
           ],
-          "bearishArticles": [
-            {
-              "title": "Berkshire Hathaway Collects $600 Million a Year in Chevron Dividends. Retirees Can Build the Same Paycheck With $300,000",
-              "summaryShort": "Chevron has raised its dividend 39 years running, yet one swinging commodity could squeeze the very cash flow that funds it. Here is what a…",
-              "publishedAt": 1797703645,
-              "link": "https://247wallst.com/investing/2026/12/19/berkshire-hathaway-collects-600-million-a-year-in-chevron-dividends-retirees-can-build-the-same-paycheck-with-300000/",
-              "sentiment": "bearish",
-              "sentimentLabel": "악재",
-              "imageUrl": "https://media.zenfs.com/en/24_7_wall_st__718/9de80ccb77b384c761b0f98af1c73c5f.jpg"
-            },
-            {
-              "title": "Warren Buffett’s lost rule for getting rich gets support from Scott Bessent — and mainstream media missed it. Use it now",
-              "summaryShort": "Bessent invoked Buffett when asked by Mike Rowe to share one financial truth every American should understand.",
-              "publishedAt": 1797687600,
-              "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-lost-rule-getting-134000038.html",
-              "sentiment": "bearish",
-              "sentimentLabel": "악재",
-              "imageUrl": "https://media.zenfs.com/en/moneywise_ecomm_711/e5658807ac3bc715a2ea40d47e6f43d7.jpg"
-            }
-          ],
+          "bearishArticles": [],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1797687600,
-          "newsAnalyzedTo": 1797761520,
-          "imageUrl": "https://media.zenfs.com/en/motleyfool.com/e5be05597645a4b3768aa1474e91fe21.jpg"
+          "newsAnalyzedFrom": 1797708121,
+          "newsAnalyzedTo": 1797780540,
+          "imageUrl": "https://media.zenfs.com/en/motleyfool.com/ccbdd05c405731fb48dab7a3e59bea6b.jpg"
         },
         {
           "rank": 10,
@@ -1261,17 +1302,44 @@
           "name": "Eli Lilly",
           "market": "us",
           "segment": "us",
-          "score": -1,
-          "recommended": false,
-          "recommendLabel": "관망",
-          "stance": "watch",
-          "stanceLabel": "관망",
-          "reason": "관망 — 최근 7일 호재 뉴스 3건 · 최근 7일 악재 뉴스 3건 · 최근 1일 하락 -0.75%",
+          "score": 7,
+          "recommended": true,
+          "recommendLabel": "추천",
+          "stance": "recommend",
+          "stanceLabel": "추천",
+          "reason": "관심 — 최근 7일 호재 뉴스 5건 · 최근 7일 악재 뉴스 1건 · 최근 1일 하락 -0.75%",
           "price": 1315.0,
           "changePct": -0.75,
-          "bullishNews": 3,
-          "bearishNews": 3,
+          "bullishNews": 5,
+          "bearishNews": 1,
           "bullishArticles": [
+            {
+              "title": "Opinion: GLP-1s Are “the More Transformative Technology,” per Scott Galloway. Their Sales Now Top OpenAI and Anthropic Combined, He Says",
+              "summaryShort": "Key TakeawaysScott Galloway puts GLP-1 sales through September 2026 at $70 billion, against $55 billion for OpenAI and Anthropic combined.…",
+              "publishedAt": 1797779179,
+              "link": "https://www.tikr.com/blog/opinion-glp-1s-are-the-more-transformative-technology-per-scott-galloway-their-sales-now-top-openai-and-anthropic-combined-he-says?ref=yahoofinance&tlnk=yf-261220-5h74v367",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/tikr_258/468b77bd8d62b9ea4b35f708adecb9a0"
+            },
+            {
+              "title": "3 Quality Large Cap Stocks to Watch After the Market Selloff",
+              "summaryShort": "Momentum high flyers have just hit a wall, with leveraged ETFs dumping more than US$100b of stock and the S&P 500’s forward P/E resetting s…",
+              "publishedAt": 1797775812,
+              "link": "https://finance.yahoo.com/markets/stocks/articles/3-quality-large-cap-stocks-141012991.html",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/simply_wall_st__316/8339d59d27d2d468d72e60358bdd3da2.jpg"
+            },
+            {
+              "title": "Is Eli Lilly Still a Buy After Its Huge Run? Here's What I'd Do Before 2027.",
+              "summaryShort": "The stock has soared 130% over three years.",
+              "publishedAt": 1797769801,
+              "link": "https://www.fool.com/investing/2026/12/20/is-eli-lilly-still-a-buy-after-its-huge-run-here-s-what-i-d-do-before-2027/",
+              "sentiment": "bullish",
+              "sentimentLabel": "호재",
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/3786a653214e4814de2134890159a8d0.jpg"
+            },
             {
               "title": "QQQ Is the Growth Fund Everyone Knows. Fidelity’s Blue Chip Growth ETF Has Averaged About 17.4% a Year Since 2020",
               "summaryShort": "QQQ follows a rigid rulebook, and that rulebook leaves some of today's biggest growth names on the sidelines. One lesser-known Fidelity fun…",
@@ -1289,48 +1357,22 @@
               "sentiment": "bullish",
               "sentimentLabel": "호재",
               "imageUrl": "https://media.zenfs.com/en/thestreet_881/38b40c33941997f78c8ec7fe66a40692.jpg"
-            },
-            {
-              "title": "Sector Update: Healthcare Stocks Rise Late Afternoon",
-              "summaryShort": "Healthcare stocks rose late Friday afternoon with the NYSE Healthcare Index edging up 0.1% and the S",
-              "publishedAt": 1797627344,
-              "link": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-rise-afternoon-205544382.html",
-              "sentiment": "bullish",
-              "sentimentLabel": "호재"
             }
           ],
           "bearishArticles": [
             {
-              "title": "Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is ‘Just Getting Started’ as Morgan Stanley Sees 35% Upside",
-              "summaryShort": "Quick Read Eli Lilly is being compared to Nvidia as one wealth manager sees its weight-loss drug opportunity as still in the early innings,…",
-              "publishedAt": 1797634804,
-              "link": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-next-nvidia-cio-230004663.html",
+              "title": "Eli Lilly's Next Weight-Loss Drug Just Beat Its Current Best Seller. Here's What It Means for Novo Nordisk, Viking, and Pfizer.",
+              "summaryShort": "Eli Lilly's retatrutide threatens to dominate the weight-loss market, but there's still plenty to play for the rest of the industry.",
+              "publishedAt": 1797770402,
+              "link": "https://www.fool.com/investing/2026/12/20/eli-lillys-next-weight-loss-drug-just-beat-its-current-best-seller-heres-what-it-means-for-novo-nordisk-viking-and-pfizer/",
               "sentiment": "bearish",
               "sentimentLabel": "악재",
-              "imageUrl": "https://media.zenfs.com/en/benzinga_79/a464a18027ea13f494a4ed3cb685d648.jpg"
-            },
-            {
-              "title": "Eli Lilly (LLY) Could Be 10% Undervalued As AI Research Deal Meets Valuation Gap",
-              "summaryShort": "Eli Lilly (LLY) has moved deeper into AI driven research, with Edison Scientific set to build custom scientific agents for the drugmaker’s…",
-              "publishedAt": 1797631813,
-              "link": "https://finance.yahoo.com/healthcare/articles/eli-lilly-lly-could-10-221013302.html",
-              "sentiment": "bearish",
-              "sentimentLabel": "악재",
-              "imageUrl": "https://media.zenfs.com/en/simply_wall_st__316/dc3ddb2ddecb13f4a6f0a848ecc8e3be.jpg"
-            },
-            {
-              "title": "Novo Wins Approval For Next-Gen Obesity Drug. But Lilly's Lead Looks Unassailable.",
-              "summaryShort": "Novo Nordisk stock slumped Friday despite winning FDA approval for its next-generation weight-loss drug, now called Glemway.",
-              "publishedAt": 1797627874,
-              "link": "https://www.investors.com/news/technology/novo-stock-glemway-cagrisema-approved-eli-lilly-stock/?src=A00220&yptr=yahoo",
-              "sentiment": "bearish",
-              "sentimentLabel": "악재",
-              "imageUrl": "https://media.zenfs.com/en/ibd.com/46c18cf5ac864a5f2306cbef485a793d.jpg_up.jpg"
+              "imageUrl": "https://media.zenfs.com/en/motleyfool.com/3786a653214e4814de2134890159a8d0.jpg"
             }
           ],
           "newsWindowDays": 7,
-          "newsAnalyzedFrom": 1797627344,
-          "newsAnalyzedTo": 1797726829,
+          "newsAnalyzedFrom": 1797679096,
+          "newsAnalyzedTo": 1797779179,
           "imageUrl": "https://images.financialmodelingprep.com/symbol/LLY.png",
           "logoUrl": "https://images.financialmodelingprep.com/symbol/LLY.png"
         }
