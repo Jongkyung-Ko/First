@@ -2,10 +2,10 @@
   "version": 1,
   "strategyId": "golden-cross",
   "source": "live",
-  "savedAt": "2026-12-20T15:27:28.331781+00:00",
-  "updatedAt": "2026-12-20T15:27:28.331781+00:00",
-  "updatedAtKst": "2026-12-21T00:27:28.331781+09:00",
-  "updatedAtNy": "2026-12-20T10:27:28.331781-05:00",
+  "savedAt": "2026-12-21T01:34:14.675964+00:00",
+  "updatedAt": "2026-12-21T01:34:14.675964+00:00",
+  "updatedAtKst": "2026-12-21T10:34:14.675964+09:00",
+  "updatedAtNy": "2026-12-20T20:34:14.675964-05:00",
   "displayTimezone": "America/New_York",
   "updateSchedule": "바닥매집 18:00 · 전략 18:45~21:00(45분 간격) · 차트 21:30 (KST / 뉴욕 ET 각 현지 시각 · 갱신 표시는 뉴욕 기준)",
   "universe": "KOSPI·KOSDAQ·NASDAQ·NYSE 각 TOP 100",
@@ -17246,6 +17246,32 @@
           "currency": "USD",
           "pattern": "golden",
           "patternLabel": "골든크로스",
+          "ticker": "GOOGL",
+          "name": "Alphabet A",
+          "signalDate": "2026-12-07",
+          "close": 287.75,
+          "closePct": 0.8269,
+          "up": true,
+          "sma5": 291.292,
+          "sma20": 285.4295,
+          "sma60": 316.2643,
+          "entryDate": "2026-12-07",
+          "entryClose": 287.75,
+          "nextDate": "2026-12-08",
+          "nextClose": 284.54998779296875,
+          "dayReturnPct": -1.1121,
+          "directionMatch": "불일치",
+          "holdDay1ReturnPct": -1.1121,
+          "holdDay2ReturnPct": -1.8106,
+          "holdDay3ReturnPct": -5.4804,
+          "holdDay4ReturnPct": -6.5682,
+          "holdDay5ReturnPct": -7.3536
+        },
+        {
+          "market": "nasdaq",
+          "currency": "USD",
+          "pattern": "golden",
+          "patternLabel": "골든크로스",
           "ticker": "GOOG",
           "name": "Alphabet C",
           "signalDate": "2026-12-07",
@@ -17764,17 +17790,15 @@
       ],
       "matchStats": {
         "match": 79,
-        "mismatch": 84,
-        "judged": 163,
+        "mismatch": 85,
+        "judged": 164,
         "matchRatePct": 48,
         "pending": 22
       },
       "activeCount": 22,
-      "recentCount": 185,
+      "recentCount": 186,
       "recentDays": 14,
-      "scanErrors": [
-        "GOOGL: database is locked"
-      ],
+      "scanErrors": [],
       "universeSize": 100,
       "currency": "USD"
     },
@@ -23565,11 +23589,11 @@
   },
   "activeByRegion": {
     "kr": {
-      "marketOpen": false,
+      "marketOpen": true,
       "sessionLabel": "09:00–15:30 KST",
       "timezone": "Asia/Seoul",
-      "phase": "장 마감",
-      "phaseHint": "종가 기준 T-1=2026-12-18",
+      "phase": "장중",
+      "phaseHint": "당일 봉 기준 · 지금 진입·매집 관찰 구간",
       "analysisDate": "2026-12-18",
       "displayDate": "2026-12-18",
       "isFallback": false,
@@ -34387,12 +34411,12 @@
       "updatedAtNy": "2026-12-20T10:27:28.331781-05:00"
     },
     "nasdaq": {
-      "updatedAt": "2026-12-20T01:27:37.720555+00:00",
-      "updatedAtNy": "2026-12-19T20:27:37.720555-05:00"
+      "updatedAt": "2026-12-21T01:34:14.675964+00:00",
+      "updatedAtNy": "2026-12-20T20:34:14.675964-05:00"
     },
     "nyse": {
-      "updatedAt": "2026-12-20T01:27:37.720555+00:00",
-      "updatedAtNy": "2026-12-19T20:27:37.720555-05:00"
+      "updatedAt": "2026-12-21T01:34:14.675964+00:00",
+      "updatedAtNy": "2026-12-20T20:34:14.675964-05:00"
     }
   }
 }
