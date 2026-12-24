@@ -1,9 +1,9 @@
 {
   "version": 6,
   "source": "snapshot",
-  "savedAt": "2026-12-24T02:00:30.284530+00:00",
-  "updatedAt": "2026-12-24T02:01:23.897520+00:00",
-  "updatedAtKst": "2026-12-24T11:01:23.897520+09:00",
+  "savedAt": "2026-12-24T15:59:43.895796+00:00",
+  "updatedAt": "2026-12-24T16:00:24.468792+00:00",
+  "updatedAtKst": "2026-12-25T01:00:24.468792+09:00",
   "updateSchedule": "KOSPI·KOSDAQ 매일 18:00 (KST) · NASDAQ·NYSE 매일 18:00 (ET) · 장중·종가 T-2·T-1",
   "timezone": "Asia/Seoul",
   "strategy": {
@@ -59,10 +59,10 @@
       "title": "KOSPI TOP 100",
       "timezone": "Asia/Seoul",
       "updateSchedule": "매일 18:00 (KST) · 장 마감(15:30) 후 T-2·T-1 분석",
-      "analysisDate": "2026-12-23",
-      "latestSignalDate": "2026-12-23",
+      "analysisDate": "2026-12-24",
+      "latestSignalDate": "2026-12-24",
       "activeSignals": [],
-      "activeDisplayDate": "2026-12-23",
+      "activeDisplayDate": "2026-12-24",
       "activeIsFallback": false,
       "recentSignals": [
         {
@@ -89,7 +89,8 @@
           "dayReturnPct": 1.8608,
           "directionMatch": "일치",
           "holdDay1ReturnPct": 1.8608,
-          "holdDay2ReturnPct": 1.654
+          "holdDay2ReturnPct": 1.654,
+          "holdDay3ReturnPct": 5.3756
         },
         {
           "market": "kospi",
@@ -115,7 +116,8 @@
           "dayReturnPct": -2.2628,
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -2.2628,
-          "holdDay2ReturnPct": -0.292
+          "holdDay2ReturnPct": -0.292,
+          "holdDay3ReturnPct": 0.5109
         },
         {
           "market": "kospi",
@@ -142,7 +144,8 @@
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -1.2876,
           "holdDay2ReturnPct": 1.5021,
-          "holdDay3ReturnPct": 1.9313
+          "holdDay3ReturnPct": 1.9313,
+          "holdDay4ReturnPct": 3.8627
         },
         {
           "market": "kospi",
@@ -186,10 +189,10 @@
       "title": "KOSDAQ TOP 100",
       "timezone": "Asia/Seoul",
       "updateSchedule": "매일 18:00 (KST) · 장 마감(15:30) 후 T-2·T-1 분석",
-      "analysisDate": "2026-12-23",
-      "latestSignalDate": "2026-12-23",
+      "analysisDate": "2026-12-24",
+      "latestSignalDate": "2026-12-24",
       "activeSignals": [],
-      "activeDisplayDate": "2026-12-23",
+      "activeDisplayDate": "2026-12-24",
       "activeIsFallback": false,
       "recentSignals": [
         {
@@ -217,7 +220,8 @@
           "directionMatch": "불일치",
           "holdDay1ReturnPct": -1.7677,
           "holdDay2ReturnPct": 0.1263,
-          "holdDay3ReturnPct": -6.5657
+          "holdDay3ReturnPct": -6.5657,
+          "holdDay4ReturnPct": -10.6061
         },
         {
           "market": "kosdaq",
@@ -245,7 +249,8 @@
           "holdDay1ReturnPct": 4.5911,
           "holdDay2ReturnPct": 3.0129,
           "holdDay3ReturnPct": 10.043,
-          "holdDay4ReturnPct": 2.8694
+          "holdDay4ReturnPct": 2.8694,
+          "holdDay5ReturnPct": 2.439
         },
         {
           "market": "kosdaq",
@@ -273,7 +278,8 @@
           "holdDay1ReturnPct": 3.1459,
           "holdDay2ReturnPct": 1.5395,
           "holdDay3ReturnPct": 4.9531,
-          "holdDay4ReturnPct": -3.9491
+          "holdDay4ReturnPct": -3.9491,
+          "holdDay5ReturnPct": -6.091
         }
       ],
       "activeCount": 0,
@@ -1770,23 +1776,23 @@
   },
   "activeByRegion": {
     "kr": {
-      "marketOpen": true,
+      "marketOpen": false,
       "sessionLabel": "09:00–15:30 KST",
       "timezone": "Asia/Seoul",
-      "phase": "장중",
-      "phaseHint": "당일 봉 기준 · 매집 관찰 구간",
-      "analysisDate": "2026-12-23",
-      "displayDate": "2026-12-23",
+      "phase": "장 마감",
+      "phaseHint": "종가 기준 T-1=2026-12-24",
+      "analysisDate": "2026-12-24",
+      "displayDate": "2026-12-24",
       "isFallback": false,
       "signals": [],
       "count": 0
     },
     "us": {
-      "marketOpen": false,
+      "marketOpen": true,
       "sessionLabel": "09:30–16:00 ET",
       "timezone": "America/New_York",
-      "phase": "장 마감",
-      "phaseHint": "종가 기준 T-1=2026-12-23",
+      "phase": "장중",
+      "phaseHint": "당일 봉 기준 · 매집 관찰 구간",
       "analysisDate": "2026-12-23",
       "displayDate": "2026-12-23",
       "isFallback": false,
@@ -1798,9 +1804,9 @@
   },
   "activeSignals": [],
   "activeCount": 0,
-  "analysisDate": "2026-12-23",
-  "latestSignalDate": "2026-12-23",
-  "activeDisplayDate": "2026-12-23",
+  "analysisDate": "2026-12-24",
+  "latestSignalDate": "2026-12-24",
+  "activeDisplayDate": "2026-12-24",
   "activeIsFallback": false,
   "recentSignals": [
     {
@@ -1827,7 +1833,8 @@
       "dayReturnPct": 1.8608,
       "directionMatch": "일치",
       "holdDay1ReturnPct": 1.8608,
-      "holdDay2ReturnPct": 1.654
+      "holdDay2ReturnPct": 1.654,
+      "holdDay3ReturnPct": 5.3756
     },
     {
       "market": "kospi",
@@ -1853,7 +1860,8 @@
       "dayReturnPct": -2.2628,
       "directionMatch": "불일치",
       "holdDay1ReturnPct": -2.2628,
-      "holdDay2ReturnPct": -0.292
+      "holdDay2ReturnPct": -0.292,
+      "holdDay3ReturnPct": 0.5109
     },
     {
       "market": "kospi",
@@ -1880,7 +1888,8 @@
       "directionMatch": "불일치",
       "holdDay1ReturnPct": -1.2876,
       "holdDay2ReturnPct": 1.5021,
-      "holdDay3ReturnPct": 1.9313
+      "holdDay3ReturnPct": 1.9313,
+      "holdDay4ReturnPct": 3.8627
     },
     {
       "market": "kospi",
@@ -1917,7 +1926,7 @@
   "universeSize": 100,
   "regions": {
     "kr": {
-      "updatedAt": "2026-12-23T16:05:34.257085+00:00",
+      "updatedAt": "2026-12-24T15:59:43.895796+00:00",
       "marketKeys": [
         "kospi",
         "kosdaq"
