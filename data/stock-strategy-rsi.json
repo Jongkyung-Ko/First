@@ -2,10 +2,10 @@
   "version": 1,
   "strategyId": "rsi-divergence",
   "source": "live",
-  "savedAt": "2026-12-25T17:19:26.554704+00:00",
-  "updatedAt": "2026-12-25T17:19:26.554704+00:00",
-  "updatedAtKst": "2026-12-26T02:19:26.554704+09:00",
-  "updatedAtNy": "2026-12-25T12:19:26.554704-05:00",
+  "savedAt": "2026-12-26T03:11:29.697473+00:00",
+  "updatedAt": "2026-12-26T03:11:29.697473+00:00",
+  "updatedAtKst": "2026-12-26T12:11:29.697473+09:00",
+  "updatedAtNy": "2026-12-25T22:11:29.697473-05:00",
   "displayTimezone": "America/New_York",
   "updateSchedule": "바닥매집 18:00 · 전략 18:45~21:00(45분 간격) · 차트 21:30 (KST / 뉴욕 ET 각 현지 시각 · 갱신 표시는 뉴욕 기준)",
   "universe": "KOSPI·KOSDAQ·NASDAQ·NYSE 각 TOP 100",
@@ -482,65 +482,17 @@
           "holdDay3ReturnPct": -3.9003,
           "holdDay4ReturnPct": -2.7069,
           "holdDay5ReturnPct": -2.5335
-        },
-        {
-          "market": "nyse",
-          "currency": "USD",
-          "pattern": "rsi_div",
-          "patternLabel": "RSI 다이버전스",
-          "ticker": "CRM",
-          "name": "Salesforce",
-          "signalDate": "2026-12-10",
-          "close": 169.4199981689453,
-          "closePct": -3.0612,
-          "up": false,
-          "rsi": 26.32,
-          "entryDate": "2026-12-10",
-          "entryClose": 169.4199981689453,
-          "nextDate": "2026-12-11",
-          "nextClose": 164.5500030517578,
-          "dayReturnPct": -2.8745,
-          "directionMatch": "불일치",
-          "holdDay1ReturnPct": -2.8745,
-          "holdDay2ReturnPct": -2.904,
-          "holdDay3ReturnPct": -4.9109,
-          "holdDay4ReturnPct": -7.4666,
-          "holdDay5ReturnPct": -6.0087
-        },
-        {
-          "market": "nyse",
-          "currency": "USD",
-          "pattern": "rsi_div",
-          "patternLabel": "RSI 다이버전스",
-          "ticker": "BNS",
-          "name": "Bank of Nova Scotia",
-          "signalDate": "2026-12-10",
-          "close": 80.30000305175781,
-          "closePct": -2.8903,
-          "up": false,
-          "rsi": 25.6,
-          "entryDate": "2026-12-10",
-          "entryClose": 80.30000305175781,
-          "nextDate": "2026-12-11",
-          "nextClose": 79.62999725341797,
-          "dayReturnPct": -0.8344,
-          "directionMatch": "불일치",
-          "holdDay1ReturnPct": -0.8344,
-          "holdDay2ReturnPct": -3.076,
-          "holdDay3ReturnPct": -3.3499,
-          "holdDay4ReturnPct": -3.1009,
-          "holdDay5ReturnPct": -2.1171
         }
       ],
       "matchStats": {
         "match": 5,
-        "mismatch": 10,
-        "judged": 15,
-        "matchRatePct": 33,
+        "mismatch": 8,
+        "judged": 13,
+        "matchRatePct": 38,
         "pending": 0
       },
       "activeCount": 0,
-      "recentCount": 15,
+      "recentCount": 13,
       "recentDays": 14,
       "scanErrors": [],
       "universeSize": 100,
@@ -561,11 +513,11 @@
       "count": 0
     },
     "us": {
-      "marketOpen": true,
+      "marketOpen": false,
       "sessionLabel": "09:30–16:00 뉴욕(ET)",
       "timezone": "America/New_York",
-      "phase": "장중",
-      "phaseHint": "당일 봉 기준 · 지금 진입·매집 관찰 구간",
+      "phase": "장 마감",
+      "phaseHint": "종가 기준 T-1=2026-12-24",
       "analysisDate": "2026-12-24",
       "displayDate": "2026-12-24",
       "isFallback": false,
@@ -620,12 +572,12 @@
       "updatedAtNy": "2026-12-25T12:19:26.554704-05:00"
     },
     "nasdaq": {
-      "updatedAt": "2026-12-25T03:15:03.708661+00:00",
-      "updatedAtNy": "2026-12-24T22:15:03.708661-05:00"
+      "updatedAt": "2026-12-26T03:11:29.697473+00:00",
+      "updatedAtNy": "2026-12-25T22:11:29.697473-05:00"
     },
     "nyse": {
-      "updatedAt": "2026-12-25T03:15:03.708661+00:00",
-      "updatedAtNy": "2026-12-24T22:15:03.708661-05:00"
+      "updatedAt": "2026-12-26T03:11:29.697473+00:00",
+      "updatedAtNy": "2026-12-25T22:11:29.697473-05:00"
     }
   }
 }
