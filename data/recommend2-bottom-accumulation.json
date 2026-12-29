@@ -1,9 +1,9 @@
 {
   "version": 6,
   "source": "snapshot",
-  "savedAt": "2026-12-28T19:34:29.314424+00:00",
-  "updatedAt": "2026-12-28T19:35:00.371862+00:00",
-  "updatedAtKst": "2026-12-29T04:35:00.371862+09:00",
+  "savedAt": "2026-12-29T04:02:55.941996+00:00",
+  "updatedAt": "2026-12-29T04:03:29.628377+00:00",
+  "updatedAtKst": "2026-12-29T13:03:29.628377+09:00",
   "updateSchedule": "KOSPI·KOSDAQ 매일 18:00 (KST) · NASDAQ·NYSE 매일 18:00 (ET) · 장중·종가 T-2·T-1",
   "timezone": "Asia/Seoul",
   "strategy": {
@@ -269,10 +269,10 @@
       "title": "NASDAQ TOP 100",
       "timezone": "America/New_York",
       "updateSchedule": "매일 18:00 (ET) · 장 마감(16:00) 후 T-2·T-1 분석",
-      "analysisDate": "2026-12-25",
-      "latestSignalDate": "2026-12-25",
+      "analysisDate": "2026-12-28",
+      "latestSignalDate": "2026-12-28",
       "activeSignals": [],
-      "activeDisplayDate": "2026-12-25",
+      "activeDisplayDate": "2026-12-28",
       "activeIsFallback": false,
       "recentSignals": [
         {
@@ -636,10 +636,10 @@
       "title": "NYSE TOP 100",
       "timezone": "America/New_York",
       "updateSchedule": "매일 18:00 (ET) · 장 마감(16:00) 후 T-2·T-1 분석",
-      "analysisDate": "2026-12-25",
-      "latestSignalDate": "2026-12-25",
+      "analysisDate": "2026-12-28",
+      "latestSignalDate": "2026-12-28",
       "activeSignals": [],
-      "activeDisplayDate": "2026-12-25",
+      "activeDisplayDate": "2026-12-28",
       "activeIsFallback": false,
       "recentSignals": [
         {
@@ -668,7 +668,8 @@
           "holdDay1ReturnPct": 1.2913,
           "holdDay2ReturnPct": 1.2076,
           "holdDay3ReturnPct": 1.7695,
-          "holdDay4ReturnPct": 1.9727
+          "holdDay4ReturnPct": 1.9727,
+          "holdDay5ReturnPct": -0.4543
         },
         {
           "market": "nyse",
@@ -1261,11 +1262,11 @@
   },
   "activeByRegion": {
     "kr": {
-      "marketOpen": false,
+      "marketOpen": true,
       "sessionLabel": "09:00–15:30 KST",
       "timezone": "Asia/Seoul",
-      "phase": "장 마감",
-      "phaseHint": "종가 기준 T-1=2026-12-28",
+      "phase": "장중",
+      "phaseHint": "당일 봉 기준 · 매집 관찰 구간",
       "analysisDate": "2026-12-28",
       "displayDate": "2026-12-28",
       "isFallback": false,
@@ -1273,13 +1274,13 @@
       "count": 0
     },
     "us": {
-      "marketOpen": true,
+      "marketOpen": false,
       "sessionLabel": "09:30–16:00 ET",
       "timezone": "America/New_York",
-      "phase": "장중",
-      "phaseHint": "당일 봉 기준 · 매집 관찰 구간",
-      "analysisDate": "2026-12-25",
-      "displayDate": "2026-12-25",
+      "phase": "장 마감",
+      "phaseHint": "종가 기준 T-1=2026-12-28",
+      "analysisDate": "2026-12-28",
+      "displayDate": "2026-12-28",
       "isFallback": false,
       "signals": [],
       "count": 0
@@ -1392,7 +1393,7 @@
       ]
     },
     "us": {
-      "updatedAt": "2026-12-28T01:46:06.344293+00:00",
+      "updatedAt": "2026-12-29T04:02:55.941996+00:00",
       "marketKeys": [
         "nasdaq",
         "nyse"
